@@ -10,6 +10,7 @@
     "accel_to_decel_enable": true,
     "accel_to_decel_factor": 25,
     "bottom_surface_pattern": "monotonic",
+    "bridge_acceleration": "=outer_wall_acceleration * 0.5",
     "bridge_angle": 0,
     "bridge_flow": 1.2,
     "brim_object_gap": 0,

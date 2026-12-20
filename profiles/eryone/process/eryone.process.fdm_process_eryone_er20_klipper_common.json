@@ -17,6 +17,7 @@
     "inner_wall_acceleration": 3000,
     "inner_wall_jerk": 10,
     "inner_wall_speed": 220,
+    "internal_bridge_speed": 45,
     "internal_solid_infill_acceleration": 3200,
     "internal_solid_infill_line_width": 0.42,
     "ironing_flow": 10,

@@ -1,6 +1,6 @@
 {
   "vendor": "tiertime",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "name": "Tiertime",
-  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"Tiertime\" 2.4.0.5 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 8 printers (4 models), 48 filaments, 37 processes."
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"Tiertime\" 2.4.0.5 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.3.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 8 printers (4 models), 48 filaments, 37 processes."
 }

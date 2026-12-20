@@ -10,6 +10,7 @@
     "elefant_foot_compensation_layers": 1,
     "elephant_foot_compensation": 0.15,
     "infill_wall_overlap": 15,
+    "internal_bridge_speed": 75,
     "top_shell_thickness": 0.6,
     "travel_acceleration": 1500,
     "wall_generator": "arachne"

@@ -32,6 +32,7 @@
     "seam_gap": "5%",
     "skirt_loops": 0,
     "small_perimeter_speed": 50,
+    "sparse_infill_acceleration": "=default_acceleration * 0.5",
     "support_bottom_interface_spacing": 0.4,
     "support_bottom_z_distance": 0.26,
     "support_interface_bottom_layers": 0,

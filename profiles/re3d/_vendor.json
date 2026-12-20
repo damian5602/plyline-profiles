@@ -1,6 +1,6 @@
 {
   "vendor": "re3d",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "name": "re3D",
-  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"re3D\" 3.0.0.13 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 12 printers (6 models), 7 filaments, 7 processes."
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"re3D\" 3.0.0.13 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.3.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 12 printers (6 models), 7 filaments, 7 processes."
 }

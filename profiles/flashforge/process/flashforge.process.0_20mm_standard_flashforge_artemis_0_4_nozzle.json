@@ -21,6 +21,7 @@
     "initial_layer_travel_speed": 40,
     "inner_wall_acceleration": 100,
     "inner_wall_speed": 42,
+    "internal_bridge_speed": "=bridge_speed * 0.8",
     "internal_solid_infill_acceleration": 100,
     "internal_solid_infill_line_width": 0.4,
     "layer_height": 0.18,

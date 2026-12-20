@@ -19,6 +19,7 @@
     "initial_layer_speed": 80,
     "inner_wall_acceleration": 600,
     "inner_wall_speed": 140,
+    "internal_bridge_speed": 50,
     "ironing_pattern": "concentric",
     "label_objects": false,
     "notes": "Process file version 1.0 20250620",

@@ -1,6 +1,6 @@
 {
   "vendor": "snapmaker",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "name": "Snapmaker",
-  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"Snapmaker\" 2.4.0.20 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 77 printers (19 models), 205 filaments, 105 processes."
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"Snapmaker\" 2.4.0.20 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.3.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 77 printers (19 models), 205 filaments, 105 processes."
 }

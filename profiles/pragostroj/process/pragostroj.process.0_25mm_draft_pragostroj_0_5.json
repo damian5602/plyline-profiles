@@ -21,6 +21,7 @@
     "line_width": 0.5,
     "outer_wall_line_width": 0.5,
     "raft_contact_distance": 0.2,
+    "small_perimeter_speed": "=outer_wall_speed * 0.3",
     "support_line_width": 0.5,
     "support_on_build_plate_only": true,
     "support_style": "tree_slim",

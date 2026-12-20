@@ -1,6 +1,6 @@
 {
   "vendor": "anycubic",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "name": "Anycubic",
-  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"Anycubic\" 2.4.0.10 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 32 printers (21 models), 173 filaments, 100 processes."
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"Anycubic\" 2.4.0.10 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.3.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 32 printers (21 models), 173 filaments, 100 processes."
 }

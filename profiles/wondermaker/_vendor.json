@@ -1,6 +1,6 @@
 {
   "vendor": "wondermaker",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "name": "WonderMaker",
-  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"WonderMaker\" 2.4.0.5 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 12 printers (3 models), 15 filaments, 42 processes."
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"WonderMaker\" 2.4.0.5 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.3.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 12 printers (3 models), 15 filaments, 42 processes."
 }

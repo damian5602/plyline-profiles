@@ -16,6 +16,7 @@
     "initial_layer_infill_speed": 100,
     "initial_layer_speed": 70,
     "inner_wall_speed": 250,
+    "internal_bridge_speed": 200,
     "outer_wall_acceleration": 5000,
     "outer_wall_speed": 100,
     "overhang_4_4_speed": 0,

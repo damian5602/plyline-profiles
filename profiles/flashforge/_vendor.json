@@ -1,6 +1,6 @@
 {
   "vendor": "flashforge",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "name": "Flashforge",
-  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"Flashforge\" 2.4.0.13 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 47 printers (13 models), 456 filaments, 114 processes."
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"Flashforge\" 2.4.0.13 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.3.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 47 printers (13 models), 456 filaments, 114 processes."
 }

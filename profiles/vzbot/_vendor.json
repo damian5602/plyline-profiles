@@ -1,6 +1,6 @@
 {
   "vendor": "vzbot",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "name": "Vzbot",
-  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"Vzbot\" 2.4.0.4 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 6 printers (2 models), 10 filaments, 18 processes."
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"Vzbot\" 2.4.0.4 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.3.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 6 printers (2 models), 10 filaments, 18 processes."
 }

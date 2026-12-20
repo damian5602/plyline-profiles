@@ -78,6 +78,7 @@
     "interlocking_depth": 2,
     "interlocking_orientation": 22.5,
     "internal_bridge_flow": 1,
+    "internal_bridge_speed": 45,
     "internal_solid_infill_acceleration": 5000,
     "internal_solid_infill_line_width": 0.42,
     "internal_solid_infill_pattern": "rectilinear",

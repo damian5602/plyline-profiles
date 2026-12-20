@@ -17,6 +17,7 @@
     "initial_layer_speed": 20,
     "inner_wall_line_width": 0.82,
     "inner_wall_speed": 100,
+    "internal_bridge_speed": 80,
     "internal_solid_infill_line_width": 0.82,
     "label_objects": true,
     "line_width": 0.82,

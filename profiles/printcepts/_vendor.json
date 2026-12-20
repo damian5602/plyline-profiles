@@ -1,6 +1,6 @@
 {
   "vendor": "printcepts",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "name": "Printcepts",
-  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"Printcepts\" 1.0.0.4 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 1 printers (1 models), 3 filaments, 1 processes."
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"Printcepts\" 1.0.0.4 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.3.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 1 printers (1 models), 3 filaments, 1 processes."
 }

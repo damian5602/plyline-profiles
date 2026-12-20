@@ -1,6 +1,6 @@
 {
   "vendor": "infimech",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "name": "InfiMech",
-  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"InfiMech\" 2.4.0.7 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 4 printers (4 models), 42 filaments, 20 processes."
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"InfiMech\" 2.4.0.7 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.3.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 4 printers (4 models), 42 filaments, 20 processes."
 }

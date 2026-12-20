@@ -32,6 +32,7 @@
     "inner_wall_jerk": 5,
     "inner_wall_line_width": 1.26,
     "inner_wall_speed": 100,
+    "internal_bridge_speed": "=bridge_speed * 0.7",
     "internal_solid_infill_line_width": 1.26,
     "label_objects": true,
     "layer_height": 0.6,

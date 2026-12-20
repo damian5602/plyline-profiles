@@ -88,6 +88,7 @@
     "internal_bridge_angle": 0,
     "internal_bridge_density": 100,
     "internal_bridge_flow": 1,
+    "internal_bridge_speed": 45,
     "internal_solid_infill_acceleration": 5000,
     "internal_solid_infill_line_width": 0.82,
     "internal_solid_infill_pattern": "rectilinear",

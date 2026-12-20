@@ -28,6 +28,7 @@
     "inner_wall_acceleration": 5000,
     "inner_wall_line_width": 0.45,
     "inner_wall_speed": 300,
+    "internal_bridge_speed": 75,
     "internal_solid_infill_line_width": 0.42,
     "ironing_flow": 10,
     "ironing_spacing": 0.15,

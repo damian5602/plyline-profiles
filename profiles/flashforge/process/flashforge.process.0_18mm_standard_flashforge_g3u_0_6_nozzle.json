@@ -35,6 +35,7 @@
     "seam_gap": "6%",
     "small_perimeter_speed": 60,
     "solid_infill_speed": 200,
+    "sparse_infill_acceleration": "=default_acceleration * 0.7",
     "sparse_infill_speed": 200,
     "support_bottom_interface_spacing": 0.3,
     "support_bottom_z_distance": 0.2,

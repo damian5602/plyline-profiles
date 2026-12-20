@@ -10,6 +10,7 @@
     "elephant_foot_compensation": 0.15,
     "filter_out_gap_fill": 1,
     "gap_fill": true,
+    "internal_bridge_speed": 30,
     "layer_height": 0.25,
     "ooze_prevention": true,
     "precise_outer_wall": true,

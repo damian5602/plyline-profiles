@@ -1,6 +1,6 @@
 {
   "vendor": "rh3d",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "name": "RH3D",
-  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"RH3D\" 2.4.0.6 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 10 printers (2 models), 6 filaments, 24 processes."
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"RH3D\" 2.4.0.6 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.3.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 10 printers (2 models), 6 filaments, 24 processes."
 }

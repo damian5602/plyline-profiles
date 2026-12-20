@@ -1,6 +1,6 @@
 {
   "vendor": "elegoo",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "name": "Elegoo",
-  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"Elegoo\" 2.4.0.13 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 73 printers (18 models), 115 filaments, 264 processes."
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"Elegoo\" 2.4.0.13 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.3.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 73 printers (18 models), 115 filaments, 264 processes."
 }

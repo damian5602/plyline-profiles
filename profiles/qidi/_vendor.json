@@ -1,6 +1,6 @@
 {
   "vendor": "qidi",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "name": "Qidi",
-  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"Qidi\" 2.4.0.20 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 43 printers (13 models), 1206 filaments, 84 processes."
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"Qidi\" 2.4.0.20 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.3.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 43 printers (13 models), 1206 filaments, 84 processes."
 }

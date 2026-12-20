@@ -11,6 +11,7 @@
     "bridge_speed": 25,
     "brim_type": "none",
     "enable_support": true,
+    "internal_bridge_speed": 12.5,
     "ironing_pattern": "concentric",
     "label_objects": false,
     "prime_tower_width": 80,

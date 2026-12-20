@@ -16,6 +16,7 @@
     "initial_layer_infill_speed": 100,
     "inner_wall_acceleration": 1500,
     "inner_wall_speed": 100,
+    "internal_bridge_speed": 12.5,
     "ironing_pattern": "concentric",
     "label_objects": false,
     "notes": "Pre-Select:     FBA Time Delay: 0    EPC Factor: 0\n\nDeutsch P1 HPP4GF25\n\n1.   Überprüfen Sie, dass sich das Grauts HPP4GF25 im linken Extruder befindet. Halten Sie das Filament trocken! Detailierte Trocknungsanleitung, siehe unten.\n\n2.   Überprüfen Sie, dass sich eine 0,4 mm Wolfram-Kupfer Düse im linken Extruder befindet.\n\n3.   Verwenden Sie Magigoo Kleber für PPGF auf der PET-Folie, um eine bessere Haftung zu gewährleisten, im Singledruck in der Regel auf PET-Folie nicht erforderlich.\n\n4.   Reinigen Sie ggf. die Düse mit einer Messing-Drahtbürste.\nNun sind sie bereit, um Ihren Druck zu starten.\n\n\nTipp: Am besten lässt sich das Bauteil bei einer Druckplattentemperatur von 80°C entfernen, da dann der Kleber weich wird.\n\n\nEnglish P1 HPP4GF25\n\n1.   Check Left extruder filament: Grauts HPP4GF25 - Keep the filament dry!! Detailed drying instruction below.\n\n2.   Check left extruder nozzle: 0.4mm Wolfram\n\n3.   Check bed: PET with Magigoo glue for PPGF\n\n4.   Check nozzle: Clean it with brush\n\nWELLDONE! YOU ARE READY NOW TO START YOUR PRINT JOB!\n\n\nTip: The component is best removed at a printing plate temperature of 80°C, as this softens the adhesive.",
