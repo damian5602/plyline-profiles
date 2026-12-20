@@ -28,6 +28,9 @@ Each release (`profiles-YYYY.MM.DD`, …) carries:
 - `<vendor>-<version>.zip` – one archive per vendor package,
 - `profiles-index.json` – versions, SHA-256 checksums, sizes and change notes of all packages,
 - `profiles-index.json.sig` – Ed25519 signature of the index.
+- `printer-catalog.json` – printer models of every package (no pictures), so the setup wizard can
+  list all manufacturers' printers before any package is downloaded; its checksum is in the signed
+  index.
 
 The app verifies the signature with the public keys built into it before reading the index, and
 every archive against the checksum in the signed index, so a changed file on the download server is
