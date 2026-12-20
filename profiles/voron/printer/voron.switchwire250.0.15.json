@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "voron.switchwire250.0.15",
+  "type": "printer",
+  "name": "Voron Switchwire 250 0.15 nozzle",
+  "inherits": "voron.printer.switchwire250_common",
+  "origin": "system",
+  "tags": [
+    "vendor:voron",
+    "model:voron.switchwire250",
+    "nozzle:0.15"
+  ],
+  "printer_model": "voron.model.switchwire250",
+  "settings": {
+    "max_layer_height": 0.12,
+    "min_layer_height": 0.04,
+    "nozzle_diameter": 0.15
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Voron 2.4.0.3: Voron Switchwire 250 0.15 nozzle"
+}

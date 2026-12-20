@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "snapmaker.printer.fdm_a250_qs",
+  "type": "printer",
+  "name": "fdm_a250_qs",
+  "inherits": "snapmaker.printer.fdm_a250",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_exclude_area": "0x235,230x235,230x250,0x250",
+    "max_print_height": 215,
+    "printer_notes": "PRINTER_MODEL_SNAPMAKER_A250\nPRINTER_MODEL_SNAPMAKER_A250_QUICKSWAPKIT\n"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: fdm_a250_qs"
+}

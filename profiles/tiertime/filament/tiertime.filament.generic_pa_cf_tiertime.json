@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "tiertime.filament.generic_pa_cf_tiertime",
+  "type": "filament",
+  "name": "Generic PA-CF",
+  "inherits": "tiertime.filament.fdm_filament_pa",
+  "origin": "system",
+  "compatible": "has_tag('vendor:tiertime')",
+  "settings": {
+    "fan_cooling_layer_time": 5,
+    "fan_max_speed": 30,
+    "fan_min_speed": 10,
+    "filament_type": "PA-CF",
+    "full_fan_speed_layer": 2,
+    "overhang_fan_speed": 40,
+    "overhang_fan_threshold": "0%",
+    "temperature_vitrification": 170
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Tiertime 2.4.0.5: Generic PA-CF @Tiertime"
+}

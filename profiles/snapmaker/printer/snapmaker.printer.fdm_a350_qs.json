@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "snapmaker.printer.fdm_a350_qs",
+  "type": "printer",
+  "name": "fdm_a350_qs",
+  "inherits": "snapmaker.printer.fdm_a350",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_exclude_area": "0x335,320x335,320x350,0x350",
+    "max_print_height": 310,
+    "printer_notes": "PRINTER_MODEL_SNAPMAKER_A350\nPRINTER_MODEL_SNAPMAKER_A350_QUICKSWAPKIT\n"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: fdm_a350_qs"
+}

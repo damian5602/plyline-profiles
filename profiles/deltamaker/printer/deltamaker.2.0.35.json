@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "deltamaker.2.0.35",
+  "type": "printer",
+  "name": "DeltaMaker 2 0.35 nozzle",
+  "inherits": "deltamaker.printer.fdm_machine_common",
+  "origin": "system",
+  "tags": [
+    "vendor:deltamaker",
+    "model:deltamaker.2",
+    "nozzle:0.35"
+  ],
+  "printer_model": "deltamaker.model.2",
+  "settings": {
+    "bed_origin": "center",
+    "bed_shape": "rectangle",
+    "bed_size_x": 276,
+    "bed_size_y": 240,
+    "extruder_count": 1,
+    "max_print_height": 260,
+    "nozzle_diameter": 0.35,
+    "printer_model": "DeltaMaker 2"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile DeltaMaker 2.4.0.4: DeltaMaker 2 0.35 nozzle"
+}

@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.polymaker_pla_u1_base",
+  "type": "filament",
+  "name": "Polymaker PLA @U1 base",
+  "inherits": "snapmaker.filament.fdm_filament_pla",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "activate_air_filtration": false,
+    "bed_temperature": 55,
+    "bed_temperature_initial_layer": 55,
+    "chamber_temperature": 0,
+    "complete_print_exhaust_fan_speed": 70,
+    "cool_plate_temp": 35,
+    "cool_plate_temp_initial_layer": 35,
+    "during_print_exhaust_fan_speed": 70,
+    "filament_cost": 20,
+    "filament_end_gcode": "; filament end gcode\n",
+    "filament_max_volumetric_speed": 12,
+    "filament_minimal_purge_on_wipe_tower": 15,
+    "filament_shrink": 100,
+    "filament_start_gcode": "; Filament gcode\n",
+    "filament_vendor": "Polymaker",
+    "nozzle_temperature": 220,
+    "overhang_fan_threshold": "50%",
+    "slow_down_layer_time": 4,
+    "slow_down_min_speed": 10,
+    "supertack_plate_temp": 45,
+    "supertack_plate_temp_initial_layer": 45,
+    "temperature_vitrification": 45,
+    "textured_plate_temp": 55,
+    "textured_plate_temp_initial_layer": 55
+  },
+  "overrides": {
+    "long_retractions_when_cut": true
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Polymaker PLA @U1 base"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "flashforge.adventurer4series.0.6",
+  "type": "printer",
+  "name": "Flashforge Adventurer 4 Series 0.6 Nozzle",
+  "inherits": "flashforge.printer.adventurer4series_common",
+  "origin": "system",
+  "tags": [
+    "vendor:flashforge",
+    "model:flashforge.adventurer4series",
+    "nozzle:0.6",
+    "printer:flashforge.adventurer4series.0.6"
+  ],
+  "printer_model": "flashforge.model.adventurer4series",
+  "settings": {
+    "machine_max_acceleration_extruding": 5000,
+    "machine_max_speed_z": 30,
+    "max_layer_height": 0.42,
+    "min_layer_height": 0.15,
+    "nozzle_diameter": 0.6,
+    "retraction_length": 1.2
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: Flashforge Adventurer 4 Series 0.6 Nozzle"
+}

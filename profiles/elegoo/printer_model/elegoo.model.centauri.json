@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "elegoo.model.centauri",
+  "type": "printer_model",
+  "name": "Elegoo Centauri",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Elegoo",
+    "model": "Elegoo Centauri",
+    "nozzles": [
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/centauri.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo Centauri"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "felix_printers.process.fdm_process_felix_plastic_common",
+  "type": "process",
+  "name": "fdm_process_felix_plastic_common",
+  "inherits": "felix_printers.process.fdm_process_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "is_infill_first": false,
+    "ooze_prevention": true,
+    "skirt_distance": 5,
+    "skirt_height": 1,
+    "skirt_loops": 1,
+    "sparse_infill_density": 20,
+    "travel_speed": 140
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FELIX Printers 1.0.0.0: fdm_process_felix_plastic_common"
+}

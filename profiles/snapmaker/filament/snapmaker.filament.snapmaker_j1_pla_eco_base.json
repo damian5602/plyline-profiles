@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_j1_pla_eco_base",
+  "type": "filament",
+  "name": "Snapmaker J1 PLA Eco @base",
+  "inherits": "snapmaker.filament.fdm_filament_pla_eco",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_density": 1.26,
+    "filament_max_volumetric_speed": 12
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker J1 PLA Eco @base"
+}

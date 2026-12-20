@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "creality.filament.generic_pla_cf_creality",
+  "type": "filament",
+  "name": "Generic PLA-CF",
+  "inherits": "creality.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "has_tag('model:creality.cr_10max') || has_tag('model:creality.cr_10v2') || has_tag('model:creality.cr_10v3') || has_tag('model:creality.cr_6max') || has_tag('model:creality.cr_6se') || has_tag('model:creality.ender_3') || has_tag('model:creality.ender_3pro') || has_tag('model:creality.ender_3s1') || has_tag('model:creality.ender_3s1pro') || has_tag('model:creality.ender_3v2') || has_tag('model:creality.ender_3v2neo') || has_tag('model:creality.ender_5') || has_tag('model:creality.ender_5plus') || has_tag('model:creality.ender_5pro2019') || has_tag('model:creality.ender_5s1') || has_tag('model:creality.ender_5s') || has_tag('model:creality.ender_6')",
+  "settings": {
+    "filament_cost": 30,
+    "filament_flow_ratio": 0.95,
+    "filament_max_volumetric_speed": 12,
+    "filament_type": "PLA-CF",
+    "slow_down_layer_time": 7
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: Generic PLA-CF @Creality"
+}

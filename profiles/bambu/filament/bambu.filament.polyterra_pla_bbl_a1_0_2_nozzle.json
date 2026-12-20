@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.polyterra_pla_bbl_a1_0_2_nozzle",
+  "type": "filament",
+  "name": "PolyTerra PLA @BBL A1 0.2 nozzle",
+  "inherits": "bambu.filament.polyterra_pla_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.a1') && has_tag('nozzle:0.2')",
+  "settings": {
+    "bed_temperature": 65,
+    "bed_temperature_initial_layer": 65,
+    "fan_cooling_layer_time": 80,
+    "fan_max_speed": 80,
+    "fan_min_speed": 60,
+    "filament_max_volumetric_speed": 1.8,
+    "slow_down_layer_time": 8,
+    "textured_plate_temp": 65,
+    "textured_plate_temp_initial_layer": 65
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: PolyTerra PLA @BBL A1 0.2 nozzle"
+}

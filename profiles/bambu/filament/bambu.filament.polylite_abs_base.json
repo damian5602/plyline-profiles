@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.polylite_abs_base",
+  "type": "filament",
+  "name": "PolyLite ABS @base",
+  "inherits": "bambu.filament.fdm_filament_abs",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_cost": 26.9,
+    "filament_density": 1.03,
+    "filament_flow_ratio": 0.95,
+    "filament_max_volumetric_speed": 12,
+    "filament_vendor": "Polymaker"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: PolyLite ABS @base"
+}

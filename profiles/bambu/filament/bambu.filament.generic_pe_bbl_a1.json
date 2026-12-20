@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.generic_pe_bbl_a1",
+  "type": "filament",
+  "name": "Generic PE",
+  "inherits": "bambu.filament.generic_pe_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.a1') || has_tag('model:bambu.a1mini')",
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Generic PE @BBL A1"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "flyingbear.filament.generic_pa_cf_flyingbear",
+  "type": "filament",
+  "name": "Generic PA-CF",
+  "inherits": "flyingbear.filament.fdm_filament_pa",
+  "origin": "system",
+  "compatible": "has_tag('model:flyingbear.ghost6') || has_tag('model:flyingbear.reborn3')",
+  "settings": {
+    "filament_flow_ratio": 0.96,
+    "filament_type": "PA-CF",
+    "filament_vendor": "Generic"
+  },
+  "overrides": {
+    "retract_before_wipe": 0,
+    "retraction_length": 0.8,
+    "wipe": true,
+    "wipe_distance": 4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FlyingBear 2.4.0.6: Generic PA-CF @FlyingBear"
+}

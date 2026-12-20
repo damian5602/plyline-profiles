@@ -1,0 +1,6 @@
+{
+  "vendor": "flyingbear",
+  "version": "2.2.0",
+  "name": "FlyingBear",
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"FlyingBear\" 2.4.0.6 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 4 printers (4 models), 28 filaments, 19 processes."
+}

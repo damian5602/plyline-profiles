@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "wondermaker.filament.wondermaker_tpu_95a",
+  "type": "filament",
+  "name": "WonderMaker TPU 95A",
+  "inherits": "wondermaker.filament.fdm_filament_tpu",
+  "origin": "system",
+  "compatible": "has_tag('vendor:wondermaker')",
+  "settings": {
+    "filament_cost": 41.99,
+    "filament_density": 1.22,
+    "filament_multitool_ramming": true,
+    "filament_vendor": "WonderMaker",
+    "nozzle_temperature": 230,
+    "nozzle_temperature_initial_layer": 230
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile WonderMaker 2.4.0.5: WonderMaker TPU 95A"
+}

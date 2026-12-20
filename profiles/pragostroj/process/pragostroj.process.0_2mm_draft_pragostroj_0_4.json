@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "pragostroj.process.0_2mm_draft_pragostroj_0_4",
+  "type": "process",
+  "name": "0.2mm Draft",
+  "inherits": "pragostroj.process.process_common_kinarb",
+  "origin": "system",
+  "compatible": "(has_tag('model:pragostroj.kinarb1hb') || has_tag('model:pragostroj.kinarb2hb')) && has_tag('nozzle:0.4')",
+  "settings": {
+    "bottom_shell_thickness": 0.4,
+    "bridge_acceleration": 1000,
+    "bridge_speed": 22,
+    "infill_anchor": "2.5",
+    "infill_anchor_max": "20",
+    "infill_line_width": 0.48,
+    "internal_solid_infill_acceleration": 3000,
+    "layer_height": 0.2,
+    "raft_contact_distance": 0.2,
+    "support_line_width": 0.4,
+    "support_on_build_plate_only": true,
+    "support_style": "tree_slim",
+    "support_type": "tree",
+    "thick_bridges": true,
+    "top_shell_thickness": 1.2,
+    "tree_support_wall_count": 1
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Pragostroj 1.0.1.1: 0.2mm Draft @Pragostroj 0.4"
+}

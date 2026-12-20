@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "elegoo.process.0_32mm_optimal_elegoo_c2_0_8_nozzle",
+  "type": "process",
+  "name": "0.32mm Optimal",
+  "inherits": "elegoo.process.fdm_process_elegoo_08040",
+  "origin": "system",
+  "compatible": "has_tag('model:elegoo.centauri2') && has_tag('nozzle:0.8')",
+  "settings": {
+    "filename_format": "EC2_{nozzle_diameter[0]}_{input_filename_base}_{filament_name}_{layer_height}_{print_time}.gcode",
+    "layer_height": 0.32,
+    "min_width_top_surface": 0.4,
+    "outer_wall_speed": 160,
+    "sparse_infill_pattern": "rectilinear"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: 0.32mm Optimal @Elegoo C2 0.8 nozzle"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "peopoly.process.fdm_process_pply_0_20",
+  "type": "process",
+  "name": "fdm_process_pply_0.20",
+  "inherits": "peopoly.process.fdm_process_pply_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bridge_flow": 1,
+    "elephant_foot_compensation": 0.15,
+    "gap_fill_speed": 300,
+    "initial_layer_infill_speed": 105,
+    "initial_layer_speed": 100,
+    "inner_wall_speed": 300,
+    "outer_wall_speed": 200,
+    "solid_infill_speed": 300,
+    "sparse_infill_speed": 300,
+    "top_shell_thickness": 0.6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Peopoly 2.4.0.4: fdm_process_pply_0.20"
+}

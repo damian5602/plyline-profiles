@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.generic_petg_cf_qidi",
+  "type": "filament",
+  "name": "Generic PETG-CF",
+  "inherits": "qidi.filament.fdm_filament_pet",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.q1pro') || has_tag('model:qidi.x_cfpro') || has_tag('model:qidi.x_max') || has_tag('model:qidi.x_max3') || has_tag('model:qidi.x_plus') || has_tag('model:qidi.x_plus3') || has_tag('model:qidi.x_plus4') || has_tag('model:qidi.x_smart3')",
+  "settings": {
+    "fan_cooling_layer_time": 30,
+    "fan_max_speed": 30,
+    "fan_min_speed": 10,
+    "filament_abrasive": true,
+    "filament_cost": 34.99,
+    "filament_density": 1.25,
+    "filament_flow_ratio": 0.95,
+    "filament_max_volumetric_speed": 8,
+    "filament_type": "PETG-CF",
+    "filament_vendor": "Generic",
+    "nozzle_temperature": 280,
+    "nozzle_temperature_initial_layer": 280,
+    "nozzle_temperature_range_high": 290,
+    "nozzle_temperature_range_low": 240,
+    "overhang_fan_speed": 90,
+    "overhang_fan_threshold": "25%",
+    "pressure_advance": 0.05,
+    "required_nozzle_HRC": 40,
+    "slow_down_layer_time": 6,
+    "temperature_vitrification": 75
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: Generic PETG-CF @Qidi"
+}

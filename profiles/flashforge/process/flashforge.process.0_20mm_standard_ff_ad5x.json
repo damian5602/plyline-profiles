@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "flashforge.process.0_20mm_standard_ff_ad5x",
+  "type": "process",
+  "name": "0.20mm Standard @FF AD5X",
+  "inherits": "flashforge.process.fdm_process_flashforge_0_20",
+  "origin": "system",
+  "compatible": "has_tag('model:flashforge.ad5x') && has_tag('nozzle:0.4')",
+  "settings": {
+    "brim_type": "outer",
+    "elephant_foot_compensation": 0.1,
+    "exclude_object_tolerance": 0.2,
+    "filename_format": "{input_filename_base}_{filament_type[0]}_{print_time}.gcode",
+    "filter_out_gap_fill": 0.1,
+    "gap_fill": true,
+    "infill_wall_overlap": 50,
+    "initial_layer_height": 0.25,
+    "post_process": "",
+    "prime_tower_width": 45,
+    "skirt_loops": 0,
+    "support_bottom_z_distance": 0.16,
+    "support_interface_spacing": 0.2,
+    "support_top_z_distance": 0.16,
+    "support_type": "tree"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: 0.20mm Standard @FF AD5X"
+}

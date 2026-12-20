@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "iq.process.0_30mm_standard_iq_tiq2_0_6_nozzle",
+  "type": "process",
+  "name": "0.30mm Standard",
+  "inherits": "iq.process.fdm_process_tiq_common",
+  "origin": "system",
+  "compatible": "(has_tag('model:iq.tiq2') || has_tag('model:iq.tiq8')) && has_tag('nozzle:0.6')",
+  "settings": {
+    "bridge_speed": 30,
+    "gap_fill_speed": 50,
+    "infill_line_width": 0.6,
+    "initial_layer_height": 0.3,
+    "initial_layer_infill_speed": 55,
+    "initial_layer_line_width": 0.72,
+    "initial_layer_speed": 35,
+    "inner_wall_line_width": 0.6,
+    "inner_wall_speed": 150,
+    "internal_solid_infill_line_width": 0.6,
+    "layer_height": 0.3,
+    "line_width": 0.6,
+    "outer_wall_line_width": 0.6,
+    "solid_infill_speed": 150,
+    "sparse_infill_speed": 100,
+    "support_line_width": 0.576,
+    "top_surface_line_width": 0.6,
+    "wall_loops": 2
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile iQ 2.4.0.5: 0.30mm Standard @iQ TiQ2 (0.6 Nozzle)"
+}

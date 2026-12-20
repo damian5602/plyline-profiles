@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "rh3d.model.e3ngv1_2s",
+  "type": "printer_model",
+  "name": "E3NG v1.2S",
+  "origin": "system",
+  "metadata": {
+    "vendor": "RH3D",
+    "model": "E3NG v1.2S",
+    "nozzles": [
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6
+    ],
+    "cover": "cover/e3ngv1_2s.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile RH3D 2.4.0.6: E3NG v1.2S"
+}

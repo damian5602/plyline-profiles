@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "bambu.process.0_10mm_standard_bbl_h2s_0_2_nozzle",
+  "type": "process",
+  "name": "0.10mm Standard",
+  "inherits": "bambu.process.fdm_process_single_0_10_nozzle_0_2",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.h2s') && has_tag('nozzle:0.2')",
+  "settings": {
+    "default_acceleration": 10000,
+    "elephant_foot_compensation": 0.15,
+    "initial_layer_travel_acceleration": 6000,
+    "ironing_flow": 20,
+    "ironing_speed": 20,
+    "outer_wall_speed": 100,
+    "overhang_1_4_speed": 60,
+    "prime_tower_flat_ironing": true,
+    "small_perimeter_speed": 50,
+    "sparse_infill_acceleration": 10000,
+    "support_interface_speed": 80,
+    "top_solid_infill_flow_ratio": 1,
+    "travel_acceleration": 10000,
+    "travel_speed": 1000
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: 0.10mm Standard @BBL H2S 0.2 nozzle"
+}

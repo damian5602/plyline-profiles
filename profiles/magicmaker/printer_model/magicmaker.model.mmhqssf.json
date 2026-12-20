@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "magicmaker.model.mmhqssf",
+  "type": "printer_model",
+  "name": "MM hqs SF",
+  "origin": "system",
+  "metadata": {
+    "vendor": "MagicMaker",
+    "model": "MM hqs SF",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/mmhqssf.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile MagicMaker 2.4.0.6: MM hqs SF"
+}

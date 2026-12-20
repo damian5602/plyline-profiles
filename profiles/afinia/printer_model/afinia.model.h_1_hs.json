@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "afinia.model.h_1_hs",
+  "type": "printer_model",
+  "name": "Afinia H+1(HS)",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Afinia",
+    "model": "Afinia H+1(HS)",
+    "nozzles": [
+      0.4,
+      0.6
+    ],
+    "cover": "cover/h_1_hs.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Afinia 2.4.0.6: Afinia H+1(HS)"
+}

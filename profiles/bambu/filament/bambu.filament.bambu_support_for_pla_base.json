@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_support_for_pla_base",
+  "type": "filament",
+  "name": "Bambu Support For PLA @base",
+  "inherits": "bambu.filament.fdm_filament_pla",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "cool_plate_temp": 40,
+    "cool_plate_temp_initial_layer": 40,
+    "filament_cost": 39.98,
+    "filament_density": 1.3,
+    "filament_is_support": true,
+    "filament_vendor": "Bambu Lab",
+    "slow_down_layer_time": 8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu Support For PLA @base"
+}

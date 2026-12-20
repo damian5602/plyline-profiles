@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "prusa.mk4s.0.8",
+  "type": "printer",
+  "name": "Prusa MK4S 0.8 nozzle",
+  "inherits": "prusa.printer.fdm_machine_common_mk4s",
+  "origin": "system",
+  "tags": [
+    "vendor:prusa",
+    "model:prusa.mk4s",
+    "nozzle:0.8"
+  ],
+  "printer_model": "prusa.model.mk4s",
+  "settings": {
+    "deretraction_speed": 15,
+    "max_layer_height": 0.6,
+    "min_layer_height": 0.2,
+    "nozzle_diameter": 0.8,
+    "retract_before_wipe": 50,
+    "retraction_length": 0.6,
+    "retraction_speed": 25,
+    "wipe": true,
+    "z_hop": 0.25
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Prusa MK4S 0.8 nozzle"
+}

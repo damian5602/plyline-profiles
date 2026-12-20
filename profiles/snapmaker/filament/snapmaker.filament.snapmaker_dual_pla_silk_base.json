@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_dual_pla_silk_base",
+  "type": "filament",
+  "name": "Snapmaker Dual PLA Silk @base",
+  "inherits": "snapmaker.filament.fdm_filament_pla",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_temperature_initial_layer": 65,
+    "filament_cooling_final_speed": 60,
+    "filament_cooling_initial_speed": 35,
+    "filament_cooling_moves": 2,
+    "filament_cost": 70,
+    "filament_density": 1.32,
+    "filament_loading_speed": 35,
+    "filament_loading_speed_start": 35,
+    "filament_max_volumetric_speed": 12,
+    "filament_unloading_speed": 35,
+    "filament_unloading_speed_start": 35,
+    "nozzle_temperature": 230,
+    "nozzle_temperature_initial_layer": 230
+  },
+  "overrides": {
+    "retraction_length": 0.5
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker Dual PLA Silk @base"
+}

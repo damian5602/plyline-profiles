@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "qidi.x_max3.0.2",
+  "type": "printer",
+  "name": "Qidi X-Max 3 0.2 nozzle",
+  "inherits": "qidi.printer.x_max3_common",
+  "origin": "system",
+  "tags": [
+    "vendor:qidi",
+    "model:qidi.x_max3",
+    "nozzle:0.2"
+  ],
+  "printer_model": "qidi.model.x_max3",
+  "settings": {
+    "max_layer_height": 0.14,
+    "min_layer_height": 0.04,
+    "nozzle_diameter": 0.2,
+    "retract_before_travel": 1,
+    "retract_length_toolchange": 2,
+    "retraction_length": 0.4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: Qidi X-Max 3 0.2 nozzle"
+}

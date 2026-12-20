@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "volumic.filament.pa6_cf20_performance",
+  "type": "filament",
+  "name": "PA6 CF20 (Performance)",
+  "inherits": "volumic.filament.fdm_filament_pa",
+  "origin": "system",
+  "compatible": "has_tag('model:volumic.exo42idre') || has_tag('model:volumic.exo42performance') || has_tag('model:volumic.exo65idre') || has_tag('model:volumic.exo65performance') || has_tag('model:volumic.sh65idre') || has_tag('model:volumic.sh65performance') || has_tag('model:volumic.vs30sc2performance')",
+  "settings": {
+    "bed_temperature": 45,
+    "bed_temperature_initial_layer": 45,
+    "fan_max_speed": 30,
+    "filament_density": 1.14,
+    "filament_flow_ratio": 0.96,
+    "filament_max_volumetric_speed": 36,
+    "filament_type": "OTHER",
+    "nozzle_temperature": 270,
+    "nozzle_temperature_initial_layer": 270,
+    "nozzle_temperature_range_high": 290,
+    "nozzle_temperature_range_low": 240
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Volumic 2.4.0.5: PA6 CF20 (Performance)"
+}

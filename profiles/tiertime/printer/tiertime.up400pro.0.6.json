@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tiertime.up400pro.0.6",
+  "type": "printer",
+  "name": "Tiertime UP400 Pro 0.6 nozzle",
+  "inherits": "tiertime.printer.up400pro_common",
+  "origin": "system",
+  "tags": [
+    "vendor:tiertime",
+    "model:tiertime.up400pro",
+    "nozzle:0.6"
+  ],
+  "printer_model": "tiertime.model.up400pro",
+  "settings": {
+    "max_layer_height": 0.42,
+    "min_layer_height": 0.12,
+    "nozzle_diameter": 0.6,
+    "retract_before_travel": 3,
+    "retraction_length": 1.4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Tiertime 2.4.0.5: Tiertime UP400 Pro 0.6 nozzle"
+}

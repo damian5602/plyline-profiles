@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "flyingbear.filament.flyingbear_tpu_s1",
+  "type": "filament",
+  "name": "FlyingBear TPU",
+  "inherits": "flyingbear.filament.fdm_filament_tpu_s1",
+  "origin": "system",
+  "compatible": "has_tag('model:flyingbear.s1')",
+  "settings": {
+    "filament_flow_ratio": 0.94,
+    "filament_max_volumetric_speed": 3,
+    "pressure_advance": 0.13
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FlyingBear 2.4.0.6: FlyingBear TPU @S1"
+}

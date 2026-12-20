@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "lulzbot.filament.generic_abs_lulzbot",
+  "type": "filament",
+  "name": "Generic ABS @Lulzbot",
+  "inherits": "lulzbot.filament.fdm_filament_abs",
+  "origin": "system",
+  "compatible": "has_tag('model:lulzbot.taz4or5') || has_tag('model:lulzbot.taz6') || has_tag('model:lulzbot.tazprodual')",
+  "settings": {
+    "filament_diameter": 2.85,
+    "filament_max_volumetric_speed": 6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Lulzbot 2.4.0.6: Generic ABS @Lulzbot"
+}

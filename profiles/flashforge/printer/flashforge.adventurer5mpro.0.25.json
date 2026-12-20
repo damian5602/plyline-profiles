@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "flashforge.adventurer5mpro.0.25",
+  "type": "printer",
+  "name": "Flashforge Adventurer 5M Pro 0.25 Nozzle",
+  "inherits": "flashforge.printer.adventurer5mpro_common",
+  "origin": "system",
+  "tags": [
+    "vendor:flashforge",
+    "model:flashforge.adventurer5mpro",
+    "nozzle:0.25"
+  ],
+  "printer_model": "flashforge.model.adventurer5mpro",
+  "settings": {
+    "max_layer_height": 0.14,
+    "nozzle_diameter": 0.25,
+    "nozzle_type": "stainless_steel",
+    "retraction_length": 1,
+    "start_gcode": "M190 S{bed_temperature_initial_layer_single}\nM109 S{nozzle_temperature_initial_layer}\nG90\nM83\nG1 Z5 F6000\nG90 E0\nM83\nG1 E-1 F600\nG1 E8 F300\nG1 X85 Y110 Z0.2 F1200\nG1 X-110 E15 F2400\nG1 Y0 E4 F2400\nG1 X-109.6 F2400\nG1 Y110 E5 F2400\nG92 E0",
+    "z_hop": 0.3
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: Flashforge Adventurer 5M Pro 0.25 Nozzle"
+}

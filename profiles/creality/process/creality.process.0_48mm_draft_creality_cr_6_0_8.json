@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "creality.process.0_48mm_draft_creality_cr_6_0_8",
+  "type": "process",
+  "name": "0.48mm Draft",
+  "inherits": "creality.process.fdm_process_creality_common",
+  "origin": "system",
+  "compatible": "(has_tag('model:creality.cr_6max') || has_tag('model:creality.cr_6se')) && has_tag('nozzle:0.8')",
+  "settings": {
+    "infill_line_width": 0.8,
+    "initial_layer_height": 0.48,
+    "initial_layer_line_width": 0.8,
+    "inner_wall_line_width": 0.8,
+    "internal_solid_infill_line_width": 0.8,
+    "layer_height": 0.48,
+    "line_width": 0.8,
+    "outer_wall_line_width": 0.8,
+    "support_line_width": 0.8,
+    "top_shell_layers": 4,
+    "top_surface_line_width": 0.8,
+    "travel_acceleration": 500
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: 0.48mm Draft @Creality CR-6 0.8"
+}

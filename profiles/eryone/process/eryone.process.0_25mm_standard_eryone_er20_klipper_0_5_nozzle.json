@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "eryone.process.0_25mm_standard_eryone_er20_klipper_0_5_nozzle",
+  "type": "process",
+  "name": "0.25mm Standard",
+  "inherits": "eryone.process.fdm_process_er20_klipper_0_25_nozzle_0_5",
+  "origin": "system",
+  "compatible": "has_tag('model:eryone.er20klipper') && has_tag('nozzle:0.5')",
+  "settings": {
+    "infill_combination_max_layer_height": 0.5
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Eryone 2.4.0.7: 0.25mm Standard @Eryone ER20 Klipper 0.5 nozzle"
+}

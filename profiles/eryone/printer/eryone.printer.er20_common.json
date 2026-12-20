@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "eryone.printer.er20_common",
+  "type": "printer",
+  "name": "Eryone ER20 (common)",
+  "inherits": "eryone.printer.fdm_machine_eryone_er20_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "printer_model": "Eryone ER20"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Eryone 2.4.0.7: Eryone ER20 (common)"
+}

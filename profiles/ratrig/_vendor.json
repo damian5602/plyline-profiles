@@ -1,0 +1,6 @@
+{
+  "vendor": "ratrig",
+  "version": "2.2.0",
+  "name": "RatRig",
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"Ratrig\" 2.4.0.7 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 67 printers (21 models), 20 filaments, 41 processes."
+}

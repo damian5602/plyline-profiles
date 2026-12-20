@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "elegoo.filament.elegoo_pla_basic_elegoo_giga",
+  "type": "filament",
+  "name": "Elegoo PLA Basic",
+  "inherits": "elegoo.filament.elegoo_pla_basic_base",
+  "origin": "system",
+  "compatible": "has_tag('model:elegoo.orangestormgiga')",
+  "settings": {
+    "filament_max_volumetric_speed": 21,
+    "nozzle_temperature": 220,
+    "nozzle_temperature_initial_layer": 220,
+    "nozzle_temperature_range_high": 230,
+    "pressure_advance": 0.024,
+    "slow_down_layer_time": 4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo PLA Basic @Elegoo Giga"
+}

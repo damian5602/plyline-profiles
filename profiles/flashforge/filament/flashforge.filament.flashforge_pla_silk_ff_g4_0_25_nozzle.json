@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "flashforge.filament.flashforge_pla_silk_ff_g4_0_25_nozzle",
+  "type": "filament",
+  "name": "Flashforge PLA Silk @FF G4 0.25 nozzle",
+  "inherits": "flashforge.filament.flashforge_pla_ff_ad5m_0_25_nozzle",
+  "origin": "system",
+  "compatible": "has_tag('printer:flashforge.guider4.0.25')",
+  "settings": {
+    "additional_cooling_fan_speed": 40,
+    "bed_temperature": 55,
+    "bed_temperature_initial_layer": 55,
+    "complete_print_exhaust_fan_speed": 40,
+    "during_print_exhaust_fan_speed": 40,
+    "filament_flow_ratio": 0.97,
+    "filament_max_volumetric_speed": 12,
+    "nozzle_temperature": 210,
+    "nozzle_temperature_initial_layer": 210,
+    "nozzle_temperature_range_high": 240,
+    "overhang_fan_threshold": "50%",
+    "pressure_advance": 0.035,
+    "slow_down_min_speed": 20
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: Flashforge PLA Silk @FF G4 0.25 nozzle"
+}

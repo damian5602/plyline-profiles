@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "flashforge.model.artemis",
+  "type": "printer_model",
+  "name": "Flashforge Artemis",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Flashforge",
+    "model": "Flashforge Artemis",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/artemis.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: Flashforge Artemis"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "creality.hi.0.4",
+  "type": "printer",
+  "name": "Creality Hi 0.4 nozzle",
+  "inherits": "creality.printer.hi_common",
+  "origin": "system",
+  "tags": [
+    "vendor:creality",
+    "model:creality.hi",
+    "nozzle:0.4"
+  ],
+  "printer_model": "creality.model.hi",
+  "settings": {
+    "nozzle_diameter": 0.4,
+    "retract_before_travel": 0.5,
+    "retract_lift_below": 299,
+    "retraction_length": 0.8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: Creality Hi 0.4 nozzle"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "re3d.terabot4.0.8",
+  "type": "printer",
+  "name": "re3D Terabot 4 0.8 nozzle",
+  "inherits": "re3d.printer.terabot4_common",
+  "origin": "system",
+  "tags": [
+    "vendor:re3d",
+    "model:re3d.terabot4",
+    "nozzle:0.8"
+  ],
+  "printer_model": "re3d.model.terabot4",
+  "settings": {
+    "max_layer_height": 0.6,
+    "nozzle_diameter": 0.8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile re3D 3.0.0.13: re3D Terabot 4 0.8 nozzle"
+}

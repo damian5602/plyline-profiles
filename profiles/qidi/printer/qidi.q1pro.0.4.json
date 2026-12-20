@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "qidi.q1pro.0.4",
+  "type": "printer",
+  "name": "Qidi Q1 Pro 0.4 nozzle",
+  "inherits": "qidi.printer.q1pro_common",
+  "origin": "system",
+  "tags": [
+    "vendor:qidi",
+    "model:qidi.q1pro",
+    "nozzle:0.4"
+  ],
+  "printer_model": "qidi.model.q1pro",
+  "settings": {
+    "max_layer_height": 0.32,
+    "min_layer_height": 0.08,
+    "nozzle_diameter": 0.4,
+    "retract_before_travel": 1,
+    "retract_length_toolchange": 2,
+    "retraction_length": 0.8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: Qidi Q1 Pro 0.4 nozzle"
+}

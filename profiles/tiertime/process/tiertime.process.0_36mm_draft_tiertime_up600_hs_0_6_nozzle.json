@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "tiertime.process.0_36mm_draft_tiertime_up600_hs_0_6_nozzle",
+  "type": "process",
+  "name": "0.36mm Draft",
+  "inherits": "tiertime.process.fdm_process_tiertime_0_36_nozzle_0_6_hs",
+  "origin": "system",
+  "compatible": "has_tag('model:tiertime.up600hs') && has_tag('nozzle:0.6')",
+  "settings": {
+    "elephant_foot_compensation": 0.15
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Tiertime 2.4.0.5: 0.36mm Draft @Tiertime UP600 HS 0.6 nozzle"
+}

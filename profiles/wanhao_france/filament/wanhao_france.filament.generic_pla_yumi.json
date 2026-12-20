@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "wanhao_france.filament.generic_pla_yumi",
+  "type": "filament",
+  "name": "Generic PLA @Yumi",
+  "inherits": "wanhao_france.filament.fdm_filament_pla",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_flow_ratio": 0.98,
+    "filament_max_volumetric_speed": 12,
+    "slow_down_layer_time": 8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Wanhao France 2.4.0.7: Generic PLA @Yumi"
+}

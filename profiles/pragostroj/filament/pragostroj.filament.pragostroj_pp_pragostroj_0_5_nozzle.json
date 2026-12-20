@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "pragostroj.filament.pragostroj_pp_pragostroj_0_5_nozzle",
+  "type": "filament",
+  "name": "Pragostroj PP",
+  "inherits": "pragostroj.filament.fdm_filament_pp",
+  "origin": "system",
+  "compatible": "(has_tag('model:pragostroj.kinarb1hb') || has_tag('model:pragostroj.kinarb2hb')) && (has_tag('nozzle:0.5') || has_tag('nozzle:0.8'))",
+  "settings": {
+    "bed_temperature": 40,
+    "bed_temperature_initial_layer": 40,
+    "filament_flow_ratio": 1.1,
+    "filament_ramming_parameters": "120 100 6.6 6.8 7.2 7.6 7.9 8.2 8.7 9.4 9.9 10.0| 0.05 6.6 0.45 6.8 0.95 7.8 1.45 8.3 1.95 9.7 2.45 10 2.95 7.6 3.45 7.6 3.95 7.6 4.45 7.6 4.95 7.6",
+    "filament_shrink": 101,
+    "filament_vendor": "Pragostroj",
+    "nozzle_temperature": 240,
+    "nozzle_temperature_initial_layer": 240,
+    "pressure_advance": 0.05
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Pragostroj 1.0.1.1: Pragostroj PP @Pragostroj 0.5 nozzle"
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "prusa.mk4shf.0.4",
+  "type": "printer",
+  "name": "Prusa MK4S HF0.4 nozzle",
+  "inherits": "prusa.printer.mk4shf_common",
+  "origin": "system",
+  "tags": [
+    "vendor:prusa",
+    "model:prusa.mk4shf",
+    "nozzle:0.4"
+  ],
+  "printer_model": "prusa.model.mk4shf",
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Prusa MK4S HF0.4 nozzle"
+}

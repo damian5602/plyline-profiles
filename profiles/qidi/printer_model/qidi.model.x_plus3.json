@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "qidi.model.x_plus3",
+  "type": "printer_model",
+  "name": "Qidi X-Plus 3",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Qidi",
+    "model": "Qidi X-Plus 3",
+    "nozzles": [
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/x_plus3.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: Qidi X-Plus 3"
+}

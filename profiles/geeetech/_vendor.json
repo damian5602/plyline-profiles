@@ -1,0 +1,6 @@
+{
+  "vendor": "geeetech",
+  "version": "2.2.0",
+  "name": "Geeetech",
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"Geeetech\" 2.4.0.2 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 43 printers (16 models), 0 filaments, 51 processes."
+}

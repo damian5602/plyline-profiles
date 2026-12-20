@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "snapmaker.model.a250dualqskit",
+  "type": "printer_model",
+  "name": "Snapmaker A250 Dual QSKit",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Snapmaker",
+    "model": "Snapmaker A250 Dual QSKit",
+    "nozzles": [
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/a250dualqskit.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker A250 Dual QSKit"
+}

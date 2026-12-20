@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "elegoo.process.0_16mm_extra_fine_elegoo_c_0_8_nozzle",
+  "type": "process",
+  "name": "0.16mm Extra Fine",
+  "inherits": "elegoo.process.fdm_process_elegoo_08040",
+  "origin": "system",
+  "compatible": "has_tag('model:elegoo.centauri') && has_tag('nozzle:0.8')",
+  "settings": {
+    "filename_format": "EC_{nozzle_diameter[0]}_{input_filename_base}_{filament_name}_{layer_height}_{print_time}.gcode",
+    "initial_layer_height": 0.3,
+    "layer_height": 0.16,
+    "min_width_top_surface": 0.4,
+    "sparse_infill_pattern": "rectilinear"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: 0.16mm Extra Fine @Elegoo C 0.8 nozzle"
+}

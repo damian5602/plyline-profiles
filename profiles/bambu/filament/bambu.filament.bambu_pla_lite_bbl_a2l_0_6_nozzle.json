@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_pla_lite_bbl_a2l_0_6_nozzle",
+  "type": "filament",
+  "name": "Bambu PLA Lite @BBL A2L 0.6 nozzle",
+  "inherits": "bambu.filament.bambu_pla_lite_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.a2l') && has_tag('nozzle:0.6')",
+  "settings": {
+    "eng_plate_temp": 55,
+    "eng_plate_temp_initial_layer": 55,
+    "fan_cooling_layer_time": 80,
+    "fan_max_speed": 80,
+    "fan_min_speed": 60,
+    "filament_flush_temp": 0,
+    "filament_start_gcode": "",
+    "nozzle_temperature": 220,
+    "nozzle_temperature_initial_layer": 220,
+    "overhang_fan_threshold": "25%",
+    "slow_down_layer_time": 6
+  },
+  "overrides": {
+    "long_retractions_when_cut": true,
+    "retraction_distances_when_cut": 18,
+    "wipe": true,
+    "wipe_distance": 1,
+    "z_hop_types": "spiral"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu PLA Lite @BBL A2L 0.6 nozzle"
+}

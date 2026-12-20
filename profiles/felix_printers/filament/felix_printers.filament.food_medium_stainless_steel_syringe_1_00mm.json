@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "felix_printers.filament.food_medium_stainless_steel_syringe_1_00mm",
+  "type": "filament",
+  "name": "Food Medium Stainless Steel Syringe",
+  "inherits": "felix_printers.filament.fdm_filament_food",
+  "origin": "system",
+  "compatible": "(has_tag('model:felix_printers.fooddouble') || has_tag('model:felix_printers.foodsingle') || has_tag('model:felix_printers.foodswitch')) && has_tag('nozzle:1.0')",
+  "settings": {
+    "filament_flow_ratio": 1.05,
+    "filament_max_volumetric_speed": 27,
+    "filament_vendor": "FELIX Printers"
+  },
+  "overrides": {
+    "deretraction_speed": 10,
+    "retract_length_toolchange": 2,
+    "retract_restart_extra": 0,
+    "retract_restart_extra_toolchange": 0,
+    "retraction_length": 1,
+    "retraction_speed": 10,
+    "wipe_distance": 1.5
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FELIX Printers 1.0.0.0: Food Medium Stainless Steel Syringe @1.00mm"
+}

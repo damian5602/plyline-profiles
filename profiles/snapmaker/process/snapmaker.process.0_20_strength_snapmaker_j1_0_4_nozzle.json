@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "snapmaker.process.0_20_strength_snapmaker_j1_0_4_nozzle",
+  "type": "process",
+  "name": "0.20 Strength",
+  "inherits": "snapmaker.process.fdm_process_idex",
+  "origin": "system",
+  "compatible": "has_tag('model:snapmaker.j1') && has_tag('nozzle:0.4')",
+  "settings": {
+    "bottom_shell_layers": 4,
+    "elephant_foot_compensation": 0.15,
+    "sparse_infill_density": 25,
+    "wall_loops": 6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: 0.20 Strength @Snapmaker J1 (0.4 nozzle)"
+}

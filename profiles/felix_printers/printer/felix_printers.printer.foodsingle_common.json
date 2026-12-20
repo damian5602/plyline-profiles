@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "felix_printers.printer.foodsingle_common",
+  "type": "printer",
+  "name": "FELIX Food Single (common)",
+  "inherits": "felix_printers.printer.fdm_felix_food_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "printer_model": "FELIX Food Single",
+    "single_extruder_multi_material": false
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FELIX Printers 1.0.0.0: FELIX Food Single (common)"
+}

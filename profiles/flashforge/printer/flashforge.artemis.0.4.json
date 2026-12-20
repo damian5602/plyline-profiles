@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "flashforge.artemis.0.4",
+  "type": "printer",
+  "name": "Flashforge Artemis 0.4 Nozzle",
+  "inherits": "flashforge.printer.fdm_artemis_common",
+  "origin": "system",
+  "tags": [
+    "vendor:flashforge",
+    "model:flashforge.artemis",
+    "nozzle:0.4"
+  ],
+  "printer_model": "flashforge.model.artemis",
+  "settings": {
+    "auxiliary_fan": false,
+    "extruder_count": 1,
+    "min_layer_height": 0.12,
+    "nozzle_diameter": 0.4,
+    "printer_model": "Flashforge Artemis",
+    "retraction_length": 1.2,
+    "wipe": false
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: Flashforge Artemis 0.4 Nozzle"
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "goofoo.velo.0.4",
+  "type": "printer",
+  "name": "Goofoo Velo+ 0.4 nozzle",
+  "inherits": "goofoo.printer.velo_common",
+  "origin": "system",
+  "tags": [
+    "vendor:goofoo",
+    "model:goofoo.velo",
+    "nozzle:0.4"
+  ],
+  "printer_model": "goofoo.model.velo",
+  "source": "OrcaSlicer 2.5.0 vendor profile Goofoo 2.4.0.1: Goofoo Velo+ 0.4 nozzle"
+}

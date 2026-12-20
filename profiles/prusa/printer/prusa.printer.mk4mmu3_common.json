@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "prusa.printer.mk4mmu3_common",
+  "type": "printer",
+  "name": "Prusa MK4 MMU3 (common)",
+  "inherits": "prusa.printer.fdm_machine_common_mk4_mmu3",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "printer_notes": "Don't remove the following keywords! These keywords are used in the \"compatible printer\" condition of the print and filament profiles to link the particular print and filament profiles to this printer profile.\nPRINTER_MODEL_MK4IS\nPRINTER_MODEL_MK4MMU3\nPG"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Prusa MK4 MMU3 (common)"
+}

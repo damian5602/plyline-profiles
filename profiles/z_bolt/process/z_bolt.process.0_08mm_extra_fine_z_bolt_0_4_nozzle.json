@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "z_bolt.process.0_08mm_extra_fine_z_bolt_0_4_nozzle",
+  "type": "process",
+  "name": "0.08mm Extra Fine",
+  "inherits": "z_bolt.process.fdm_process_zbolt_0_08",
+  "origin": "system",
+  "compatible": "has_tag('model:z_bolt.s300') || has_tag('model:z_bolt.s300dual') || has_tag('model:z_bolt.s400') || has_tag('model:z_bolt.s400dual')",
+  "source": "OrcaSlicer 2.5.0 vendor profile Z-Bolt 2.4.0.4: 0.08mm Extra Fine @Z-Bolt 0.4 nozzle"
+}

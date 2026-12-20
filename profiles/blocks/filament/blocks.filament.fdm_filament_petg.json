@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "blocks.filament.fdm_filament_petg",
+  "type": "filament",
+  "name": "fdm_filament_petg",
+  "inherits": "blocks.filament.fdm_filament_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_temperature": 70,
+    "bed_temperature_initial_layer": 70,
+    "fan_cooling_layer_time": 30,
+    "fan_max_speed": 90,
+    "fan_min_speed": 40,
+    "filament_cost": 30,
+    "filament_density": 1.27,
+    "filament_flow_ratio": 0.95,
+    "filament_max_volumetric_speed": 10,
+    "filament_type": "PETG",
+    "nozzle_temperature": 245,
+    "nozzle_temperature_initial_layer": 255,
+    "nozzle_temperature_range_high": 270,
+    "nozzle_temperature_range_low": 220,
+    "overhang_fan_speed": 90,
+    "overhang_fan_threshold": "25%",
+    "pressure_advance": 0.03,
+    "reduce_fan_stop_start_freq": true,
+    "slow_down_min_speed": 20,
+    "temperature_vitrification": 160
+  },
+  "overrides": {
+    "retract_before_travel": 0,
+    "retraction_length": 1.8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Blocks 2.4.0.15: fdm_filament_petg"
+}

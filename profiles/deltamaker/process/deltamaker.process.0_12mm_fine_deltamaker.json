@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "deltamaker.process.0_12mm_fine_deltamaker",
+  "type": "process",
+  "name": "0.12mm Fine",
+  "inherits": "deltamaker.process.fdm_process_common",
+  "origin": "system",
+  "compatible": "has_tag('vendor:deltamaker')",
+  "settings": {
+    "bottom_shell_layers": 6,
+    "detect_thin_wall": true,
+    "infill_wall_overlap": 35,
+    "ironing_flow": 15,
+    "ironing_spacing": 0.1,
+    "layer_height": 0.12,
+    "skirt_distance": 3,
+    "skirt_height": 1,
+    "top_shell_layers": 8,
+    "travel_speed": 150,
+    "tree_support_branch_angle": 40
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile DeltaMaker 2.4.0.4: 0.12mm Fine @DeltaMaker"
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.polylite_abs_qidi_x_plus_5_0_8_nozzle",
+  "type": "filament",
+  "name": "PolyLite ABS @Qidi X-Plus 5 0.8 nozzle",
+  "inherits": "qidi.filament.polylite_abs_x_plus_5_series",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.x_plus5') && has_tag('nozzle:0.8')",
+  "settings": {
+    "pressure_advance": 0.01,
+    "slow_down_min_speed": 10
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: PolyLite ABS @Qidi X-Plus 5 0.8 nozzle"
+}

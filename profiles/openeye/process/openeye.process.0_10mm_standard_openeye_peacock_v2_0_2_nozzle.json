@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "openeye.process.0_10mm_standard_openeye_peacock_v2_0_2_nozzle",
+  "type": "process",
+  "name": "0.10mm Standard",
+  "inherits": "openeye.process.fdm_process_openeye_0_10_nozzle_0_2",
+  "origin": "system",
+  "compatible": "has_tag('model:openeye.peacockv2') && has_tag('nozzle:0.2')",
+  "settings": {
+    "default_acceleration": 8000,
+    "initial_layer_speed": 40,
+    "prime_tower_brim_width": 3,
+    "sparse_infill_acceleration": 8000
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile OpenEYE 2.4.0.4: 0.10mm Standard @OpenEYE Peacock V2 0.2 nozzle"
+}

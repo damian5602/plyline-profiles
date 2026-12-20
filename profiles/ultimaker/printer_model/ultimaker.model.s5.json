@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "ultimaker.model.s5",
+  "type": "printer_model",
+  "name": "UltiMaker S5",
+  "origin": "system",
+  "metadata": {
+    "vendor": "UltiMaker",
+    "model": "UltiMaker S5",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/s5.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile UltiMaker 2.4.0.6: UltiMaker S5"
+}

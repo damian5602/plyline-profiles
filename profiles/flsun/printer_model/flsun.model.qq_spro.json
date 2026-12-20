@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "flsun.model.qq_spro",
+  "type": "printer_model",
+  "name": "FLSun QQ-S Pro",
+  "origin": "system",
+  "metadata": {
+    "vendor": "FLSun",
+    "model": "FLSun QQ-S Pro",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/qq_spro.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FLSun 2.4.0.5: FLSun QQ-S Pro"
+}

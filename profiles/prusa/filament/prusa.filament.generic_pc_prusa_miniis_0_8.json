@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "prusa.filament.generic_pc_prusa_miniis_0_8",
+  "type": "filament",
+  "name": "Generic PC @Prusa MINIIS 0.8",
+  "inherits": "prusa.filament.fdm_filament_pc",
+  "origin": "system",
+  "compatible": "has_tag('model:prusa.miniis') && has_tag('nozzle:0.8')",
+  "settings": {
+    "filament_flow_ratio": 1,
+    "filament_max_volumetric_speed": 7,
+    "pressure_advance": 0.07
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Generic PC @Prusa MINIIS 0.8"
+}

@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.generic_petg_hf_bbl_a1m_0_2_nozzle",
+  "type": "filament",
+  "name": "Generic PETG HF @BBL A1M 0.2 nozzle",
+  "inherits": "bambu.filament.generic_petg_hf_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.a1mini') && has_tag('nozzle:0.2')",
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Generic PETG HF @BBL A1M 0.2 nozzle"
+}

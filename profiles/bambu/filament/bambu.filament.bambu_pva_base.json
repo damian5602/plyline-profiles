@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_pva_base",
+  "type": "filament",
+  "name": "Bambu PVA @base",
+  "inherits": "bambu.filament.fdm_filament_pva",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_cost": 73.98,
+    "filament_density": 1.27,
+    "filament_max_volumetric_speed": 4,
+    "filament_vendor": "Bambu Lab",
+    "nozzle_temperature_range_high": 250,
+    "nozzle_temperature_range_low": 210,
+    "slow_down_layer_time": 7,
+    "slow_down_min_speed": 20
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu PVA @base"
+}

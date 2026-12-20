@@ -1,0 +1,6 @@
+{
+  "vendor": "raise3d",
+  "version": "2.2.0",
+  "name": "Raise3D",
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"Raise3D\" 2.4.0.3 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 6 printers (2 models), 0 filaments, 3 processes."
+}

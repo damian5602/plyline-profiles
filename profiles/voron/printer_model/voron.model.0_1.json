@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "voron.model.0_1",
+  "type": "printer_model",
+  "name": "Voron 0.1",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Voron",
+    "model": "Voron 0.1",
+    "nozzles": [
+      0.15,
+      0.2,
+      0.25,
+      0.4,
+      0.5,
+      0.6,
+      0.8,
+      1
+    ],
+    "cover": "cover/0_1.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Voron 2.4.0.3: Voron 0.1"
+}

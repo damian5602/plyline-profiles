@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.qidi_pla_rapido_matte_qidi_x_plus_4_0_6_nozzle",
+  "type": "filament",
+  "name": "QIDI PLA Rapido Matte @Qidi X-Plus 4 0.6 nozzle",
+  "inherits": "qidi.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.x_plus4') && has_tag('nozzle:0.6')",
+  "settings": {
+    "activate_air_filtration": true,
+    "additional_cooling_fan_speed": 0,
+    "disable_fan_first_layers": 1,
+    "during_print_exhaust_fan_speed": 100,
+    "filament_density": 1.42,
+    "filament_flow_ratio": 0.98,
+    "filament_max_volumetric_speed": 24.5,
+    "full_fan_speed_layer": 3,
+    "nozzle_temperature": 200,
+    "nozzle_temperature_initial_layer": 200,
+    "pressure_advance": 0.016,
+    "slow_down_layer_time": 8,
+    "slow_down_min_speed": 20
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: QIDI PLA Rapido Matte @Qidi X-Plus 4 0.6 nozzle"
+}

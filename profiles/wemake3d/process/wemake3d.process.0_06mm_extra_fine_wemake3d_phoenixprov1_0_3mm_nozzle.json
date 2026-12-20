@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "wemake3d.process.0_06mm_extra_fine_wemake3d_phoenixprov1_0_3mm_nozzle",
+  "type": "process",
+  "name": "0.06mm Extra Fine",
+  "inherits": "wemake3d.process.fdm_process_phoenixprov1_common",
+  "origin": "system",
+  "compatible": "has_tag('model:wemake3d.phoenixprov1') && has_tag('nozzle:0.3')",
+  "settings": {
+    "initial_layer_height": 0.15,
+    "layer_height": 0.06,
+    "line_width": 0.32,
+    "outer_wall_line_width": 0.32,
+    "support_line_width": 0.4,
+    "thick_bridges": true,
+    "top_surface_line_width": 0.32
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile WEMAKE3D 2.4.0.3: 0.06mm Extra Fine @WEMAKE3D PhoenixProV1 0.3mm nozzle"
+}

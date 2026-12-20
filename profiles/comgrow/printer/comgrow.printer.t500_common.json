@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "comgrow.printer.t500_common",
+  "type": "printer",
+  "name": "Comgrow T500 (common)",
+  "inherits": "comgrow.printer.fdm_comgrow_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 500,
+    "bed_size_y": 500,
+    "extruder_count": 1,
+    "printer_model": "Comgrow T500"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Comgrow 2.4.0.6: Comgrow T500 (common)"
+}

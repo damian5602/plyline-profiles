@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "volumic.sh65idre.0.4",
+  "type": "printer",
+  "name": "SH65 IDRE (0.4 nozzle)",
+  "inherits": "volumic.printer.sh65idre_common",
+  "origin": "system",
+  "tags": [
+    "vendor:volumic",
+    "model:volumic.sh65idre",
+    "nozzle:0.4",
+    "printer:volumic.sh65idre.0.4"
+  ],
+  "printer_model": "volumic.model.sh65idre",
+  "settings": {
+    "bed_size_x": 602,
+    "single_extruder_multi_material": false,
+    "start_gcode": "START_PRINT BED={first_layer_bed_temperature} EXTRUDER={first_layer_temperature[0]} EXTRUDER1={first_layer_temperature[1]}",
+    "toolchange_gcode": ""
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Volumic 2.4.0.5: SH65 IDRE (0.4 nozzle)"
+}

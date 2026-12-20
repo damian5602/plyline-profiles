@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "comgrow.t500.0.6",
+  "type": "printer",
+  "name": "Comgrow T500 0.6 nozzle",
+  "inherits": "comgrow.printer.t500_common",
+  "origin": "system",
+  "tags": [
+    "vendor:comgrow",
+    "model:comgrow.t500",
+    "nozzle:0.6"
+  ],
+  "printer_model": "comgrow.model.t500",
+  "settings": {
+    "nozzle_diameter": 0.6,
+    "retraction_length": 1
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Comgrow 2.4.0.6: Comgrow T500 0.6 nozzle"
+}

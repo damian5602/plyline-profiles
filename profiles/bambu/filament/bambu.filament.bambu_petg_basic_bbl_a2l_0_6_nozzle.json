@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_petg_basic_bbl_a2l_0_6_nozzle",
+  "type": "filament",
+  "name": "Bambu PETG Basic @BBL A2L 0.6 nozzle",
+  "inherits": "bambu.filament.bambu_petg_basic_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.a2l') && (has_tag('nozzle:0.6') || has_tag('nozzle:0.8'))",
+  "settings": {
+    "fan_max_speed": 50,
+    "fan_min_speed": 30,
+    "filament_flow_ratio": 0.94,
+    "filament_max_volumetric_speed": 13,
+    "filament_start_gcode": "",
+    "nozzle_temperature": 245,
+    "nozzle_temperature_initial_layer": 245,
+    "overhang_fan_speed": 50,
+    "supertack_plate_temp": 65,
+    "supertack_plate_temp_initial_layer": 65
+  },
+  "overrides": {
+    "long_retractions_when_cut": true,
+    "retraction_distances_when_cut": 18,
+    "retraction_length": 0.4,
+    "wipe": true,
+    "wipe_distance": 1,
+    "z_hop": 0.2,
+    "z_hop_types": "spiral"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu PETG Basic @BBL A2L 0.6 nozzle"
+}

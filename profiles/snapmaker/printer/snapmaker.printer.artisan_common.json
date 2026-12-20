@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "snapmaker.printer.artisan_common",
+  "type": "printer",
+  "name": "Snapmaker Artisan (common)",
+  "inherits": "snapmaker.printer.fdm_a400",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "extruder_count": 2,
+    "printer_model": "Snapmaker Artisan"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker Artisan (common)"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "elegoo.filament.elegoo_pla_sparkle_elegoo_giga",
+  "type": "filament",
+  "name": "Elegoo PLA Sparkle",
+  "inherits": "elegoo.filament.elegoo_pla_sparkle_base",
+  "origin": "system",
+  "compatible": "has_tag('model:elegoo.orangestormgiga')",
+  "settings": {
+    "fan_min_speed": 80,
+    "filament_max_volumetric_speed": 18,
+    "nozzle_temperature": 220,
+    "nozzle_temperature_initial_layer": 220,
+    "nozzle_temperature_range_high": 220,
+    "pressure_advance": 0.024,
+    "slow_down_layer_time": 4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo PLA Sparkle @Elegoo Giga"
+}

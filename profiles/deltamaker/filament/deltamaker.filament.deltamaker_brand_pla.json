@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "deltamaker.filament.deltamaker_brand_pla",
+  "type": "filament",
+  "name": "DeltaMaker Brand PLA",
+  "inherits": "deltamaker.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "has_tag('vendor:deltamaker')",
+  "settings": {
+    "filament_flow_ratio": 0.987,
+    "filament_max_volumetric_speed": 12,
+    "filament_vendor": "DeltaMaker",
+    "nozzle_temperature": 230,
+    "nozzle_temperature_initial_layer": 235,
+    "nozzle_temperature_range_high": 235,
+    "nozzle_temperature_range_low": 210,
+    "slow_down_layer_time": 8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile DeltaMaker 2.4.0.4: DeltaMaker Brand PLA"
+}

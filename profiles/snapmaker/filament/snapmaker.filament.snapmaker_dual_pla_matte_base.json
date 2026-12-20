@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_dual_pla_matte_base",
+  "type": "filament",
+  "name": "Snapmaker Dual PLA Matte @base",
+  "inherits": "snapmaker.filament.fdm_filament_pla",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_cooling_final_speed": 60,
+    "filament_cooling_initial_speed": 35,
+    "filament_cooling_moves": 2,
+    "filament_density": 1.32,
+    "filament_loading_speed": 35,
+    "filament_loading_speed_start": 35,
+    "filament_max_volumetric_speed": 9.6,
+    "filament_unloading_speed": 35,
+    "filament_unloading_speed_start": 35,
+    "nozzle_temperature_initial_layer": 215
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker Dual PLA Matte @base"
+}

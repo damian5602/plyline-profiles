@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "elegoo.neptune4max.0.4",
+  "type": "printer",
+  "name": "Elegoo Neptune 4 Max 0.4 nozzle",
+  "inherits": "elegoo.printer.neptune4max_common",
+  "origin": "system",
+  "tags": [
+    "vendor:elegoo",
+    "model:elegoo.neptune4max",
+    "nozzle:0.4"
+  ],
+  "printer_model": "elegoo.model.neptune4max",
+  "settings": {
+    "max_layer_height": 0.28,
+    "min_layer_height": 0.08
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo Neptune 4 Max 0.4 nozzle"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "seemecnc.rostockmaxv3_2.0.4",
+  "type": "printer",
+  "name": "SeeMeCNC RostockMAX v3.2 0.4 nozzle",
+  "inherits": "seemecnc.printer.rostockmaxv3_2_common",
+  "origin": "system",
+  "tags": [
+    "vendor:seemecnc",
+    "model:seemecnc.rostockmaxv3_2",
+    "nozzle:0.4"
+  ],
+  "printer_model": "seemecnc.model.rostockmaxv3_2",
+  "settings": {
+    "max_layer_height": 0.32,
+    "nozzle_diameter": 0.4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile SeeMeCNC 2.4.0.6: SeeMeCNC RostockMAX v3.2 0.4 nozzle"
+}

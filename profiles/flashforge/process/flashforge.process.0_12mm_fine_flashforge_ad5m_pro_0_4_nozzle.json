@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "flashforge.process.0_12mm_fine_flashforge_ad5m_pro_0_4_nozzle",
+  "type": "process",
+  "name": "0.12mm Fine @Flashforge AD5M Pro 0.4 Nozzle",
+  "inherits": "flashforge.process.fdm_process_flashforge_0_20",
+  "origin": "system",
+  "compatible": "has_tag('model:flashforge.creator5') || has_tag('model:flashforge.creator5pro') || (has_tag('model:flashforge.ad5x') || has_tag('model:flashforge.adventurer5mpro') || has_tag('model:flashforge.adventurera5')) && has_tag('nozzle:0.4') || has_tag('printer:flashforge.guider4.0.4') || has_tag('printer:flashforge.guider4pro.0.4')",
+  "settings": {
+    "bridge_flow": 0.95,
+    "exclude_object_tolerance": 0.2,
+    "infill_wall_overlap": 30,
+    "initial_layer_height": 0.3,
+    "layer_height": 0.12,
+    "only_one_wall_top": false,
+    "post_process": "",
+    "skirt_loops": 0,
+    "support_base_pattern_spacing": 2,
+    "support_bottom_interface_spacing": 0.3,
+    "support_bottom_z_distance": 0.15,
+    "support_interface_spacing": 0.3,
+    "support_line_width": 0.4,
+    "support_top_z_distance": 0.15
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: 0.12mm Fine @Flashforge AD5M Pro 0.4 Nozzle"
+}

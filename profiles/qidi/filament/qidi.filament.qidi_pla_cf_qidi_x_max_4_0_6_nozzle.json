@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.qidi_pla_cf_qidi_x_max_4_0_6_nozzle",
+  "type": "filament",
+  "name": "QIDI PLA-CF @Qidi X-Max 4 0.6 nozzle",
+  "inherits": "qidi.filament.qidi_pla_cf_x_max_4_series",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.x_max4') && has_tag('nozzle:0.6')",
+  "settings": {
+    "pressure_advance": 0.012
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: QIDI PLA-CF @Qidi X-Max 4 0.6 nozzle"
+}

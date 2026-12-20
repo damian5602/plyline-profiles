@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_j1_abs_0_8_nozzle",
+  "type": "filament",
+  "name": "Snapmaker J1 ABS",
+  "inherits": "snapmaker.filament.snapmaker_j1_abs_base",
+  "origin": "system",
+  "compatible": "has_tag('model:snapmaker.j1') && has_tag('nozzle:0.8')",
+  "settings": {
+    "filament_max_volumetric_speed": 16,
+    "slow_down_min_speed": 10
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker J1 ABS @0.8 nozzle"
+}

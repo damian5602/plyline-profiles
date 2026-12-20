@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "elegoo.filament.elegoo_asa_en4_series",
+  "type": "filament",
+  "name": "Elegoo ASA @EN4 Series",
+  "inherits": "elegoo.filament.elegoo_asa_base",
+  "origin": "system",
+  "compatible": "has_tag('model:elegoo.neptune4') || has_tag('model:elegoo.neptune4max') || has_tag('model:elegoo.neptune4plus') || has_tag('model:elegoo.neptune4pro')",
+  "settings": {
+    "nozzle_temperature": 270,
+    "nozzle_temperature_initial_layer": 270
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo ASA @EN4 Series"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wanhao_france.filament.generic_petg_yumi",
+  "type": "filament",
+  "name": "Generic PETG @Yumi",
+  "inherits": "wanhao_france.filament.fdm_filament_pet",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "fan_cooling_layer_time": 30,
+    "fan_max_speed": 90,
+    "fan_min_speed": 40,
+    "filament_flow_ratio": 0.95,
+    "filament_max_volumetric_speed": 10,
+    "filament_start_gcode": "; filament start gcode\n",
+    "overhang_fan_speed": 90,
+    "overhang_fan_threshold": "25%",
+    "reduce_fan_stop_start_freq": true,
+    "slow_down_layer_time": 8,
+    "slow_down_min_speed": 10
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Wanhao France 2.4.0.7: Generic PETG @Yumi"
+}

@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "geeetech.process.0_24mm_optimal_geeetech_common_0_6_nozzle",
+  "type": "process",
+  "name": "0.24mm Optimal",
+  "inherits": "geeetech.process.fdm_process_geeetech_0_24_nozzle_0_6",
+  "origin": "system",
+  "compatible": "(has_tag('model:geeetech.a10pro') || has_tag('model:geeetech.a20') || has_tag('model:geeetech.a30pro') || has_tag('model:geeetech.mizar') || has_tag('model:geeetech.mizarmax') || has_tag('model:geeetech.mizarpro') || has_tag('model:geeetech.mizars')) && has_tag('nozzle:0.6')",
+  "source": "OrcaSlicer 2.5.0 vendor profile Geeetech 2.4.0.2: 0.24mm Optimal @Geeetech common 0.6 nozzle"
+}

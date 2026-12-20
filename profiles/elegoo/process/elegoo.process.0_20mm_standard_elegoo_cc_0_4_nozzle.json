@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "elegoo.process.0_20mm_standard_elegoo_cc_0_4_nozzle",
+  "type": "process",
+  "name": "0.20mm Standard",
+  "inherits": "elegoo.process.fdm_process_elegoo_04020",
+  "origin": "system",
+  "compatible": "has_tag('model:elegoo.centauricarbon')",
+  "settings": {
+    "bottom_shell_layers": 3,
+    "bottom_shell_thickness": 0.6,
+    "filename_format": "ECC_{nozzle_diameter[0]}_{input_filename_base}_{filament_name}_{layer_height}_{print_time}.gcode",
+    "min_width_top_surface": 0.2,
+    "sparse_infill_pattern": "rectilinear"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: 0.20mm Standard @Elegoo CC 0.4 nozzle"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "creality.cr_10max.0.4",
+  "type": "printer",
+  "name": "Creality CR-10 Max 0.4 nozzle",
+  "inherits": "creality.printer.fdm_creality_common",
+  "origin": "system",
+  "tags": [
+    "vendor:creality",
+    "model:creality.cr_10max",
+    "nozzle:0.4"
+  ],
+  "printer_model": "creality.model.cr_10max",
+  "settings": {
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 450,
+    "bed_size_y": 450,
+    "extruder_count": 1,
+    "kinematics": "cartesian",
+    "machine_max_junction_deviation": 0.013,
+    "max_print_height": 470,
+    "nozzle_diameter": 0.4,
+    "printer_model": "Creality CR-10 Max"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: Creality CR-10 Max 0.4 nozzle"
+}

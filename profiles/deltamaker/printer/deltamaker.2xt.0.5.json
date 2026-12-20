@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "deltamaker.2xt.0.5",
+  "type": "printer",
+  "name": "DeltaMaker 2XT 0.5 nozzle",
+  "inherits": "deltamaker.printer.fdm_machine_common",
+  "origin": "system",
+  "tags": [
+    "vendor:deltamaker",
+    "model:deltamaker.2xt",
+    "nozzle:0.5"
+  ],
+  "printer_model": "deltamaker.model.2xt",
+  "settings": {
+    "bed_origin": "center",
+    "bed_shape": "rectangle",
+    "bed_size_x": 276,
+    "bed_size_y": 240,
+    "extruder_count": 1,
+    "max_print_height": 565,
+    "nozzle_diameter": 0.5,
+    "printer_model": "DeltaMaker 2XT"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile DeltaMaker 2.4.0.4: DeltaMaker 2XT 0.5 nozzle"
+}

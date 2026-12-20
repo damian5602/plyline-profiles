@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "volumic.model.vs30sc",
+  "type": "printer_model",
+  "name": "VS30SC",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Volumic",
+    "model": "VS30SC",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/vs30sc.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Volumic 2.4.0.5: VS30SC"
+}

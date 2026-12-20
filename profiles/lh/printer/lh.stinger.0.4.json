@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "lh.stinger.0.4",
+  "type": "printer",
+  "name": "LH Stinger 0.4 nozzle",
+  "inherits": "lh.printer.fdm_lh_common",
+  "origin": "system",
+  "tags": [
+    "vendor:lh",
+    "model:lh.stinger",
+    "nozzle:0.4"
+  ],
+  "printer_model": "lh.model.stinger",
+  "settings": {
+    "extruder_count": 1,
+    "nozzle_diameter": 0.4,
+    "printer_model": "LH Stinger"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile LH 2.4.0.7: LH Stinger 0.4 nozzle"
+}

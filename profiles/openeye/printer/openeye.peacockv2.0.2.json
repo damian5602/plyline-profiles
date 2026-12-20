@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "openeye.peacockv2.0.2",
+  "type": "printer",
+  "name": "OpenEYE Peacock V2 0.2 nozzle",
+  "inherits": "openeye.printer.peacockv2_common",
+  "origin": "system",
+  "tags": [
+    "vendor:openeye",
+    "model:openeye.peacockv2",
+    "nozzle:0.2"
+  ],
+  "printer_model": "openeye.model.peacockv2",
+  "settings": {
+    "max_layer_height": 0.14,
+    "min_layer_height": 0.04,
+    "nozzle_diameter": 0.2,
+    "retraction_length": 0.4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile OpenEYE 2.4.0.4: OpenEYE Peacock V2 0.2 nozzle"
+}

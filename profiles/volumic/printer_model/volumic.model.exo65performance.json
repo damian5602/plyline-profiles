@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "volumic.model.exo65performance",
+  "type": "printer_model",
+  "name": "EXO65 Performance",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Volumic",
+    "model": "EXO65 Performance",
+    "nozzles": [
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/exo65performance.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Volumic 2.4.0.5: EXO65 Performance"
+}

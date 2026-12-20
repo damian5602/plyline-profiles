@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "wanhao_france.filament.yumi_pla_bowden",
+  "type": "filament",
+  "name": "YUMI PLA Bowden",
+  "inherits": "wanhao_france.filament.generic_pla_yumi",
+  "origin": "system",
+  "compatible": "has_tag('model:wanhao_france.d12_230prom2monodual') || has_tag('model:wanhao_france.d12_230prom2monodualpooptool') || has_tag('model:wanhao_france.d12_230prosmartpadmonodual') || has_tag('model:wanhao_france.d12_230prosmartpadmonodualpooptool') || has_tag('model:wanhao_france.d12_300prom2monodual') || has_tag('model:wanhao_france.d12_300prom2monodualpooptool') || has_tag('model:wanhao_france.d12_300prosmartpadmonodual') || has_tag('model:wanhao_france.d12_300prosmartpadmonodualpooptool') || has_tag('model:wanhao_france.d12_500prom2monodual') || has_tag('model:wanhao_france.d12_500prom2monodualpooptool') || has_tag('model:wanhao_france.d12_500prosmartpadmonodual') || has_tag('model:wanhao_france.d12_500prosmartpadmonodualpooptool')",
+  "settings": {
+    "bed_temperature": 60,
+    "bed_temperature_initial_layer": 60,
+    "cool_plate_temp": 60,
+    "cool_plate_temp_initial_layer": 60,
+    "eng_plate_temp": 60,
+    "eng_plate_temp_initial_layer": 60,
+    "filament_loading_speed": 25,
+    "filament_loading_speed_start": 25,
+    "filament_unloading_speed": 25,
+    "filament_vendor": "Yumi",
+    "pressure_advance": 0.4,
+    "slow_down_min_speed": 20,
+    "textured_plate_temp": 60,
+    "textured_plate_temp_initial_layer": 60
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Wanhao France 2.4.0.7: YUMI PLA Bowden"
+}

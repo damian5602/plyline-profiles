@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "prusa.filament.generic_petg_prusa_mk3_5_0_8",
+  "type": "filament",
+  "name": "Generic PETG @Prusa MK3.5 0.8",
+  "inherits": "prusa.filament.fdm_filament_pet",
+  "origin": "system",
+  "compatible": "has_tag('model:prusa.mk3_5') && has_tag('nozzle:0.8')",
+  "settings": {
+    "bed_temperature": 85,
+    "bed_temperature_initial_layer": 85,
+    "fan_cooling_layer_time": 30,
+    "fan_max_speed": 50,
+    "fan_min_speed": 30,
+    "filament_flow_ratio": 1,
+    "filament_max_volumetric_speed": 8,
+    "nozzle_temperature": 240,
+    "nozzle_temperature_initial_layer": 230,
+    "overhang_fan_speed": 50,
+    "overhang_fan_threshold": "25%",
+    "pressure_advance": 0.018,
+    "reduce_fan_stop_start_freq": true,
+    "slow_down_layer_time": 20,
+    "slow_down_min_speed": 10
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Generic PETG @Prusa MK3.5 0.8"
+}

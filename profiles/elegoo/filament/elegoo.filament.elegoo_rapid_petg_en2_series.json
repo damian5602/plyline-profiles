@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "elegoo.filament.elegoo_rapid_petg_en2_series",
+  "type": "filament",
+  "name": "Elegoo Rapid PETG @EN2 Series",
+  "inherits": "elegoo.filament.elegoo_rapid_petg_base",
+  "origin": "system",
+  "compatible": "has_tag('model:elegoo.neptune') || has_tag('model:elegoo.neptune2') || has_tag('model:elegoo.neptune2d') || has_tag('model:elegoo.neptune2s') || has_tag('model:elegoo.neptune3') || has_tag('model:elegoo.neptune3max') || has_tag('model:elegoo.neptune3plus') || has_tag('model:elegoo.neptune3pro') || has_tag('model:elegoo.neptunex')",
+  "settings": {
+    "fan_max_speed": 100,
+    "fan_min_speed": 50,
+    "filament_density": 1.26,
+    "filament_max_volumetric_speed": 10,
+    "nozzle_temperature": 230,
+    "nozzle_temperature_initial_layer": 230
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo Rapid PETG @EN2 Series"
+}

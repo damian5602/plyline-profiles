@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "pragostroj.filament.fdm_filament_pla",
+  "type": "filament",
+  "name": "fdm_filament_pla",
+  "inherits": "pragostroj.filament.fdm_filament_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_type": "PLA"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Pragostroj 1.0.1.1: fdm_filament_pla"
+}

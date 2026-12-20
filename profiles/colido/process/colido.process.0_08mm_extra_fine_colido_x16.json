@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "colido.process.0_08mm_extra_fine_colido_x16",
+  "type": "process",
+  "name": "0.08mm Extra Fine",
+  "inherits": "colido.process.fdm_process_colidox16_common",
+  "origin": "system",
+  "compatible": "has_tag('model:colido.x16')",
+  "settings": {
+    "bottom_shell_layers": 7,
+    "layer_height": 0.08,
+    "top_shell_layers": 9
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile CoLiDo 2.4.0.7: 0.08mm Extra Fine @CoLiDo X16"
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "volumic.model.exo42stage2",
+  "type": "printer_model",
+  "name": "EXO42 Stage 2",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Volumic",
+    "model": "EXO42 Stage 2",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/exo42stage2.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Volumic 2.4.0.5: EXO42 Stage 2"
+}

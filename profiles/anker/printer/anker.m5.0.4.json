@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "anker.m5.0.4",
+  "type": "printer",
+  "name": "Anker M5 0.4 nozzle",
+  "inherits": "anker.printer.m5_common",
+  "origin": "system",
+  "tags": [
+    "vendor:anker",
+    "model:anker.m5",
+    "nozzle:0.4"
+  ],
+  "printer_model": "anker.model.m5",
+  "settings": {
+    "retraction_length": 1.5
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Anker 2.4.0.7: Anker M5 0.4 nozzle"
+}

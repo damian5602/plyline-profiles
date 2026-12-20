@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "flyingbear.filament.flyingbear_pc_ghost7",
+  "type": "filament",
+  "name": "FlyingBear PC",
+  "inherits": "flyingbear.filament.fdm_filament_pc_ghost7",
+  "origin": "system",
+  "compatible": "has_tag('model:flyingbear.ghost7')",
+  "settings": {
+    "filament_flow_ratio": 0.95,
+    "pressure_advance": 0.034
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FlyingBear 2.4.0.6: FlyingBear PC @Ghost7"
+}

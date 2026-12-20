@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "volumic.filament.volumic_pctg_ultra_performance",
+  "type": "filament",
+  "name": "Volumic PCTG Ultra (Performance)",
+  "inherits": "volumic.filament.fdm_filament_pet",
+  "origin": "system",
+  "compatible": "has_tag('model:volumic.exo42idre') || has_tag('model:volumic.exo42performance') || has_tag('model:volumic.exo65idre') || has_tag('model:volumic.exo65performance') || has_tag('model:volumic.sh65idre') || has_tag('model:volumic.sh65performance') || has_tag('model:volumic.vs30sc2performance')",
+  "settings": {
+    "bed_temperature": 60,
+    "fan_max_speed": 90,
+    "fan_min_speed": 60,
+    "filament_flow_ratio": 1,
+    "filament_max_volumetric_speed": 36,
+    "nozzle_temperature": 270,
+    "nozzle_temperature_initial_layer": 270
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Volumic 2.4.0.5: Volumic PCTG Ultra (Performance)"
+}

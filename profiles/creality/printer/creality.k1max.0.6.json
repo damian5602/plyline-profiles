@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "creality.k1max.0.6",
+  "type": "printer",
+  "name": "Creality K1 Max (0.6 nozzle)",
+  "inherits": "creality.printer.k1max_common",
+  "origin": "system",
+  "tags": [
+    "vendor:creality",
+    "model:creality.k1max",
+    "nozzle:0.6"
+  ],
+  "printer_model": "creality.model.k1max",
+  "settings": {
+    "adaptive_bed_mesh_margin": 0,
+    "deretraction_speed": 30,
+    "long_retractions_when_cut": false,
+    "machine_tool_change_time": 0,
+    "max_layer_height": 0.42,
+    "min_layer_height": 0.12,
+    "nozzle_diameter": 0.6,
+    "nozzle_height": 4,
+    "pellet_modded_printer": false,
+    "retract_before_wipe": 90,
+    "retract_length_toolchange": 1,
+    "retraction_distances_when_cut": 18,
+    "retraction_length": 1.5,
+    "retraction_speed": 30,
+    "travel_slope": 3,
+    "z_hop_types": "slope"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: Creality K1 Max (0.6 nozzle)"
+}

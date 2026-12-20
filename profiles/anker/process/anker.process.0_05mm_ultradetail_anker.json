@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "anker.process.0_05mm_ultradetail_anker",
+  "type": "process",
+  "name": "0.05mm Ultradetail",
+  "inherits": "anker.process.fdm_process_anker_common",
+  "origin": "system",
+  "compatible": "(has_tag('model:anker.m5') || has_tag('model:anker.m5all_metalhotend') || has_tag('model:anker.m5c')) && has_tag('nozzle:0.4')",
+  "settings": {
+    "bottom_shell_layers": 10,
+    "bridge_flow": 0.7,
+    "initial_layer_height": 0.15,
+    "layer_height": 0.05,
+    "skirt_height": 3,
+    "top_shell_layers": 14
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Anker 2.4.0.7: 0.05mm Ultradetail @Anker"
+}

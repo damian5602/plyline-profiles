@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "prusa.process.0_15mm_speed_mk4s_hf0_4",
+  "type": "process",
+  "name": "0.15mm SPEED",
+  "inherits": "prusa.process.process_common_mk4s",
+  "origin": "system",
+  "compatible": "has_tag('model:prusa.mk4shf') && has_tag('nozzle:0.4')",
+  "settings": {
+    "bridge_speed": 45,
+    "default_acceleration": 3000,
+    "inner_wall_acceleration": 3500,
+    "inner_wall_speed": 250,
+    "internal_solid_infill_acceleration": 3500,
+    "layer_height": 0.15,
+    "outer_wall_acceleration": 2500,
+    "outer_wall_speed": 200,
+    "overhang_1_4_speed": 160,
+    "solid_infill_speed": 250,
+    "sparse_infill_speed": 250,
+    "support_interface_speed": 50,
+    "support_top_z_distance": 0.17,
+    "top_shell_layers": 6,
+    "top_surface_acceleration": 2000
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: 0.15mm SPEED @MK4S HF0.4"
+}

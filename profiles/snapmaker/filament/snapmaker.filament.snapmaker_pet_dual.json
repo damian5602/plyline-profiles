@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_pet_dual",
+  "type": "filament",
+  "name": "Snapmaker PET",
+  "inherits": "snapmaker.filament.snapmaker_dual_pet_base",
+  "origin": "system",
+  "compatible": "has_tag('model:snapmaker.a250dual') && has_tag('nozzle:0.8')",
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker PET @Dual"
+}

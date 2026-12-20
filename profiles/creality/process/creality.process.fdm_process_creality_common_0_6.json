@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "creality.process.fdm_process_creality_common_0_6",
+  "type": "process",
+  "name": "fdm_process_creality_common_0_6",
+  "inherits": "creality.process.fdm_process_creality_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "infill_line_width": 0.66,
+    "initial_layer_line_width": 0.63,
+    "inner_wall_line_width": 0.66,
+    "internal_solid_infill_line_width": 0.66,
+    "line_width": 0.66,
+    "outer_wall_line_width": 0.63,
+    "support_line_width": 0.54,
+    "top_surface_line_width": 0.6,
+    "wall_loops": 2
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: fdm_process_creality_common_0_6"
+}

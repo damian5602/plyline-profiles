@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.fdm_filament_eva",
+  "type": "filament",
+  "name": "fdm_filament_eva",
+  "inherits": "bambu.filament.fdm_filament_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_type": "OTHER",
+    "supertack_plate_temp": 0,
+    "supertack_plate_temp_initial_layer": 0
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: fdm_filament_eva"
+}

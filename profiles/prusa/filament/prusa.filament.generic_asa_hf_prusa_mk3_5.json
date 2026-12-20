@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "prusa.filament.generic_asa_hf_prusa_mk3_5",
+  "type": "filament",
+  "name": "Generic ASA HF @Prusa MK3.5",
+  "inherits": "prusa.filament.fdm_filament_asa",
+  "origin": "system",
+  "compatible": "has_tag('model:prusa.mk3_5')",
+  "settings": {
+    "bed_temperature": 100,
+    "bed_temperature_initial_layer": 100,
+    "cool_plate_temp": 100,
+    "cool_plate_temp_initial_layer": 100,
+    "eng_plate_temp": 100,
+    "eng_plate_temp_initial_layer": 100,
+    "fan_max_speed": 15,
+    "fan_min_speed": 15,
+    "filament_flow_ratio": 1,
+    "filament_max_volumetric_speed": 26,
+    "pressure_advance": 0.02,
+    "slow_down_layer_time": 20
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Generic ASA HF @Prusa MK3.5"
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "peopoly.magnetox.0.4",
+  "type": "printer",
+  "name": "Peopoly Magneto X 0.4 nozzle",
+  "inherits": "peopoly.printer.magnetox_common",
+  "origin": "system",
+  "tags": [
+    "vendor:peopoly",
+    "model:peopoly.magnetox",
+    "nozzle:0.4"
+  ],
+  "printer_model": "peopoly.model.magnetox",
+  "source": "OrcaSlicer 2.5.0 vendor profile Peopoly 2.4.0.4: Peopoly Magneto X 0.4 nozzle"
+}

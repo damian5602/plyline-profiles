@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "bambu.process.fdm_process_single_0_24",
+  "type": "process",
+  "name": "fdm_process_single_0.24",
+  "inherits": "bambu.process.fdm_process_single_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bridge_flow": 1,
+    "elephant_foot_compensation": 0.15,
+    "gap_fill_speed": 230,
+    "initial_layer_infill_speed": 105,
+    "initial_layer_speed": 50,
+    "inner_wall_speed": 230,
+    "layer_height": 0.24,
+    "outer_wall_speed": 200,
+    "small_perimeter_speed": 100,
+    "solid_infill_speed": 230,
+    "sparse_infill_speed": 230,
+    "support_threshold_angle": 35,
+    "top_color_penetration_layers": 4,
+    "top_shell_layers": 4,
+    "top_shell_thickness": 1,
+    "top_surface_line_width": 0.45
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: fdm_process_single_0.24"
+}

@@ -1,0 +1,6 @@
+{
+  "vendor": "bambu",
+  "version": "2.2.0",
+  "name": "Bambu Lab",
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"BBL\" 2.8.0.16 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 56 printers (14 models), 1368 filaments, 211 processes."
+}

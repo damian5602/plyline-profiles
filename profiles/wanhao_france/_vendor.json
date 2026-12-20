@@ -1,0 +1,6 @@
+{
+  "vendor": "wanhao_france",
+  "version": "2.2.0",
+  "name": "Wanhao France",
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"Wanhao France\" 2.4.0.7 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 18 printers (17 models), 3 filaments, 12 processes."
+}

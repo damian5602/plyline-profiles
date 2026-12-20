@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_abs_bbl_a1",
+  "type": "filament",
+  "name": "Bambu ABS @BBL A1",
+  "inherits": "bambu.filament.bambu_abs_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.a1')",
+  "settings": {
+    "bed_temperature": 100,
+    "bed_temperature_initial_layer": 100,
+    "fan_max_speed": 20,
+    "filament_max_volumetric_speed": 16,
+    "reduce_fan_stop_start_freq": false,
+    "slow_down_layer_time": 12,
+    "textured_plate_temp": 100,
+    "textured_plate_temp_initial_layer": 100
+  },
+  "overrides": {
+    "long_retractions_when_cut": true,
+    "retraction_distances_when_cut": 18,
+    "retraction_length": 0.4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu ABS @BBL A1"
+}

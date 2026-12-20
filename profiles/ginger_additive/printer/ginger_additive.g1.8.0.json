@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "ginger_additive.g1.8.0",
+  "type": "printer",
+  "name": "Ginger G1 8.0 nozzle",
+  "inherits": "ginger_additive.printer.g1_common",
+  "origin": "system",
+  "tags": [
+    "vendor:ginger_additive",
+    "model:ginger_additive.g1",
+    "nozzle:8.0"
+  ],
+  "printer_model": "ginger_additive.model.g1",
+  "source": "OrcaSlicer 2.5.0 vendor profile Ginger Additive 2.4.0.5: Ginger G1 8.0 nozzle"
+}

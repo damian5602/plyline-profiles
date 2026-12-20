@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "flashforge.filament.flashforge_asa_basic_ff_c5p",
+  "type": "filament",
+  "name": "Flashforge ASA Basic @FF C5P",
+  "inherits": "flashforge.filament.fdm_filament_abs",
+  "origin": "system",
+  "compatible": "has_tag('model:flashforge.creator5pro') && (has_tag('nozzle:0.4') || has_tag('nozzle:0.6') || has_tag('nozzle:0.8'))",
+  "settings": {
+    "activate_chamber_temp_control": true,
+    "bed_temperature": 110,
+    "bed_temperature_initial_layer": 110,
+    "chamber_temperature": 60,
+    "complete_print_exhaust_fan_speed": 40,
+    "during_print_exhaust_fan_speed": 40,
+    "eng_plate_temp": 110,
+    "eng_plate_temp_initial_layer": 110,
+    "fan_max_speed": 40,
+    "filament_flow_ratio": 0.95,
+    "filament_max_volumetric_speed": 12,
+    "filament_start_gcode": "; filament start gcode",
+    "filament_type": "ASA",
+    "filament_vendor": "Flashforge",
+    "nozzle_temperature_initial_layer": 265,
+    "slow_down_layer_time": 8,
+    "slow_down_min_speed": 15,
+    "textured_cool_plate_temp": 0,
+    "textured_cool_plate_temp_initial_layer": 0,
+    "textured_plate_temp": 110,
+    "textured_plate_temp_initial_layer": 110
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: Flashforge ASA Basic @FF C5P"
+}

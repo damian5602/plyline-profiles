@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "peopoly.filament.peopoly_lancer_abs_gf",
+  "type": "filament",
+  "name": "Peopoly Lancer ABS-GF",
+  "inherits": "peopoly.filament.fdm_filament_abs",
+  "origin": "system",
+  "compatible": "has_tag('vendor:peopoly')",
+  "settings": {
+    "bed_temperature": 100,
+    "fan_max_speed": 40,
+    "filament_flow_ratio": 0.91,
+    "filament_max_volumetric_speed": 35,
+    "filament_vendor": "Peopoly",
+    "overhang_fan_speed": 30,
+    "pressure_advance": 0.016,
+    "reduce_fan_stop_start_freq": false,
+    "slow_down_layer_time": 6
+  },
+  "overrides": {
+    "deretraction_speed": 60,
+    "retraction_length": 0.8,
+    "retraction_speed": 60,
+    "wipe": true,
+    "wipe_distance": 1
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Peopoly 2.4.0.4: Peopoly Lancer ABS-GF"
+}

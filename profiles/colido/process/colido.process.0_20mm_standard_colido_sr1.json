@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "colido.process.0_20mm_standard_colido_sr1",
+  "type": "process",
+  "name": "0.20mm Standard",
+  "inherits": "colido.process.fdm_process_colidosr1_common",
+  "origin": "system",
+  "compatible": "has_tag('model:colido.sr1')",
+  "source": "OrcaSlicer 2.5.0 vendor profile CoLiDo 2.4.0.7: 0.20mm Standard @CoLiDo SR1"
+}

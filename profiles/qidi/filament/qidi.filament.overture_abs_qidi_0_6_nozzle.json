@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.overture_abs_qidi_0_6_nozzle",
+  "type": "filament",
+  "name": "Overture ABS @Qidi 0.6 nozzle",
+  "inherits": "qidi.filament.fdm_filament_abs",
+  "origin": "system",
+  "compatible": "(has_tag('model:qidi.x_max3') || has_tag('model:qidi.x_plus3') || has_tag('model:qidi.x_smart3')) && has_tag('nozzle:0.6')",
+  "settings": {
+    "chamber_temperature": 60,
+    "fan_cooling_layer_time": 60,
+    "fan_min_speed": 20,
+    "filament_density": 1.05,
+    "filament_flow_ratio": 0.96,
+    "filament_max_volumetric_speed": 17,
+    "filament_vendor": "Overture",
+    "nozzle_temperature": 265,
+    "pressure_advance": 0.018,
+    "slow_down_layer_time": 6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: Overture ABS @Qidi 0.6 nozzle"
+}

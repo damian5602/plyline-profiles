@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "anycubic.kobra3max.0.4",
+  "type": "printer",
+  "name": "Anycubic Kobra 3 Max 0.4 nozzle",
+  "inherits": "anycubic.printer.kobra3max_common",
+  "origin": "system",
+  "tags": [
+    "vendor:anycubic",
+    "model:anycubic.kobra3max",
+    "nozzle:0.4"
+  ],
+  "printer_model": "anycubic.model.kobra3max",
+  "settings": {
+    "max_layer_height": 0.28,
+    "min_layer_height": 0.08,
+    "nozzle_diameter": 0.4,
+    "retract_lift_above": 0.3,
+    "support_air_filtration": true,
+    "support_chamber_temp_control": true
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Anycubic 2.4.0.10: Anycubic Kobra 3 Max 0.4 nozzle"
+}

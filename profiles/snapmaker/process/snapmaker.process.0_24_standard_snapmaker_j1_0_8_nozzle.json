@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "snapmaker.process.0_24_standard_snapmaker_j1_0_8_nozzle",
+  "type": "process",
+  "name": "0.24 Standard",
+  "inherits": "snapmaker.process.fdm_process_idex",
+  "origin": "system",
+  "compatible": "has_tag('model:snapmaker.j1') && has_tag('nozzle:0.8')",
+  "settings": {
+    "infill_line_width": 0.82,
+    "initial_layer_height": 0.3,
+    "initial_layer_line_width": 0.82,
+    "inner_wall_line_width": 0.82,
+    "internal_solid_infill_line_width": 0.82,
+    "layer_height": 0.24,
+    "line_width": 0.82,
+    "outer_wall_line_width": 0.82,
+    "support_line_width": 0.82,
+    "top_color_penetration_layers": 3,
+    "top_shell_layers": 3,
+    "top_surface_line_width": 0.82,
+    "wall_loops": 2
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: 0.24 Standard @Snapmaker J1 (0.8 nozzle)"
+}

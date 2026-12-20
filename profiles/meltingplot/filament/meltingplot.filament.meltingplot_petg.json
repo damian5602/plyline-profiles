@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "meltingplot.filament.meltingplot_petg",
+  "type": "filament",
+  "name": "Meltingplot PETG",
+  "inherits": "meltingplot.filament.fdm_filament_pet",
+  "origin": "system",
+  "compatible": "(has_tag('model:meltingplot.chx350') || has_tag('model:meltingplot.mbl133') || has_tag('model:meltingplot.mbl136') || has_tag('model:meltingplot.mbl308') || has_tag('model:meltingplot.mbl480')) && has_tag('nozzle:1.2')",
+  "settings": {
+    "bed_temperature": 90,
+    "bed_temperature_initial_layer": 90,
+    "cool_plate_temp": 90,
+    "cool_plate_temp_initial_layer": 90,
+    "eng_plate_temp": 90,
+    "eng_plate_temp_initial_layer": 90,
+    "fan_min_speed": 50,
+    "filament_colour": "#123123",
+    "filament_cost": 35,
+    "filament_diameter": 2.85,
+    "filament_max_volumetric_speed": 27,
+    "filament_vendor": "Meltingplot",
+    "nozzle_temperature": 245,
+    "nozzle_temperature_initial_layer": 245,
+    "slow_down_layer_time": 33,
+    "textured_plate_temp": 90,
+    "textured_plate_temp_initial_layer": 90
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Meltingplot 2.4.0.2: Meltingplot PETG"
+}

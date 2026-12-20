@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "sovol.process.0_28mm_fast_sovol_zero_0_4_nozzle",
+  "type": "process",
+  "name": "0.28mm Fast",
+  "inherits": "sovol.process.fdm_process_zero",
+  "origin": "system",
+  "compatible": "has_tag('printer:sovol.zero.0.4hs') || has_tag('printer:sovol.zero.0.4')",
+  "settings": {
+    "bottom_shell_layers": 3,
+    "bottom_shell_thickness": 0,
+    "bridge_acceleration": 11000,
+    "bridge_speed": 60,
+    "infill_line_width": 0.48,
+    "initial_layer_height": 0.28,
+    "initial_layer_line_width": 0.6,
+    "inner_wall_acceleration": 28000,
+    "inner_wall_line_width": 0.48,
+    "internal_solid_infill_line_width": 0.48,
+    "layer_height": 0.28,
+    "line_width": 0.48,
+    "outer_wall_acceleration": 22000,
+    "outer_wall_line_width": 0.48,
+    "sparse_infill_density": 10,
+    "support_line_width": 0.48,
+    "support_speed": 120,
+    "support_top_z_distance": 0.3,
+    "top_surface_acceleration": 22000,
+    "top_surface_line_width": 0.48,
+    "tree_support_tip_diameter": 0.48
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Sovol 2.4.0.10: 0.28mm Fast @Sovol Zero 0.4 nozzle"
+}

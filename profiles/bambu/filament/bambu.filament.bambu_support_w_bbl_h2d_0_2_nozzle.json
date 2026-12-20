@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_support_w_bbl_h2d_0_2_nozzle",
+  "type": "filament",
+  "name": "Bambu Support W @BBL H2D 0.2 nozzle",
+  "inherits": "bambu.filament.bambu_support_w_base",
+  "origin": "system",
+  "compatible": "(has_tag('model:bambu.h2d') || has_tag('model:bambu.h2dpro')) && has_tag('nozzle:0.2')",
+  "settings": {
+    "eng_plate_temp": 55,
+    "eng_plate_temp_initial_layer": 55,
+    "filament_adaptive_volumetric_speed": false,
+    "filament_cooling_before_tower": 10,
+    "filament_end_gcode": "; filament end gcode \n",
+    "filament_flow_ratio": 1,
+    "filament_flush_temp": 0,
+    "filament_flush_volumetric_speed": 0,
+    "filament_max_volumetric_speed": 0.5,
+    "filament_pre_cooling_temperature": 0,
+    "filament_ramming_travel_time": 0,
+    "filament_ramming_volumetric_speed": -1,
+    "filament_start_gcode": "; filament start gcode\n",
+    "long_retractions_when_ec": true,
+    "nozzle_temperature": 240,
+    "nozzle_temperature_initial_layer": 240,
+    "retraction_distances_when_ec": 10,
+    "slow_down_min_speed": 20,
+    "supertack_plate_temp": 40,
+    "supertack_plate_temp_initial_layer": 40,
+    "volumetric_speed_coefficients": "0 0 0 0 0 0"
+  },
+  "overrides": {
+    "long_retractions_when_cut": true,
+    "retract_on_layer_change": true,
+    "wipe": true
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu Support W @BBL H2D 0.2 nozzle"
+}

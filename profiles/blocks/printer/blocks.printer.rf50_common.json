@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "blocks.printer.rf50_common",
+  "type": "printer",
+  "name": "BLOCKS RF50 (common)",
+  "inherits": "blocks.printer.fdm_klipper_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_size_x": 500,
+    "bed_size_y": 500,
+    "curr_bed_type": "textured_plate",
+    "extruder_clearance_height_to_lid": 185,
+    "extruder_clearance_height_to_rod": 30,
+    "extruder_clearance_radius": 106,
+    "machine_max_acceleration_z": 200,
+    "machine_max_speed_e": 60,
+    "machine_max_speed_x": 500,
+    "machine_max_speed_y": 500,
+    "machine_max_speed_z": 12,
+    "max_print_height": 500,
+    "printer_model": "BLOCKS RF50",
+    "retraction_length": 1.2,
+    "retraction_speed": 60,
+    "support_air_filtration": true,
+    "wipe_distance": 2,
+    "z_hop_types": "slope"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Blocks 2.4.0.15: BLOCKS RF50 (common)"
+}

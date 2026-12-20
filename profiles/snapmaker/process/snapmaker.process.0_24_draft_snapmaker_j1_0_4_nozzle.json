@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "snapmaker.process.0_24_draft_snapmaker_j1_0_4_nozzle",
+  "type": "process",
+  "name": "0.24 Draft",
+  "inherits": "snapmaker.process.fdm_process_idex",
+  "origin": "system",
+  "compatible": "has_tag('model:snapmaker.j1') && has_tag('nozzle:0.4')",
+  "settings": {
+    "elephant_foot_compensation": 0.15,
+    "initial_layer_infill_speed": 65,
+    "layer_height": 0.24,
+    "support_threshold_angle": 35,
+    "top_color_penetration_layers": 3,
+    "top_shell_layers": 3,
+    "top_shell_thickness": 0.6,
+    "top_surface_line_width": 0.45
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: 0.24 Draft @Snapmaker J1 (0.4 nozzle)"
+}

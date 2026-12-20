@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "tiertime.filament.fdm_filament_pet",
+  "type": "filament",
+  "name": "fdm_filament_pet",
+  "inherits": "tiertime.filament.fdm_filament_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_type": "PETG"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Tiertime 2.4.0.5: fdm_filament_pet"
+}

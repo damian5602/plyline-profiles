@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_breakaway_support_for_pla_u1",
+  "type": "filament",
+  "name": "Snapmaker Breakaway Support For PLA",
+  "inherits": "snapmaker.filament.snapmaker_breakaway_support_base",
+  "origin": "system",
+  "compatible": "has_tag('printer:snapmaker.u1.0.4')",
+  "settings": {
+    "bed_temperature_initial_layer": 65,
+    "complete_print_exhaust_fan_speed": 70,
+    "during_print_exhaust_fan_speed": 70,
+    "fan_max_speed": 100,
+    "filament_cooling_moves": 4,
+    "filament_flow_ratio": 1,
+    "filament_loading_speed": 28,
+    "filament_minimal_purge_on_wipe_tower": 20,
+    "filament_multitool_ramming": true,
+    "filament_multitool_ramming_flow": 20,
+    "filament_multitool_ramming_volume": 5,
+    "filament_type": "PLA",
+    "filament_unloading_speed": 90,
+    "filament_unloading_speed_start": 100,
+    "nozzle_temperature": 210,
+    "nozzle_temperature_initial_layer": 210,
+    "nozzle_temperature_range_low": 190,
+    "pressure_advance": 0.03,
+    "textured_plate_temp": 65,
+    "textured_plate_temp_initial_layer": 65
+  },
+  "overrides": {
+    "retract_length_toolchange": 5,
+    "retraction_length": 1
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker Breakaway Support For PLA @U1"
+}

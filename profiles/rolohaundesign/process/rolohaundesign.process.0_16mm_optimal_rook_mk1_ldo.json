@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "rolohaundesign.process.0_16mm_optimal_rook_mk1_ldo",
+  "type": "process",
+  "name": "0.16mm Optimal",
+  "inherits": "rolohaundesign.process.fdm_process_rook_mk1_ldo_common",
+  "origin": "system",
+  "compatible": "has_tag('vendor:rolohaundesign')",
+  "settings": {
+    "bottom_shell_layers": 4,
+    "layer_height": 0.16,
+    "support_bottom_z_distance": 0.16,
+    "support_top_z_distance": 0.16,
+    "top_shell_layers": 5
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile RolohaunDesign 2.4.0.3: 0.16mm Optimal @Rook MK1 LDO"
+}

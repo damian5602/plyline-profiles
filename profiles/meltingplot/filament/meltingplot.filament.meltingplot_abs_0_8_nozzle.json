@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "meltingplot.filament.meltingplot_abs_0_8_nozzle",
+  "type": "filament",
+  "name": "Meltingplot ABS",
+  "inherits": "meltingplot.filament.fdm_filament_abs",
+  "origin": "system",
+  "compatible": "(has_tag('model:meltingplot.chx350') || has_tag('model:meltingplot.mbl133') || has_tag('model:meltingplot.mbl136') || has_tag('model:meltingplot.mbl308') || has_tag('model:meltingplot.mbl480')) && has_tag('nozzle:0.8')",
+  "settings": {
+    "bed_temperature": 110,
+    "bed_temperature_initial_layer": 110,
+    "cool_plate_temp": 110,
+    "cool_plate_temp_initial_layer": 110,
+    "eng_plate_temp": 110,
+    "eng_plate_temp_initial_layer": 110,
+    "filament_colour": "#F8F8F8",
+    "filament_cost": 30,
+    "filament_density": 1.1,
+    "filament_diameter": 2.85,
+    "filament_flow_ratio": 0.93,
+    "filament_max_volumetric_speed": 22,
+    "filament_shrink": 99,
+    "filament_shrinkage_compensation_z": 99,
+    "filament_vendor": "Meltingplot",
+    "slow_down_layer_time": 20,
+    "textured_plate_temp": 110,
+    "textured_plate_temp_initial_layer": 110
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Meltingplot 2.4.0.2: Meltingplot ABS @0.8 nozzle"
+}

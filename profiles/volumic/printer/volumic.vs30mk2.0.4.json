@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "volumic.vs30mk2.0.4",
+  "type": "printer",
+  "name": "VS30MK2 (0.4 nozzle)",
+  "inherits": "volumic.printer.fdm_volumic_common",
+  "origin": "system",
+  "tags": [
+    "vendor:volumic",
+    "model:volumic.vs30mk2",
+    "nozzle:0.4"
+  ],
+  "printer_model": "volumic.model.vs30mk2",
+  "settings": {
+    "auxiliary_fan": false,
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 300,
+    "bed_size_y": 200,
+    "deretraction_speed": 25,
+    "extruder_count": 1,
+    "machine_max_acceleration_x": 2000,
+    "machine_max_acceleration_y": 2000,
+    "machine_max_acceleration_z": 50,
+    "max_layer_height": 0.275,
+    "max_print_height": 300,
+    "min_layer_height": 0.05,
+    "nozzle_diameter": 0.4,
+    "printer_model": "VS30MK2",
+    "retraction_length": 2,
+    "retraction_speed": 25
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Volumic 2.4.0.5: VS30MK2 (0.4 nozzle)"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "elegoo.filament.elegoo_rapid_petg_ec",
+  "type": "filament",
+  "name": "Elegoo Rapid PETG",
+  "inherits": "elegoo.filament.elegoo_rapid_petg_base",
+  "origin": "system",
+  "compatible": "has_tag('model:elegoo.centauri') || has_tag('model:elegoo.centauricarbon')",
+  "settings": {
+    "fan_max_speed": 80,
+    "fan_min_speed": 30,
+    "filament_density": 1.26,
+    "filament_max_volumetric_speed": 18,
+    "nozzle_temperature": 250,
+    "nozzle_temperature_initial_layer": 250,
+    "pressure_advance": 0.024
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo Rapid PETG @EC"
+}

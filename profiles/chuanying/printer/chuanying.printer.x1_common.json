@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "chuanying.printer.x1_common",
+  "type": "printer",
+  "name": "Chuanying X1 (common)",
+  "inherits": "chuanying.printer.fdm_x1_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "extruder_count": 1,
+    "printer_model": "Chuanying X1"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Chuanying 2.4.0.6: Chuanying X1 (common)"
+}

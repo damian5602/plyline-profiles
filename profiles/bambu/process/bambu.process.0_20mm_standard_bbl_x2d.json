@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "bambu.process.0_20mm_standard_bbl_x2d",
+  "type": "process",
+  "name": "0.20mm Standard",
+  "inherits": "bambu.process.fdm_process_dual_0_20_nozzle_0_4",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.x2d')",
+  "settings": {
+    "enable_tower_interface_features": true,
+    "initial_layer_speed": 50,
+    "outer_wall_speed": 200,
+    "small_perimeter_speed": 100,
+    "travel_speed": 1000
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: 0.20mm Standard @BBL X2D"
+}

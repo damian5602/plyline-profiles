@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.bambu_pla_qidi_q2_0_6_nozzle",
+  "type": "filament",
+  "name": "Bambu PLA @Qidi Q2 0.6 nozzle",
+  "inherits": "qidi.filament.bambu_pla_q2_series",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.q2') && has_tag('nozzle:0.6')",
+  "settings": {
+    "pressure_advance": 0.016
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: Bambu PLA @Qidi Q2 0.6 nozzle"
+}

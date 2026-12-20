@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "colido.filament.generic_abs_colido_x16",
+  "type": "filament",
+  "name": "Generic ABS @CoLiDo X16",
+  "inherits": "colido.filament.fdm_filament_abs",
+  "origin": "system",
+  "compatible": "has_tag('model:colido.160v2') || has_tag('model:colido.x16')",
+  "settings": {
+    "bed_temperature": 95,
+    "bed_temperature_initial_layer": 95,
+    "fan_max_speed": 20,
+    "filament_flow_ratio": 0.95,
+    "filament_max_volumetric_speed": 16,
+    "filament_vendor": "Generic",
+    "reduce_fan_stop_start_freq": false,
+    "slow_down_layer_time": 12,
+    "textured_plate_temp": 100,
+    "textured_plate_temp_initial_layer": 100
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile CoLiDo 2.4.0.7: Generic ABS @CoLiDo X16"
+}

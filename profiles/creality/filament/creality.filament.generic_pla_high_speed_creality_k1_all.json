@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "creality.filament.generic_pla_high_speed_creality_k1_all",
+  "type": "filament",
+  "name": "Generic PLA High Speed",
+  "inherits": "creality.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "has_tag('model:creality.k1') || has_tag('model:creality.k1max') || has_tag('model:creality.k1c') || has_tag('model:creality.k1se') && has_tag('nozzle:0.4')",
+  "settings": {
+    "bed_temperature": 55,
+    "bed_temperature_initial_layer": 55,
+    "cool_plate_temp": 55,
+    "cool_plate_temp_initial_layer": 55,
+    "eng_plate_temp": 55,
+    "eng_plate_temp_initial_layer": 55,
+    "filament_flow_ratio": 0.98,
+    "filament_max_volumetric_speed": 23,
+    "reduce_fan_stop_start_freq": false,
+    "slow_down_layer_time": 8,
+    "slow_down_min_speed": 20,
+    "textured_plate_temp": 55,
+    "textured_plate_temp_initial_layer": 55
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: Generic PLA High Speed @Creality K1-all"
+}

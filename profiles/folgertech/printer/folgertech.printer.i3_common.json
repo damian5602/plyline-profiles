@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "folgertech.printer.i3_common",
+  "type": "printer",
+  "name": "Folgertech i3 (common)",
+  "inherits": "folgertech.printer.fdm_folgertech_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 200,
+    "bed_size_y": 200,
+    "extruder_count": 1,
+    "machine_max_junction_deviation": 0.058,
+    "max_print_height": 175,
+    "printer_model": "Folgertech i3"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Folgertech 2.4.0.3: Folgertech i3 (common)"
+}

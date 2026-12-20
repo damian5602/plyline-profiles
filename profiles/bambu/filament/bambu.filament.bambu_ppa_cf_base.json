@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_ppa_cf_base",
+  "type": "filament",
+  "name": "Bambu PPA-CF @base",
+  "inherits": "bambu.filament.fdm_filament_ppa",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_vendor": "Bambu Lab"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu PPA-CF @base"
+}

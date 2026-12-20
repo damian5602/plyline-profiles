@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "vivedino.process.0_12mm_fine_xplorer_0_4",
+  "type": "process",
+  "name": "0.12mm Fine",
+  "inherits": "vivedino.process.fdm_process_xplorer_common",
+  "origin": "system",
+  "compatible": "(has_tag('model:vivedino.xplorerdualgantry') || has_tag('model:vivedino.xploreridex') || has_tag('model:vivedino.xploreriqex') || has_tag('model:vivedino.xplorersingle')) && has_tag('nozzle:0.4')",
+  "settings": {
+    "bottom_shell_layers": 4,
+    "initial_layer_height": 0.3,
+    "inner_wall_speed": 190,
+    "internal_solid_infill_acceleration": 5000,
+    "layer_height": 0.12,
+    "min_skirt_length": 0,
+    "outer_wall_speed": 130,
+    "skirt_distance": 3,
+    "skirt_loops": 1,
+    "slowdown_for_curled_perimeters": true,
+    "small_perimeter_speed": 65,
+    "sparse_infill_acceleration": 5000,
+    "top_shell_layers": 5,
+    "top_solid_infill_flow_ratio": 0.87
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Vivedino 2.4.0.13: 0.12mm Fine @Xplorer 0.4"
+}

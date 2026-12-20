@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_petg_matte_bbl_p1p_0_6_nozzle",
+  "type": "filament",
+  "name": "Bambu PETG Matte @BBL P1P 0.6 nozzle",
+  "inherits": "bambu.filament.bambu_petg_matte_base",
+  "origin": "system",
+  "compatible": "(has_tag('model:bambu.p1p') || has_tag('model:bambu.p1s') || has_tag('model:bambu.x1') || has_tag('model:bambu.x1carbon') || has_tag('model:bambu.x1e')) && (has_tag('nozzle:0.6') || has_tag('nozzle:0.8'))",
+  "settings": {
+    "fan_max_speed": 60,
+    "fan_min_speed": 20,
+    "filament_adaptive_volumetric_speed": false,
+    "filament_cooling_before_tower": 0,
+    "filament_density": 1.37,
+    "filament_flush_temp": 0,
+    "filament_flush_volumetric_speed": 0,
+    "filament_max_volumetric_speed": 16,
+    "filament_pre_cooling_temperature": 0,
+    "filament_ramming_travel_time": 0,
+    "filament_ramming_volumetric_speed": -1,
+    "long_retractions_when_ec": false,
+    "nozzle_temperature": 250,
+    "nozzle_temperature_initial_layer": 245,
+    "retraction_distances_when_ec": 0,
+    "slow_down_min_speed": 10,
+    "volumetric_speed_coefficients": "0 0 0 0 0 0"
+  },
+  "overrides": {
+    "long_retractions_when_cut": true,
+    "retract_on_layer_change": true,
+    "retraction_distances_when_cut": 18,
+    "retraction_length": 0.4,
+    "wipe": true,
+    "wipe_distance": 1,
+    "z_hop": 0.2,
+    "z_hop_types": "spiral"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu PETG Matte @BBL P1P 0.6 nozzle"
+}

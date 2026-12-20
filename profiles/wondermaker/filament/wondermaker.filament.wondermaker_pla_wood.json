@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wondermaker.filament.wondermaker_pla_wood",
+  "type": "filament",
+  "name": "WonderMaker PLA Wood",
+  "inherits": "wondermaker.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "has_tag('model:wondermaker.zr') || (has_tag('model:wondermaker.zrultra') || has_tag('model:wondermaker.zrultras')) && (has_tag('nozzle:0.4') || has_tag('nozzle:0.6') || has_tag('nozzle:0.8'))",
+  "settings": {
+    "filament_cost": 24.99,
+    "filament_density": 1.21,
+    "filament_flow_ratio": 0.98,
+    "filament_max_volumetric_speed": 18,
+    "filament_multitool_ramming": true,
+    "filament_vendor": "WonderMaker"
+  },
+  "overrides": {
+    "long_retractions_when_cut": true,
+    "retraction_distances_when_cut": 18
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile WonderMaker 2.4.0.5: WonderMaker PLA Wood"
+}

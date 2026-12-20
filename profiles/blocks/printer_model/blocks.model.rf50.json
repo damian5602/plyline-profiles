@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "blocks.model.rf50",
+  "type": "printer_model",
+  "name": "BLOCKS RF50",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Blocks",
+    "model": "BLOCKS RF50",
+    "nozzles": [
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/rf50.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Blocks 2.4.0.15: BLOCKS RF50"
+}

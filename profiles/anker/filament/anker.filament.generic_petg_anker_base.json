@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "anker.filament.generic_petg_anker_base",
+  "type": "filament",
+  "name": "Generic PETG @Anker base",
+  "inherits": "anker.filament.fdm_filament_pet",
+  "instantiable": false,
+  "origin": "system",
+  "overrides": {
+    "deretraction_speed": 60,
+    "retract_before_wipe": 100,
+    "retract_on_layer_change": true,
+    "retraction_speed": 20,
+    "wipe": true
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Anker 2.4.0.7: Generic PETG @Anker base"
+}

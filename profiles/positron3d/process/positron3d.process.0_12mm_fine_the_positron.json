@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "positron3d.process.0_12mm_fine_the_positron",
+  "type": "process",
+  "name": "0.12mm Fine",
+  "inherits": "positron3d.process.fdm_process_the_positron_common",
+  "origin": "system",
+  "compatible": "has_tag('model:positron3d.thepositron') && (has_tag('nozzle:0.2') || has_tag('nozzle:0.4') || has_tag('nozzle:0.6'))",
+  "settings": {
+    "bottom_shell_layers": 5,
+    "layer_height": 0.12,
+    "support_bottom_z_distance": 0.08,
+    "support_top_z_distance": 0.08,
+    "top_shell_layers": 6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Positron3D 2.4.0.2: 0.12mm Fine @The Positron"
+}

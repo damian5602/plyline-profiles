@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "longer.printer.lk10plus_common",
+  "type": "printer",
+  "name": "LONGER LK10 Plus (common)",
+  "inherits": "longer.printer.fdm_machine_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 320,
+    "bed_size_y": 320,
+    "extruder_clearance_height_to_lid": 380,
+    "extruder_count": 1,
+    "max_print_height": 400,
+    "nozzle_hrc": 0,
+    "nozzle_type": "brass",
+    "nozzle_volume": 0,
+    "printer_model": "LONGER LK10 Plus",
+    "printer_notes": "",
+    "thumbnails": "300x300/PNG"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile LONGER 2.4.0.5: LONGER LK10 Plus (common)"
+}

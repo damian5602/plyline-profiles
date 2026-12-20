@@ -1,0 +1,6 @@
+{
+  "vendor": "anker",
+  "version": "2.2.0",
+  "name": "Anker",
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"Anker\" 2.4.0.7 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 12 printers (3 models), 34 filaments, 20 processes."
+}

@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "cubicon.filament.cubicon_pc_base",
+  "type": "filament",
+  "name": "Cubicon PC @base",
+  "inherits": "cubicon.filament.fdm_filament_pc",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "activate_air_filtration": true,
+    "disable_fan_first_layers": 5,
+    "during_print_exhaust_fan_speed": 0,
+    "fan_max_speed": 25,
+    "fan_min_speed": 0,
+    "filament_flow_ratio": 0.94,
+    "filament_max_volumetric_speed": 4,
+    "filament_vendor": "Cubicon",
+    "nozzle_temperature": 250,
+    "nozzle_temperature_initial_layer": 245,
+    "nozzle_temperature_range_high": 280,
+    "nozzle_temperature_range_low": 240,
+    "overhang_fan_speed": 25,
+    "overhang_fan_threshold": "50%",
+    "pressure_advance": 0.01,
+    "slow_down_layer_time": 8
+  },
+  "overrides": {
+    "deretraction_speed": 25,
+    "retract_before_wipe": 70,
+    "retraction_length": 0.8,
+    "retraction_speed": 40,
+    "wipe": true,
+    "wipe_distance": 2,
+    "z_hop": 0
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Cubicon 2.4.0.8: Cubicon PC @base"
+}

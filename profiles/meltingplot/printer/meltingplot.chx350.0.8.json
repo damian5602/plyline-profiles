@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "meltingplot.chx350.0.8",
+  "type": "printer",
+  "name": "Meltingplot CHX 350 0.8 nozzle",
+  "inherits": "meltingplot.printer.chx350_common",
+  "origin": "system",
+  "tags": [
+    "vendor:meltingplot",
+    "model:meltingplot.chx350",
+    "nozzle:0.8"
+  ],
+  "printer_model": "meltingplot.model.chx350",
+  "settings": {
+    "max_layer_height": 0.48,
+    "max_resonance_avoidance_speed": 115,
+    "min_layer_height": 0.32,
+    "min_resonance_avoidance_speed": 55,
+    "nozzle_diameter": 0.8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Meltingplot 2.4.0.2: Meltingplot CHX 350 0.8 nozzle"
+}

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "flashforge.filament.flashforge_hs_pla_ff_ad5x_0_25_nozzle",
+  "type": "filament",
+  "name": "Flashforge HS PLA @FF AD5X 0.25 nozzle",
+  "inherits": "flashforge.filament.flashforge_pla_ff_ad5m_0_25_nozzle",
+  "origin": "system",
+  "compatible": "has_tag('model:flashforge.ad5x') && has_tag('nozzle:0.25')",
+  "settings": {
+    "bed_temperature": 60,
+    "bed_temperature_initial_layer": 60,
+    "complete_print_exhaust_fan_speed": 80,
+    "cool_plate_temp": 45,
+    "cool_plate_temp_initial_layer": 45,
+    "during_print_exhaust_fan_speed": 60,
+    "eng_plate_temp_initial_layer": 60,
+    "filament_flow_ratio": 0.98,
+    "filament_max_volumetric_speed": 8,
+    "nozzle_temperature": 210,
+    "nozzle_temperature_initial_layer": 215,
+    "pressure_advance": 0.025,
+    "slow_down_layer_time": 6,
+    "slow_down_min_speed": 20,
+    "textured_cool_plate_temp": 45,
+    "textured_cool_plate_temp_initial_layer": 45,
+    "textured_plate_temp_initial_layer": 60
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: Flashforge HS PLA @FF AD5X 0.25 nozzle"
+}

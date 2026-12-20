@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "creality.model.ender_5s1sonic",
+  "type": "printer_model",
+  "name": "Creality Ender-5 S1 Sonic",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Creality",
+    "model": "Creality Ender-5 S1 Sonic",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/ender_5s1sonic.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: Creality Ender-5 S1 Sonic"
+}

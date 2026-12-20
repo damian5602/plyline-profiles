@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "flyingbear.filament.flyingbear_pla_basic_ghost7",
+  "type": "filament",
+  "name": "FlyingBear PLA Basic",
+  "inherits": "flyingbear.filament.fdm_filament_pla_ghost7",
+  "origin": "system",
+  "compatible": "has_tag('model:flyingbear.ghost7')",
+  "settings": {
+    "filament_flow_ratio": 0.98,
+    "pressure_advance": 0.034
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FlyingBear 2.4.0.6: FlyingBear PLA Basic @Ghost7"
+}

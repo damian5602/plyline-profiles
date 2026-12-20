@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "anycubic.model.kobras1",
+  "type": "printer_model",
+  "name": "Anycubic Kobra S1",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Anycubic",
+    "model": "Anycubic Kobra S1",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/kobras1.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Anycubic 2.4.0.10: Anycubic Kobra S1"
+}

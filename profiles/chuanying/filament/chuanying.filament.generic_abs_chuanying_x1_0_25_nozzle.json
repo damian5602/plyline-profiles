@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "chuanying.filament.generic_abs_chuanying_x1_0_25_nozzle",
+  "type": "filament",
+  "name": "Generic ABS @Chuanying X1 0.25 Nozzle",
+  "inherits": "chuanying.filament.fdm_filament_abs",
+  "origin": "system",
+  "compatible": "has_tag('model:chuanying.x1') && has_tag('nozzle:0.25')",
+  "settings": {
+    "bed_temperature": 105,
+    "bed_temperature_initial_layer": 105,
+    "fan_max_speed": 50,
+    "filament_cost": 40,
+    "filament_diameter": 1.75,
+    "filament_end_gcode": "; filament end gcode\n",
+    "filament_flow_ratio": 1,
+    "filament_max_volumetric_speed": 2,
+    "filament_start_gcode": "; filament start gcode\n;right_extruder_material: ABS\n",
+    "pressure_advance": 0.1,
+    "slow_down_layer_time": 8,
+    "support_material_interface_fan_speed": 80,
+    "temperature_vitrification": 100
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Chuanying 2.4.0.6: Generic ABS @Chuanying X1 0.25 Nozzle"
+}

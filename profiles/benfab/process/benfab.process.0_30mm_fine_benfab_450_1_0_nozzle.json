@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "benfab.process.0_30mm_fine_benfab_450_1_0_nozzle",
+  "type": "process",
+  "name": "0.30mm Fine",
+  "inherits": "benfab.process.fdm_process_benfab_10050",
+  "origin": "system",
+  "compatible": "has_tag('model:benfab.450') && has_tag('nozzle:1.0')",
+  "settings": {
+    "default_acceleration": 3000,
+    "filename_format": "BenFab450_{nozzle_diameter[0]}_{input_filename_base}_{filament_name}_{layer_height}_{print_time}.gcode",
+    "layer_height": 0.3,
+    "min_width_top_surface": 0.5,
+    "outer_wall_acceleration": 1500
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BenFab 1.0.0.0: 0.30mm Fine @BenFab 450 1.0 nozzle"
+}

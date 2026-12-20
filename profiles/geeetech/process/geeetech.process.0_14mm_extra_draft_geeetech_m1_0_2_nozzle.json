@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "geeetech.process.0_14mm_extra_draft_geeetech_m1_0_2_nozzle",
+  "type": "process",
+  "name": "0.14mm Extra Draft",
+  "inherits": "geeetech.process.fdm_process_geeetech_hs_0_14_nozzle_0_2",
+  "origin": "system",
+  "compatible": "has_tag('model:geeetech.m1') && has_tag('nozzle:0.2')",
+  "settings": {
+    "default_acceleration": 2000,
+    "default_jerk": 10,
+    "gap_fill_speed": 80,
+    "infill_jerk": 10,
+    "initial_layer_infill_speed": 50,
+    "initial_layer_jerk": 10,
+    "initial_layer_speed": 30,
+    "inner_wall_acceleration": 3000,
+    "inner_wall_jerk": 10,
+    "inner_wall_speed": 120,
+    "outer_wall_acceleration": 1500,
+    "outer_wall_jerk": 10,
+    "outer_wall_speed": 80,
+    "solid_infill_speed": 100,
+    "sparse_infill_speed": 120,
+    "top_surface_acceleration": 2000,
+    "top_surface_jerk": 10,
+    "top_surface_speed": 50,
+    "travel_acceleration": 3000,
+    "travel_jerk": 10,
+    "travel_speed": 200
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Geeetech 2.4.0.2: 0.14mm Extra Draft @Geeetech M1 0.2 nozzle"
+}

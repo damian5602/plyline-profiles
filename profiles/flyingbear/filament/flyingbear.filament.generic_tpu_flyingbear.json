@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "flyingbear.filament.generic_tpu_flyingbear",
+  "type": "filament",
+  "name": "Generic TPU",
+  "inherits": "flyingbear.filament.fdm_filament_tpu",
+  "origin": "system",
+  "compatible": "has_tag('model:flyingbear.ghost6') || has_tag('model:flyingbear.reborn3')",
+  "settings": {
+    "filament_flow_ratio": 0.94,
+    "filament_max_volumetric_speed": 3,
+    "filament_vendor": "Generic",
+    "pressure_advance": 0.13
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FlyingBear 2.4.0.6: Generic TPU @FlyingBear"
+}

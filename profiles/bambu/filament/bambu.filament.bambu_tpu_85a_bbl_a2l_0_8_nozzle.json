@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_tpu_85a_bbl_a2l_0_8_nozzle",
+  "type": "filament",
+  "name": "Bambu TPU 85A",
+  "inherits": "bambu.filament.bambu_tpu_85a_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.a2l') && has_tag('nozzle:0.8')",
+  "settings": {
+    "additional_cooling_fan_speed": 100,
+    "eng_plate_temp": 35,
+    "eng_plate_temp_initial_layer": 35,
+    "filament_cooling_before_tower": 10,
+    "filament_density": 1.22,
+    "filament_end_gcode": "; filament end gcode \n",
+    "filament_max_volumetric_speed": 3,
+    "filament_pre_cooling_temperature": 195,
+    "filament_printable": 1,
+    "filament_ramming_travel_time": 20,
+    "filament_ramming_volumetric_speed": 0.55,
+    "filament_start_gcode": "",
+    "long_retractions_when_ec": true,
+    "nozzle_temperature": 215,
+    "nozzle_temperature_initial_layer": 215,
+    "nozzle_temperature_range_high": 250,
+    "retraction_distances_when_ec": 10,
+    "slow_down_min_speed": 20
+  },
+  "overrides": {
+    "retraction_length": 1
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu TPU 85A @BBL A2L 0.8 nozzle"
+}

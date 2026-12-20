@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "z_bolt.process.0_20mm_standard_z_bolt_0_4_nozzle",
+  "type": "process",
+  "name": "0.20mm Standard @Z-Bolt 0.4 nozzle",
+  "inherits": "z_bolt.process.fdm_process_zbolt_0_20",
+  "origin": "system",
+  "compatible": "has_tag('vendor:z_bolt')",
+  "source": "OrcaSlicer 2.5.0 vendor profile Z-Bolt 2.4.0.4: 0.20mm Standard @Z-Bolt 0.4 nozzle"
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "creality.process.0_20mm_standard_creality_ender5pro_2019_0_8",
+  "type": "process",
+  "name": "0.20mm Standard",
+  "inherits": "creality.process.fdm_process_creality_common_0_8",
+  "origin": "system",
+  "compatible": "has_tag('model:creality.ender_5pro2019') && has_tag('nozzle:0.8')",
+  "settings": {
+    "bottom_shell_layers": 4,
+    "top_shell_layers": 5,
+    "travel_acceleration": 500
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: 0.20mm Standard @Creality Ender5Pro (2019) 0.8"
+}

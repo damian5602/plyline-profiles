@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "bambu.h2dpro.0.2",
+  "type": "printer",
+  "name": "Bambu Lab H2D Pro 0.2 nozzle",
+  "inherits": "bambu.printer.h2dpro_common",
+  "origin": "system",
+  "tags": [
+    "vendor:bambu",
+    "model:bambu.h2dpro",
+    "nozzle:0.2"
+  ],
+  "printer_model": "bambu.model.h2dpro",
+  "settings": {
+    "max_layer_height": 0.14,
+    "min_layer_height": 0.04,
+    "nozzle_diameter": 0.2,
+    "retraction_length": 0.4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu Lab H2D Pro 0.2 nozzle"
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "prusa.mini.0.6",
+  "type": "printer",
+  "name": "Prusa MINI 0.6 nozzle",
+  "inherits": "prusa.printer.mini_common",
+  "origin": "system",
+  "tags": [
+    "vendor:prusa",
+    "model:prusa.mini",
+    "nozzle:0.6"
+  ],
+  "printer_model": "prusa.model.mini",
+  "settings": {
+    "nozzle_diameter": 0.6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Prusa MINI 0.6 nozzle"
+}

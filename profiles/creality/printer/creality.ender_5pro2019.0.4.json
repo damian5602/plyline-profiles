@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "creality.ender_5pro2019.0.4",
+  "type": "printer",
+  "name": "Creality Ender-5 Pro (2019) 0.4 nozzle",
+  "inherits": "creality.printer.ender_5pro2019_common",
+  "origin": "system",
+  "tags": [
+    "vendor:creality",
+    "model:creality.ender_5pro2019",
+    "nozzle:0.4"
+  ],
+  "printer_model": "creality.model.ender_5pro2019",
+  "settings": {
+    "nozzle_diameter": 0.4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: Creality Ender-5 Pro (2019) 0.4 nozzle"
+}

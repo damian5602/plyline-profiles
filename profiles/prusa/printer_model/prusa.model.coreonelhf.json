@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "prusa.model.coreonelhf",
+  "type": "printer_model",
+  "name": "Prusa CORE One L HF",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Prusa Research",
+    "model": "Prusa CORE One L HF",
+    "nozzles": [
+      0.4,
+      0.5,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/coreonelhf.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Prusa CORE One L HF"
+}

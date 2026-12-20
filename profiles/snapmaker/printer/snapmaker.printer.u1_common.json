@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "snapmaker.printer.u1_common",
+  "type": "printer",
+  "name": "Snapmaker U1 (common)",
+  "inherits": "snapmaker.printer.fdm_u1",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "printer_model": "Snapmaker U1"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker U1 (common)"
+}

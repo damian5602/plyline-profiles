@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_pla_tough_plus_bbl_a2l_0_2_nozzle",
+  "type": "filament",
+  "name": "Bambu PLA Tough+ @BBL A2L 0.2 nozzle",
+  "inherits": "bambu.filament.bambu_pla_tough_plus_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.a2l') && has_tag('nozzle:0.2')",
+  "settings": {
+    "additional_cooling_fan_speed": 70,
+    "eng_plate_temp": 55,
+    "eng_plate_temp_initial_layer": 55,
+    "fan_cooling_layer_time": 80,
+    "fan_min_speed": 90,
+    "filament_flush_temp": 0,
+    "filament_max_volumetric_speed": 2,
+    "filament_start_gcode": "",
+    "overhang_fan_threshold": "25%",
+    "slow_down_layer_time": 25,
+    "slow_down_min_speed": 40
+  },
+  "overrides": {
+    "long_retractions_when_cut": true,
+    "retraction_distances_when_cut": 18,
+    "wipe": true,
+    "wipe_distance": 1,
+    "z_hop_types": "spiral"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu PLA Tough+ @BBL A2L 0.2 nozzle"
+}

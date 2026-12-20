@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "tronxy.model.x5sa400marlinfirmware",
+  "type": "printer_model",
+  "name": "Tronxy X5SA 400 Marlin Firmware",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Tronxy",
+    "model": "Tronxy X5SA 400 Marlin Firmware",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/x5sa400marlinfirmware.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Tronxy 2.4.0.2: Tronxy X5SA 400 Marlin Firmware"
+}

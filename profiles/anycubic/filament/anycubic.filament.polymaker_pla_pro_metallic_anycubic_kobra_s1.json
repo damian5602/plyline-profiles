@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "anycubic.filament.polymaker_pla_pro_metallic_anycubic_kobra_s1",
+  "type": "filament",
+  "name": "Polymaker PLA Pro Metallic",
+  "inherits": "anycubic.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "has_tag('model:anycubic.kobras1')",
+  "settings": {
+    "additional_cooling_fan_speed": 0,
+    "bed_temperature": 50,
+    "bed_temperature_initial_layer": 50,
+    "cool_plate_temp": 50,
+    "cool_plate_temp_initial_layer": 50,
+    "eng_plate_temp": 50,
+    "eng_plate_temp_initial_layer": 50,
+    "filament_cost": 0,
+    "filament_density": 1.23,
+    "filament_flow_ratio": 0.85,
+    "filament_max_volumetric_speed": 16,
+    "filament_vendor": "Polymaker",
+    "slow_down_layer_time": 10,
+    "slow_down_min_speed": 5,
+    "temperature_vitrification": 55,
+    "textured_plate_temp": 50,
+    "textured_plate_temp_initial_layer": 50
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Anycubic 2.4.0.10: Polymaker PLA Pro Metallic @Anycubic Kobra S1"
+}

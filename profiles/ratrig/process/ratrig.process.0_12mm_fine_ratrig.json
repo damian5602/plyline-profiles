@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "ratrig.process.0_12mm_fine_ratrig",
+  "type": "process",
+  "name": "0.12mm Fine",
+  "inherits": "ratrig.process.fdm_process_ratrig_common",
+  "origin": "system",
+  "compatible": "has_tag('model:ratrig.v_cast') || has_tag('model:ratrig.v_core3_200') || has_tag('model:ratrig.v_core3_300') || has_tag('model:ratrig.v_core3_400') || has_tag('model:ratrig.v_core3_500') || has_tag('model:ratrig.v_minion')",
+  "settings": {
+    "bottom_shell_layers": 5,
+    "layer_height": 0.12,
+    "top_shell_layers": 6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Ratrig 2.4.0.7: 0.12mm Fine @RatRig"
+}

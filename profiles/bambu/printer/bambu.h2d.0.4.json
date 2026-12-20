@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "bambu.h2d.0.4",
+  "type": "printer",
+  "name": "Bambu Lab H2D 0.4 nozzle",
+  "inherits": "bambu.printer.h2d_common",
+  "origin": "system",
+  "tags": [
+    "vendor:bambu",
+    "model:bambu.h2d",
+    "nozzle:0.4"
+  ],
+  "printer_model": "bambu.model.h2d",
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu Lab H2D 0.4 nozzle"
+}

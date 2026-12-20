@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "wondermaker.zr.0.4",
+  "type": "printer",
+  "name": "WonderMaker ZR 0.4 nozzle",
+  "inherits": "wondermaker.printer.zr_common",
+  "origin": "system",
+  "tags": [
+    "vendor:wondermaker",
+    "model:wondermaker.zr",
+    "nozzle:0.4"
+  ],
+  "printer_model": "wondermaker.model.zr",
+  "settings": {
+    "retract_before_travel": 0.5,
+    "retraction_length": 0.6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile WonderMaker 2.4.0.5: WonderMaker ZR 0.4 nozzle"
+}

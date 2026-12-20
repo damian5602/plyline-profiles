@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "eryone.process.0_14mm_extra_draft_eryone_er20_klipper_0_2_nozzle",
+  "type": "process",
+  "name": "0.14mm Extra Draft",
+  "inherits": "eryone.process.fdm_process_er20_klipper_0_14_nozzle_0_2",
+  "origin": "system",
+  "compatible": "has_tag('model:eryone.er20klipper') && has_tag('nozzle:0.2')",
+  "settings": {
+    "infill_combination_max_layer_height": 0.2
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Eryone 2.4.0.7: 0.14mm Extra Draft @Eryone ER20 Klipper 0.2 nozzle"
+}

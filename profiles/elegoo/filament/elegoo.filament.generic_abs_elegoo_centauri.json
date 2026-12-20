@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "elegoo.filament.generic_abs_elegoo_centauri",
+  "type": "filament",
+  "name": "Generic ABS @Elegoo Centauri",
+  "inherits": "elegoo.filament.generic_abs_base",
+  "origin": "system",
+  "compatible": "has_tag('model:elegoo.centauri') || has_tag('model:elegoo.centauricarbon') || has_tag('model:elegoo.centauricarbon2')",
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Generic ABS @Elegoo Centauri"
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "peopoly.printer.magnetox_common",
+  "type": "printer",
+  "name": "Peopoly Magneto X (common)",
+  "inherits": "peopoly.printer.fdm_klipper_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_size_y": 400,
+    "max_print_height": 300,
+    "printer_model": "Peopoly Magneto X"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Peopoly 2.4.0.4: Peopoly Magneto X (common)"
+}

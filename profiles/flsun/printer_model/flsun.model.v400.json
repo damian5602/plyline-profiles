@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "flsun.model.v400",
+  "type": "printer_model",
+  "name": "FLSun V400",
+  "origin": "system",
+  "metadata": {
+    "vendor": "FLSun",
+    "model": "FLSun V400",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/v400.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FLSun 2.4.0.5: FLSun V400"
+}

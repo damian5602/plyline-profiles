@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.qidi_pps_gf_qidi_x_max_4_0_4_nozzle",
+  "type": "filament",
+  "name": "QIDI PPS-GF @Qidi X-Max 4 0.4 nozzle",
+  "inherits": "qidi.filament.qidi_pps_gf_x_max_4_series",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.x_max4')",
+  "settings": {
+    "pressure_advance": 0.03
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: QIDI PPS-GF @Qidi X-Max 4 0.4 nozzle"
+}

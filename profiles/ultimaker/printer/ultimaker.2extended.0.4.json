@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "ultimaker.2extended.0.4",
+  "type": "printer",
+  "name": "UltiMaker 2 extended+ 0.4 nozzle",
+  "inherits": "ultimaker.printer.2extended_common",
+  "origin": "system",
+  "tags": [
+    "vendor:ultimaker",
+    "model:ultimaker.2extended",
+    "nozzle:0.4"
+  ],
+  "printer_model": "ultimaker.model.2extended",
+  "settings": {
+    "nozzle_diameter": 0.4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile UltiMaker 2.4.0.6: UltiMaker 2 extended+ 0.4 nozzle"
+}

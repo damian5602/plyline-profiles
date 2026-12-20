@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "creality.k2pro.0.2",
+  "type": "printer",
+  "name": "Creality K2 Pro 0.2 nozzle",
+  "inherits": "creality.printer.k2pro_common",
+  "origin": "system",
+  "tags": [
+    "vendor:creality",
+    "model:creality.k2pro",
+    "nozzle:0.2"
+  ],
+  "printer_model": "creality.model.k2pro",
+  "settings": {
+    "machine_max_jerk_x": 20,
+    "machine_max_jerk_y": 20,
+    "nozzle_diameter": 0.2,
+    "retract_before_travel": 1,
+    "retraction_length": 0.5,
+    "retraction_speed": 40,
+    "support_chamber_temp_control": true,
+    "thumbnails": "300x300/PNG, 96x96/PNG",
+    "toolchange_gcode": "G2 Z{z_after_toolchange + 0.4} I0.86 J0.86 P1 F10000 ; spiral lift a little from second lift\nG1 X0 Y245 F30000\nG1 Z{z_after_toolchange} F600",
+    "wipe_distance": 1
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: Creality K2 Pro 0.2 nozzle"
+}

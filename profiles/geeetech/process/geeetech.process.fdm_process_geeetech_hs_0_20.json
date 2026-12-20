@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "geeetech.process.fdm_process_geeetech_hs_0_20",
+  "type": "process",
+  "name": "fdm_process_Geeetech_HS_0.20",
+  "inherits": "geeetech.process.fdm_process_geeetech_hs",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bottom_shell_layers": 5,
+    "elephant_foot_compensation": 0.15,
+    "layer_height": 0.2,
+    "top_shell_layers": 5,
+    "top_shell_thickness": 0.6,
+    "wall_loops": 2
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Geeetech 2.4.0.2: fdm_process_Geeetech_HS_0.20"
+}

@@ -1,0 +1,6 @@
+{
+  "vendor": "z_bolt",
+  "version": "2.2.0",
+  "name": "Z-Bolt",
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"Z-Bolt\" 2.4.0.4 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 27 printers (9 models), 15 filaments, 23 processes."
+}

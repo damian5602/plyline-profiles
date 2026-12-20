@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "flashforge.model.creator5",
+  "type": "printer_model",
+  "name": "Flashforge Creator 5",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Flashforge",
+    "model": "Flashforge Creator 5",
+    "nozzles": [
+      0.25,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/creator5.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: Flashforge Creator 5"
+}

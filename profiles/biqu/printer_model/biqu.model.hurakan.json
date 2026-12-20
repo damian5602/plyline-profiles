@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "biqu.model.hurakan",
+  "type": "printer_model",
+  "name": "BIQU Hurakan",
+  "origin": "system",
+  "metadata": {
+    "vendor": "BIQU",
+    "model": "BIQU Hurakan",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/hurakan.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BIQU 2.4.0.3: BIQU Hurakan"
+}

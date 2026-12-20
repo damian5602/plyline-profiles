@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "meltingplot.chx350.1.2",
+  "type": "printer",
+  "name": "Meltingplot CHX 350 1.2 nozzle",
+  "inherits": "meltingplot.printer.chx350_common",
+  "origin": "system",
+  "tags": [
+    "vendor:meltingplot",
+    "model:meltingplot.chx350",
+    "nozzle:1.2"
+  ],
+  "printer_model": "meltingplot.model.chx350",
+  "settings": {
+    "max_layer_height": 0.72,
+    "min_layer_height": 0.48,
+    "nozzle_diameter": 1.2,
+    "nozzle_type": "hardened_steel"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Meltingplot 2.4.0.2: Meltingplot CHX 350 1.2 nozzle"
+}

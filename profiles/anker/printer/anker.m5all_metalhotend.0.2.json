@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "anker.m5all_metalhotend.0.2",
+  "type": "printer",
+  "name": "Anker M5 All-Metal 0.2 nozzle",
+  "inherits": "anker.printer.m5all_metalhotend_common",
+  "origin": "system",
+  "tags": [
+    "vendor:anker",
+    "model:anker.m5all_metalhotend",
+    "nozzle:0.2"
+  ],
+  "printer_model": "anker.model.m5all_metalhotend",
+  "settings": {
+    "max_layer_height": 0.16,
+    "nozzle_diameter": 0.2,
+    "retraction_length": 0.3
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Anker 2.4.0.7: Anker M5 All-Metal 0.2 nozzle"
+}

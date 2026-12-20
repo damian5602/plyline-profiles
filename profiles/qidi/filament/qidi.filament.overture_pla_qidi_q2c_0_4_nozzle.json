@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.overture_pla_qidi_q2c_0_4_nozzle",
+  "type": "filament",
+  "name": "Overture PLA @Qidi Q2C 0.4 nozzle",
+  "inherits": "qidi.filament.overture_pla_q2c_series",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.q2c')",
+  "settings": {
+    "pressure_advance": 0.037
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: Overture PLA @Qidi Q2C 0.4 nozzle"
+}

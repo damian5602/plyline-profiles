@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "creality.process.0_12mm_detail_creality_0_4_cr_6",
+  "type": "process",
+  "name": "0.12mm Detail",
+  "inherits": "creality.process.fdm_process_creality_common",
+  "origin": "system",
+  "compatible": "(has_tag('model:creality.cr_6max') || has_tag('model:creality.cr_6se')) && has_tag('nozzle:0.4')",
+  "settings": {
+    "infill_line_width": 0.4,
+    "initial_layer_line_width": 0.4,
+    "inner_wall_line_width": 0.4,
+    "layer_height": 0.12,
+    "top_shell_layers": 4,
+    "travel_acceleration": 500
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: 0.12mm Detail @Creality 0.4 CR-6"
+}

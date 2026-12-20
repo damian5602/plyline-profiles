@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "wondermaker.process.0_08mm_optimal_wondermaker_zr_ultra_0_2_nozzle",
+  "type": "process",
+  "name": "0.08mm Optimal",
+  "inherits": "wondermaker.process.fdm_process_wm_0_08_nozzle_0_2",
+  "origin": "system",
+  "compatible": "(has_tag('model:wondermaker.zrultra') || has_tag('model:wondermaker.zrultras')) && has_tag('nozzle:0.2')",
+  "settings": {
+    "elephant_foot_compensation": 0.15,
+    "ooze_prevention": true,
+    "preheat_time": 30,
+    "prime_tower_width": 24,
+    "prime_volume": 15,
+    "standby_temperature_delta": -80
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile WonderMaker 2.4.0.5: 0.08mm Optimal @WonderMaker ZR Ultra 0.2 nozzle"
+}

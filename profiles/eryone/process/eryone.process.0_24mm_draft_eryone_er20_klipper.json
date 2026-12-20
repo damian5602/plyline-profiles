@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "eryone.process.0_24mm_draft_eryone_er20_klipper",
+  "type": "process",
+  "name": "0.24mm Draft",
+  "inherits": "eryone.process.fdm_process_er20_klipper_0_24",
+  "origin": "system",
+  "compatible": "has_tag('model:eryone.er20klipper') && has_tag('nozzle:0.4')",
+  "source": "OrcaSlicer 2.5.0 vendor profile Eryone 2.4.0.7: 0.24mm Draft @Eryone ER20 Klipper"
+}

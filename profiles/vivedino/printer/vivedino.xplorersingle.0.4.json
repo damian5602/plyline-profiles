@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "vivedino.xplorersingle.0.4",
+  "type": "printer",
+  "name": "Xplorer Single 0.4 nozzle",
+  "inherits": "vivedino.printer.xplorersingle_common",
+  "origin": "system",
+  "tags": [
+    "vendor:vivedino",
+    "model:vivedino.xplorersingle",
+    "nozzle:0.4"
+  ],
+  "printer_model": "vivedino.model.xplorersingle",
+  "settings": {
+    "max_layer_height": 0.32,
+    "min_layer_height": 0.04
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Vivedino 2.4.0.13: Xplorer Single 0.4 nozzle"
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "voron.printer.2_4_250_common",
+  "type": "printer",
+  "name": "Voron 2.4 250 (common)",
+  "inherits": "voron.printer.fdm_klipper_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_size_x": 250,
+    "bed_size_y": 250,
+    "max_print_height": 225,
+    "printer_model": "Voron 2.4 250"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Voron 2.4.0.3: Voron 2.4 250 (common)"
+}

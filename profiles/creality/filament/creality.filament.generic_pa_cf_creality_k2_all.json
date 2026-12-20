@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "creality.filament.generic_pa_cf_creality_k2_all",
+  "type": "filament",
+  "name": "Generic PA-CF",
+  "inherits": "creality.filament.fdm_filament_pa",
+  "origin": "system",
+  "compatible": "has_tag('model:creality.k2') || has_tag('model:creality.k2pro') || has_tag('model:creality.k2plus') && has_tag('nozzle:0.2')",
+  "settings": {
+    "fan_cooling_layer_time": 5,
+    "fan_max_speed": 30,
+    "fan_min_speed": 30,
+    "filament_start_gcode": ";filament start gcode\n{if (position[2] > first_layer_height) }\nM104 S{nozzle_temperature}\n{else} \nM104 S{first_layer_temperature}\n{endif}",
+    "filament_type": "PA-CF",
+    "full_fan_speed_layer": 2,
+    "nozzle_temperature": 280,
+    "nozzle_temperature_initial_layer": 280,
+    "overhang_fan_speed": 40,
+    "overhang_fan_threshold": "0%",
+    "pressure_advance": 0.01
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: Generic PA-CF @Creality K2-all"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_pps_cf_base",
+  "type": "filament",
+  "name": "Bambu PPS-CF @base",
+  "inherits": "bambu.filament.fdm_filament_pps",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "fan_max_speed": 30,
+    "filament_abrasive": true,
+    "filament_cost": 169.32,
+    "filament_density": 1.26,
+    "filament_max_volumetric_speed": 6,
+    "filament_vendor": "Bambu Lab",
+    "nozzle_temperature_range_low": 310,
+    "overhang_fan_threshold": "25%",
+    "required_nozzle_HRC": 40,
+    "temperature_vitrification": 220
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu PPS-CF @base"
+}

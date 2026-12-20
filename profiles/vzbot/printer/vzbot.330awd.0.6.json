@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "vzbot.330awd.0.6",
+  "type": "printer",
+  "name": "Vzbot 330 AWD 0.6 nozzle",
+  "inherits": "vzbot.printer.330awd_common",
+  "origin": "system",
+  "tags": [
+    "vendor:vzbot",
+    "model:vzbot.330awd",
+    "nozzle:0.6"
+  ],
+  "printer_model": "vzbot.model.330awd",
+  "settings": {
+    "nozzle_diameter": 0.6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Vzbot 2.4.0.4: Vzbot 330 AWD 0.6 nozzle"
+}

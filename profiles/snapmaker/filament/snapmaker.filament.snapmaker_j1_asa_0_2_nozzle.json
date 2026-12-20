@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_j1_asa_0_2_nozzle",
+  "type": "filament",
+  "name": "Snapmaker J1 ASA",
+  "inherits": "snapmaker.filament.snapmaker_j1_asa_base",
+  "origin": "system",
+  "compatible": "has_tag('model:snapmaker.j1') && has_tag('nozzle:0.2')",
+  "settings": {
+    "bed_temperature": 90,
+    "bed_temperature_initial_layer": 90,
+    "fan_max_speed": 35,
+    "fan_min_speed": 10,
+    "filament_max_volumetric_speed": 2.4,
+    "overhang_fan_speed": 80
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker J1 ASA @0.2 nozzle"
+}

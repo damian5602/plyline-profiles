@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "infimech.filament.other_pa_cf",
+  "type": "filament",
+  "name": "Other PA-CF",
+  "inherits": "infimech.filament.fdm_filament_pa_other",
+  "origin": "system",
+  "compatible": "has_tag('model:infimech.tx')",
+  "settings": {
+    "filament_flow_ratio": 0.96,
+    "filament_type": "PA-CF"
+  },
+  "overrides": {
+    "retract_before_wipe": 0,
+    "retraction_length": 0.8,
+    "wipe": true,
+    "wipe_distance": 4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile InfiMech 2.4.0.7: Other PA-CF"
+}

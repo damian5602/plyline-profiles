@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_asa_bbl_a1_0_2_nozzle",
+  "type": "filament",
+  "name": "Bambu ASA @BBL A1 0.2 nozzle",
+  "inherits": "bambu.filament.bambu_asa_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.a1') && has_tag('nozzle:0.2')",
+  "settings": {
+    "filament_max_volumetric_speed": 2
+  },
+  "overrides": {
+    "long_retractions_when_cut": true,
+    "retraction_distances_when_cut": 18
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu ASA @BBL A1 0.2 nozzle"
+}

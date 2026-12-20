@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "z_bolt.s600dual.0.6",
+  "type": "printer",
+  "name": "Z-Bolt S600 Dual 0.6 nozzle",
+  "inherits": "z_bolt.printer.s600dual_common",
+  "origin": "system",
+  "tags": [
+    "vendor:z_bolt",
+    "model:z_bolt.s600dual",
+    "nozzle:0.6"
+  ],
+  "printer_model": "z_bolt.model.s600dual",
+  "settings": {
+    "max_layer_height": 0.42,
+    "min_layer_height": 0.12,
+    "nozzle_diameter": 0.6,
+    "retract_before_travel": 2,
+    "retraction_length": 1.4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Z-Bolt 2.4.0.4: Z-Bolt S600 Dual 0.6 nozzle"
+}

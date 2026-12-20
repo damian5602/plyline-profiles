@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "seemecnc.model.artemis300",
+  "type": "printer_model",
+  "name": "SeeMeCNC Artemis 300",
+  "origin": "system",
+  "metadata": {
+    "vendor": "SeeMeCNC",
+    "model": "SeeMeCNC Artemis 300",
+    "nozzles": [
+      0.4,
+      0.5,
+      0.7,
+      1
+    ],
+    "cover": "cover/artemis300.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile SeeMeCNC 2.4.0.6: SeeMeCNC Artemis 300"
+}

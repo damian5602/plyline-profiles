@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_pa_cf_bbl_p2s",
+  "type": "filament",
+  "name": "Bambu PA-CF",
+  "inherits": "bambu.filament.bambu_pa_cf_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.p2s')",
+  "settings": {
+    "activate_air_filtration": false,
+    "additional_fan_full_speed_layer": 2,
+    "chamber_temperature": 60,
+    "fan_cooling_layer_time": 5,
+    "fan_max_speed": 30,
+    "fan_min_speed": 10,
+    "filament_adaptive_volumetric_speed": false,
+    "filament_cooling_before_tower": 10,
+    "filament_flush_temp": 0,
+    "filament_flush_volumetric_speed": 0,
+    "filament_pre_cooling_temperature": 0,
+    "filament_ramming_travel_time": 0,
+    "filament_ramming_volumetric_speed": -1,
+    "filament_start_gcode": "; filament start gcode\n",
+    "full_fan_speed_layer": 2,
+    "long_retractions_when_ec": false,
+    "retraction_distances_when_ec": 0,
+    "volumetric_speed_coefficients": "0 0 0 0 0 0"
+  },
+  "overrides": {
+    "long_retractions_when_cut": true,
+    "retract_on_layer_change": true,
+    "wipe": true
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu PA-CF @BBL P2S"
+}

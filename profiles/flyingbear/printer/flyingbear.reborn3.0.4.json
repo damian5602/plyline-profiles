@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "flyingbear.reborn3.0.4",
+  "type": "printer",
+  "name": "FlyingBear Reborn3 0.4 nozzle",
+  "inherits": "flyingbear.printer.fdm_klipper_common",
+  "origin": "system",
+  "tags": [
+    "vendor:flyingbear",
+    "model:flyingbear.reborn3",
+    "nozzle:0.4"
+  ],
+  "printer_model": "flyingbear.model.reborn3",
+  "settings": {
+    "max_print_height": 350,
+    "printer_model": "FlyingBear Reborn3"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FlyingBear 2.4.0.6: FlyingBear Reborn3 0.4 nozzle"
+}

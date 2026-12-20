@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_petg_matte_base",
+  "type": "filament",
+  "name": "Bambu PETG Matte @base",
+  "inherits": "bambu.filament.fdm_filament_pet",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_temperature": 70,
+    "bed_temperature_initial_layer": 70,
+    "cool_plate_temp": 0,
+    "cool_plate_temp_initial_layer": 0,
+    "eng_plate_temp": 70,
+    "eng_plate_temp_initial_layer": 70,
+    "fan_cooling_layer_time": 30,
+    "fan_max_speed": 40,
+    "fan_min_speed": 10,
+    "filament_cost": 13.99,
+    "filament_density": 1.25,
+    "filament_flow_ratio": 0.95,
+    "filament_vendor": "Bambu Lab",
+    "nozzle_temperature_range_high": 270,
+    "nozzle_temperature_range_low": 230,
+    "overhang_fan_speed": 90,
+    "overhang_fan_threshold": "10%",
+    "slow_down_layer_time": 12,
+    "textured_plate_temp": 70,
+    "textured_plate_temp_initial_layer": 70
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu PETG Matte @base"
+}

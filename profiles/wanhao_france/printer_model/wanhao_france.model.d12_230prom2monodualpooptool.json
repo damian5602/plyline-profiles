@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "wanhao_france.model.d12_230prom2monodualpooptool",
+  "type": "printer_model",
+  "name": "D12 230 PRO M2 MONO DUAL PoopTool",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Wanhao France",
+    "model": "D12 230 PRO M2 MONO DUAL PoopTool",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/d12_230prom2monodualpooptool.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Wanhao France 2.4.0.7: D12 230 PRO M2 MONO DUAL PoopTool"
+}

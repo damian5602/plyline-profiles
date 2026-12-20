@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "flsun.model.s1",
+  "type": "printer_model",
+  "name": "FLSun S1",
+  "origin": "system",
+  "metadata": {
+    "vendor": "FLSun",
+    "model": "FLSun S1",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/s1.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FLSun 2.4.0.5: FLSun S1"
+}

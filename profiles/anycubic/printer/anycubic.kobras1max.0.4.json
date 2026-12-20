@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "anycubic.kobras1max.0.4",
+  "type": "printer",
+  "name": "Anycubic Kobra S1 Max 0.4 nozzle",
+  "inherits": "anycubic.printer.kobras1max_common",
+  "origin": "system",
+  "tags": [
+    "vendor:anycubic",
+    "model:anycubic.kobras1max",
+    "nozzle:0.4"
+  ],
+  "printer_model": "anycubic.model.kobras1max",
+  "settings": {
+    "max_layer_height": 0.28,
+    "min_layer_height": 0.08,
+    "nozzle_diameter": 0.4,
+    "nozzle_type": "hardened_steel",
+    "support_air_filtration": true
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Anycubic 2.4.0.10: Anycubic Kobra S1 Max 0.4 nozzle"
+}

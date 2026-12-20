@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "tiertime.filament.generic_pp_gf_tiertime",
+  "type": "filament",
+  "name": "Generic PP-GF",
+  "inherits": "tiertime.filament.fdm_filament_pp",
+  "origin": "system",
+  "compatible": "has_tag('vendor:tiertime')",
+  "settings": {
+    "filament_cost": 59.99,
+    "filament_density": 1.05,
+    "filament_max_volumetric_speed": 6,
+    "filament_type": "OTHER"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Tiertime 2.4.0.5: Generic PP-GF @Tiertime"
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "volumic.model.sh65idre",
+  "type": "printer_model",
+  "name": "SH65 IDRE",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Volumic",
+    "model": "SH65 IDRE",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/sh65idre.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Volumic 2.4.0.5: SH65 IDRE"
+}

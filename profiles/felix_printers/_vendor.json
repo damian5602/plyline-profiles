@@ -1,0 +1,6 @@
+{
+  "vendor": "felix_printers",
+  "version": "2.2.0",
+  "name": "FELIX Printers",
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"FELIX Printers\" 1.0.0.0 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 31 printers (7 models), 60 filaments, 37 processes."
+}

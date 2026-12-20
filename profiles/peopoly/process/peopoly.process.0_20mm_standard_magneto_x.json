@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "peopoly.process.0_20mm_standard_magneto_x",
+  "type": "process",
+  "name": "0.20mm Standard",
+  "inherits": "peopoly.process.fdm_process_pply_0_20",
+  "origin": "system",
+  "compatible": "has_tag('model:peopoly.magnetox') && has_tag('nozzle:0.4')",
+  "source": "OrcaSlicer 2.5.0 vendor profile Peopoly 2.4.0.4: 0.20mm Standard @Magneto X"
+}

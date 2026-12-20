@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_pla_translucent_bbl_a2l",
+  "type": "filament",
+  "name": "Bambu PLA Translucent @BBL A2L",
+  "inherits": "bambu.filament.bambu_pla_translucent_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.a2l')",
+  "settings": {
+    "eng_plate_temp": 55,
+    "eng_plate_temp_initial_layer": 55,
+    "fan_cooling_layer_time": 80,
+    "fan_max_speed": 80,
+    "fan_min_speed": 60,
+    "filament_flush_temp": 0,
+    "filament_start_gcode": "",
+    "nozzle_temperature_range_low": 200,
+    "overhang_fan_threshold": "25%"
+  },
+  "overrides": {
+    "retract_before_wipe": 0,
+    "retraction_length": 0.4,
+    "wipe": true,
+    "wipe_distance": 1,
+    "z_hop_types": "spiral"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu PLA Translucent @BBL A2L"
+}

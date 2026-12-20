@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.generic_pc",
+  "type": "filament",
+  "name": "Generic PC",
+  "inherits": "bambu.filament.generic_pc_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.x1') || has_tag('model:bambu.x1carbon')",
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Generic PC"
+}

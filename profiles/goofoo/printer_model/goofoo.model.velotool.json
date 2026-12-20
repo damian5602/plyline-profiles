@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "goofoo.model.velotool",
+  "type": "printer_model",
+  "name": "Goofoo Velo+ Tool",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Goofoo",
+    "model": "Goofoo Velo+ Tool",
+    "nozzles": [
+      0.4
+    ]
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Goofoo 2.4.0.1: Goofoo Velo+ Tool"
+}

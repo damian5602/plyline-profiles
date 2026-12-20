@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "flashforge.filament.generic_abs_flashforge_ad4",
+  "type": "filament",
+  "name": "Generic ABS @Flashforge AD4",
+  "inherits": "flashforge.filament.fdm_filament_abs",
+  "origin": "system",
+  "compatible": "has_tag('printer:flashforge.adventurer4series.0.3') || has_tag('printer:flashforge.adventurer4series.0.4') || has_tag('printer:flashforge.adventurer4series.0.6')",
+  "settings": {
+    "bed_temperature": 105,
+    "bed_temperature_initial_layer": 105,
+    "chamber_temperature": 40,
+    "filament_diameter": 1.75,
+    "filament_end_gcode": "; filament end gcode\n",
+    "filament_flow_ratio": 1.093,
+    "filament_max_volumetric_speed": 15,
+    "filament_start_gcode": "; filament start gcode\n;right_extruder_material: ABS\n",
+    "filament_vendor": "Generic",
+    "nozzle_temperature": 240,
+    "nozzle_temperature_initial_layer": 240,
+    "pressure_advance": 0.04,
+    "slow_down_layer_time": 8,
+    "support_material_interface_fan_speed": 80,
+    "temperature_vitrification": 100
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: Generic ABS @Flashforge AD4"
+}

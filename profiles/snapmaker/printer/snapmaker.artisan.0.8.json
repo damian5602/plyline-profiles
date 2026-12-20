@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "snapmaker.artisan.0.8",
+  "type": "printer",
+  "name": "Snapmaker Artisan (0.8 nozzle)",
+  "inherits": "snapmaker.printer.artisan_common",
+  "origin": "system",
+  "tags": [
+    "vendor:snapmaker",
+    "model:snapmaker.artisan",
+    "nozzle:0.8"
+  ],
+  "printer_model": "snapmaker.model.artisan",
+  "settings": {
+    "max_layer_height": 0.48,
+    "min_layer_height": 0.24,
+    "nozzle_diameter": 0.8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker Artisan (0.8 nozzle)"
+}

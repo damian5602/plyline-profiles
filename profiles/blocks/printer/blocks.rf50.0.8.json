@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "blocks.rf50.0.8",
+  "type": "printer",
+  "name": "BLOCKS RF50 0.8 nozzle",
+  "inherits": "blocks.printer.rf50_common",
+  "origin": "system",
+  "tags": [
+    "vendor:blocks",
+    "model:blocks.rf50",
+    "nozzle:0.8"
+  ],
+  "printer_model": "blocks.model.rf50",
+  "settings": {
+    "max_layer_height": 0.6,
+    "min_layer_height": 0.2,
+    "nozzle_diameter": 0.8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Blocks 2.4.0.15: BLOCKS RF50 0.8 nozzle"
+}

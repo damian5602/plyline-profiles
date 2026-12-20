@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "elegoo.process.0_32mm_optimal_elegoo_n3plus_0_8_nozzle",
+  "type": "process",
+  "name": "0.32mm Optimal",
+  "inherits": "elegoo.process.fdm_process_elegoo_08040",
+  "origin": "system",
+  "compatible": "has_tag('model:elegoo.neptune3plus') && has_tag('nozzle:0.8')",
+  "settings": {
+    "default_acceleration": 1000,
+    "filename_format": "EN3Plus_{nozzle_diameter[0]}_{input_filename_base}_{filament_name}_{layer_height}_{print_time}.gcode",
+    "gap_fill_speed": 30,
+    "initial_layer_infill_speed": 50,
+    "initial_layer_speed": 30,
+    "inner_wall_speed": 60,
+    "layer_height": 0.32,
+    "outer_wall_acceleration": 500,
+    "outer_wall_speed": 30,
+    "overhang_2_4_speed": 30,
+    "skirt_speed": 30,
+    "solid_infill_speed": 60,
+    "sparse_infill_speed": 60,
+    "support_interface_speed": 30,
+    "support_speed": 60,
+    "top_surface_acceleration": 1000,
+    "top_surface_speed": 30
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: 0.32mm Optimal @Elegoo N3Plus 0.8 nozzle"
+}

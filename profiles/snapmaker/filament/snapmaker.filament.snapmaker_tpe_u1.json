@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_tpe_u1",
+  "type": "filament",
+  "name": "Snapmaker TPE",
+  "inherits": "snapmaker.filament.snapmaker_tpu_u1_base",
+  "origin": "system",
+  "compatible": "has_tag('printer:snapmaker.u1.0.4')",
+  "settings": {
+    "bed_temperature": 45,
+    "bed_temperature_initial_layer": 45,
+    "fan_max_speed": 65,
+    "fan_min_speed": 65,
+    "filament_density": 1.22,
+    "filament_flow_ratio": 1.1,
+    "filament_max_volumetric_speed": 7.2,
+    "filament_notes": "eSUN eLastic TPE-83A\n",
+    "overhang_fan_speed": 65
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker TPE @U1"
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "printcepts.babybeltpro.0.4",
+  "type": "printer",
+  "name": "BabyBelt Pro 0.4 nozzle",
+  "inherits": "printcepts.printer.fdm_belt_common",
+  "origin": "system",
+  "tags": [
+    "vendor:printcepts",
+    "model:printcepts.babybeltpro",
+    "nozzle:0.4"
+  ],
+  "printer_model": "printcepts.model.babybeltpro",
+  "settings": {
+    "bed_size_x": 95,
+    "bed_size_y": 500,
+    "best_object_pos": "0.5x0.05",
+    "deretraction_speed": 25,
+    "machine_max_acceleration_e": 500,
+    "machine_max_acceleration_extruding": 500,
+    "machine_max_acceleration_retracting": 500,
+    "machine_max_acceleration_x": 500,
+    "machine_max_acceleration_y": 500,
+    "machine_max_junction_deviation": 0.01,
+    "machine_max_speed_x": 50,
+    "machine_max_speed_y": 50,
+    "machine_max_speed_z": 5,
+    "max_print_height": 100,
+    "printer_model": "BabyBelt Pro",
+    "retract_lift_enforce": "top_and_bottom",
+    "retraction_length": 1.5,
+    "retraction_speed": 20,
+    "start_gcode": ";Start GCode\nPRINT_START ANGLE={belt_slice_rotation_angle} EXTRUDER={nozzle_temperature_initial_layer} BED={hot_plate_temp_initial_layer} MATERIAL={filament_type}\n",
+    "support_chamber_temp_control": false,
+    "thumbnails": "48x48/PNG, 300x300/PNG"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Printcepts 1.0.0.4: BabyBelt Pro 0.4 nozzle"
+}

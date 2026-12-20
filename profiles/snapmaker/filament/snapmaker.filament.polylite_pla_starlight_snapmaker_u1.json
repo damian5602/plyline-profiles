@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.polylite_pla_starlight_snapmaker_u1",
+  "type": "filament",
+  "name": "PolyLite PLA Starlight",
+  "inherits": "snapmaker.filament.polylite_pla_starlight_snapmaker_u1_base",
+  "origin": "system",
+  "compatible": "has_tag('printer:snapmaker.u1.0.4')",
+  "settings": {
+    "additional_cooling_fan_speed": 70,
+    "fan_max_speed": 100,
+    "fan_min_speed": 100,
+    "filament_minimal_purge_on_wipe_tower": 15
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: PolyLite PLA Starlight @Snapmaker U1"
+}

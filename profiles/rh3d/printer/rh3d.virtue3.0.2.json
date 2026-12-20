@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "rh3d.virtue3.0.2",
+  "type": "printer",
+  "name": "VIRTU E3 - 0.2 nozzle",
+  "inherits": "rh3d.printer.virtue3_common",
+  "origin": "system",
+  "tags": [
+    "vendor:rh3d",
+    "model:rh3d.virtue3",
+    "nozzle:0.2"
+  ],
+  "printer_model": "rh3d.model.virtue3",
+  "settings": {
+    "nozzle_diameter": 0.2
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile RH3D 2.4.0.6: VIRTU E3 - 0.2 nozzle"
+}

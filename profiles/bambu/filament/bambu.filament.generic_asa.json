@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.generic_asa",
+  "type": "filament",
+  "name": "Generic ASA",
+  "inherits": "bambu.filament.generic_asa_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.a1') || has_tag('model:bambu.p1s') || has_tag('model:bambu.x1') || has_tag('model:bambu.x1carbon')",
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Generic ASA"
+}

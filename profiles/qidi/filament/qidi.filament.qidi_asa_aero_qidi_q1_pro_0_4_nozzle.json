@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.qidi_asa_aero_qidi_q1_pro_0_4_nozzle",
+  "type": "filament",
+  "name": "Qidi ASA-Aero",
+  "inherits": "qidi.filament.fdm_filament_asa",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.q1pro') || has_tag('model:qidi.x_plus4')",
+  "settings": {
+    "activate_chamber_temp_control": false,
+    "chamber_temperature": 60,
+    "during_print_exhaust_fan_speed": 0,
+    "fan_cooling_layer_time": 40,
+    "fan_max_speed": 50,
+    "filament_density": 1.03,
+    "filament_flow_ratio": 0.7,
+    "filament_max_volumetric_speed": 16,
+    "filament_type": "OTHER",
+    "nozzle_temperature_initial_layer": 250,
+    "pressure_advance": 0.021,
+    "slow_down_layer_time": 4
+  },
+  "overrides": {
+    "retraction_length": 0.01
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: Qidi ASA-Aero @Qidi Q1 Pro 0.4 nozzle"
+}

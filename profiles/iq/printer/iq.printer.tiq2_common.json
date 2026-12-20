@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "iq.printer.tiq2_common",
+  "type": "printer",
+  "name": "TiQ2 (common)",
+  "inherits": "iq.printer.fdm_tiq_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 330,
+    "bed_size_y": 330,
+    "disable_m73": true,
+    "emit_machine_limits_to_gcode": false,
+    "enable_filament_ramming": false,
+    "extruder_count": 2,
+    "extruder_offset": [
+      "0x0",
+      "0x0"
+    ],
+    "long_retractions_when_cut": false,
+    "machine_max_speed_z": 15,
+    "max_print_height": 300,
+    "min_layer_height": 0.08,
+    "pause_gcode": "M10710 S0",
+    "printer_model": "TiQ2",
+    "retract_length_toolchange": 10,
+    "retract_restart_extra_toolchange": -0.2,
+    "retraction_distances_when_cut": 18,
+    "start_gcode": "T{initial_extruder}\nM109 S{nozzle_temperature_initial_layer[current_extruder]}\nG1 Z15 F900\nG1 X-19 Y1 F9000\nG1 X-19 Y45 F9000\nG1 Y1 F9000\nG1 Y45 F9000\nG1 Y1 F9000\nG1 Y45 F9000\nG1 X0",
+    "thumbnails": "",
+    "toolchange_gcode": "G1 Z{layer_z+2} F900 ; safe distance while tool change\nG1 X32 Y3 F3000\nM109 S{nozzle_temperature[next_extruder]} T{next_extruder} ; set new tool temperature so it can start heating while changing\n",
+    "travel_slope": 3
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile iQ 2.4.0.5: TiQ2 (common)"
+}

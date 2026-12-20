@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "voron.process.fdm_process_voron_common_0_2_5",
+  "type": "process",
+  "name": "fdm_process_voron_common_0_2_5",
+  "inherits": "voron.process.fdm_process_voron_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "infill_line_width": 0.27,
+    "initial_layer_height": 0.15,
+    "initial_layer_line_width": 0.28,
+    "inner_wall_line_width": 0.27,
+    "internal_solid_infill_line_width": 0.27,
+    "line_width": 0.27,
+    "outer_wall_line_width": 0.27,
+    "support_line_width": 0.27,
+    "top_surface_line_width": 0.27
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Voron 2.4.0.3: fdm_process_voron_common_0_2_5"
+}

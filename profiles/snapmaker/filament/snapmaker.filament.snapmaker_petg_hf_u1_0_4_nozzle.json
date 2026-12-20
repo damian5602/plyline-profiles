@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_petg_hf_u1_0_4_nozzle",
+  "type": "filament",
+  "name": "Snapmaker PETG HF",
+  "inherits": "snapmaker.filament.snapmaker_petg_hf_u1_base2",
+  "origin": "system",
+  "compatible": "has_tag('printer:snapmaker.u1.0.4')",
+  "settings": {
+    "filament_multitool_ramming": false,
+    "filament_multitool_ramming_flow": 10,
+    "filament_multitool_ramming_volume": 0
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker PETG HF @U1 0.4 nozzle"
+}

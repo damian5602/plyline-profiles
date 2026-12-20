@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "anker.filament.generic_pc_anker_base",
+  "type": "filament",
+  "name": "Generic PC @Anker base",
+  "inherits": "anker.filament.fdm_filament_pc",
+  "instantiable": false,
+  "origin": "system",
+  "source": "OrcaSlicer 2.5.0 vendor profile Anker 2.4.0.7: Generic PC @Anker base"
+}

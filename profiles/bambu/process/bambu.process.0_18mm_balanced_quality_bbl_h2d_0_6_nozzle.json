@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "bambu.process.0_18mm_balanced_quality_bbl_h2d_0_6_nozzle",
+  "type": "process",
+  "name": "0.18mm Balanced Quality",
+  "inherits": "bambu.process.fdm_process_dual_0_18_nozzle_0_6",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.h2d') && has_tag('nozzle:0.6')",
+  "settings": {
+    "bridge_speed": 50,
+    "default_acceleration": 8000,
+    "enable_tower_interface_features": true,
+    "gap_fill_speed": 250,
+    "initial_layer_infill_speed": 105,
+    "initial_layer_speed": 50,
+    "inner_wall_speed": 300,
+    "outer_wall_speed": 200,
+    "overhang_3_4_speed": 30,
+    "small_perimeter_speed": 100,
+    "solid_infill_speed": 250,
+    "sparse_infill_acceleration": 8000,
+    "sparse_infill_speed": 350,
+    "top_surface_speed": 200,
+    "travel_speed": 1000
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: 0.18mm Balanced Quality @BBL H2D 0.6 nozzle"
+}

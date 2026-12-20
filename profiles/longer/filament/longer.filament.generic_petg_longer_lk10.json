@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "longer.filament.generic_petg_longer_lk10",
+  "type": "filament",
+  "name": "Generic PETG @LONGER LK10",
+  "inherits": "longer.filament.fdm_filament_pet",
+  "origin": "system",
+  "compatible": "has_tag('vendor:longer')",
+  "settings": {
+    "fan_cooling_layer_time": 30,
+    "fan_max_speed": 50,
+    "fan_min_speed": 20,
+    "filament_flow_ratio": 0.95,
+    "filament_max_volumetric_speed": 10,
+    "filament_start_gcode": "; filament start gcode\n",
+    "nozzle_temperature_initial_layer": 240,
+    "overhang_fan_speed": 90,
+    "overhang_fan_threshold": "25%",
+    "reduce_fan_stop_start_freq": true,
+    "slow_down_layer_time": 8,
+    "slow_down_min_speed": 10
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile LONGER 2.4.0.5: Generic PETG @LONGER LK10"
+}

@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_j1_pla",
+  "type": "filament",
+  "name": "Snapmaker J1 PLA",
+  "inherits": "snapmaker.filament.snapmaker_j1_pla_base",
+  "origin": "system",
+  "compatible": "has_tag('model:snapmaker.j1')",
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker J1 PLA"
+}

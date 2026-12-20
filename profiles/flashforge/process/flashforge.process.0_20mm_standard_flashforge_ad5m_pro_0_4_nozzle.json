@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "flashforge.process.0_20mm_standard_flashforge_ad5m_pro_0_4_nozzle",
+  "type": "process",
+  "name": "0.20mm Standard @Flashforge AD5M Pro 0.4 Nozzle",
+  "inherits": "flashforge.process.fdm_process_flashforge_0_20",
+  "origin": "system",
+  "compatible": "has_tag('model:flashforge.creator5') || has_tag('model:flashforge.creator5pro') || (has_tag('model:flashforge.ad5x') || has_tag('model:flashforge.adventurer5mpro') || has_tag('model:flashforge.adventurera5')) && has_tag('nozzle:0.4') || has_tag('printer:flashforge.guider4.0.4') || has_tag('printer:flashforge.guider4pro.0.4')",
+  "settings": {
+    "exclude_object_tolerance": 0.2,
+    "filename_format": "{input_filename_base}_{filament_type[0]}_{print_time}.gcode",
+    "infill_wall_overlap": 50,
+    "only_one_wall_top": false,
+    "post_process": "",
+    "skirt_loops": 0
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: 0.20mm Standard @Flashforge AD5M Pro 0.4 Nozzle"
+}

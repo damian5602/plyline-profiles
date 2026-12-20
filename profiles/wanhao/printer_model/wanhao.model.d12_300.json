@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "wanhao.model.d12_300",
+  "type": "printer_model",
+  "name": "Wanhao D12-300",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Wanhao",
+    "model": "Wanhao D12-300",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/d12_300.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Wanhao 2.4.0.4: Wanhao D12-300"
+}

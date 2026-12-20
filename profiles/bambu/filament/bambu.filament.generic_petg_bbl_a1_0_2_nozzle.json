@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.generic_petg_bbl_a1_0_2_nozzle",
+  "type": "filament",
+  "name": "Generic PETG @BBL A1 0.2 nozzle",
+  "inherits": "bambu.filament.generic_petg_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.a1') && has_tag('nozzle:0.2')",
+  "settings": {
+    "bed_temperature": 80,
+    "bed_temperature_initial_layer": 80,
+    "filament_max_volumetric_speed": 1,
+    "textured_plate_temp": 80,
+    "textured_plate_temp_initial_layer": 80
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Generic PETG @BBL A1 0.2 nozzle"
+}

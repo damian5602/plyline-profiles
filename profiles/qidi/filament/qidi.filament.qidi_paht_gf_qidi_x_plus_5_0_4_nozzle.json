@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.qidi_paht_gf_qidi_x_plus_5_0_4_nozzle",
+  "type": "filament",
+  "name": "QIDI PAHT-GF @Qidi X-Plus 5 0.4 nozzle",
+  "inherits": "qidi.filament.qidi_paht_gf_x_plus_5_series",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.x_plus5')",
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: QIDI PAHT-GF @Qidi X-Plus 5 0.4 nozzle"
+}

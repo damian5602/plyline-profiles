@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "generic.filament.tpu",
+  "type": "filament",
+  "name": "Generic TPU 95A",
+  "inherits": "fdm.filament.common",
+  "origin": "system",
+  "settings": {
+    "filament_type": "TPU",
+    "filament_density": 1.21,
+    "nozzle_temperature": 230,
+    "bed_temperature": 50,
+    "fan_min_speed": 50,
+    "fan_max_speed": 100,
+    "additional_cooling_fan_speed": 70,
+    "filament_max_volumetric_speed": 3.5
+  },
+  "source": "Wartości orientacyjne (faza 0), do zastąpienia importem z profili producenta w fazie 2",
+  "overrides": {
+    "retraction_length": 0.4,
+    "retraction_speed": 20
+  }
+}

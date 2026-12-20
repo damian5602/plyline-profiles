@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "meltingplot.printer.mbl133_common",
+  "type": "printer",
+  "name": "Meltingplot MBL 133 (common)",
+  "inherits": "meltingplot.printer.fdm_machine_meltingplot_mbl",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 835,
+    "bed_size_y": 405,
+    "extruder_count": 1,
+    "max_print_height": 394,
+    "printer_model": "Meltingplot MBL 133"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Meltingplot 2.4.0.2: Meltingplot MBL 133 (common)"
+}

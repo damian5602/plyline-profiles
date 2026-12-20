@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "flashforge.filament.sunlu_pla_marble_ff_ad3",
+  "type": "filament",
+  "name": "SUNLU PLA Marble",
+  "inherits": "flashforge.filament.sunlu_pla_marble_base",
+  "origin": "system",
+  "compatible": "has_tag('model:flashforge.adventurer3series')",
+  "settings": {
+    "filament_max_volumetric_speed": 12,
+    "nozzle_temperature": 215,
+    "nozzle_temperature_initial_layer": 220
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: SUNLU PLA Marble @FF AD3"
+}

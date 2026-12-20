@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "flashforge.ad5x.0.6",
+  "type": "printer",
+  "name": "Flashforge AD5X 0.6 nozzle",
+  "inherits": "flashforge.printer.ad5x_common",
+  "origin": "system",
+  "tags": [
+    "vendor:flashforge",
+    "model:flashforge.ad5x",
+    "nozzle:0.6"
+  ],
+  "printer_model": "flashforge.model.ad5x",
+  "settings": {
+    "machine_max_speed_e": 35,
+    "max_layer_height": 0.42,
+    "min_layer_height": 0.15,
+    "nozzle_diameter": 0.6,
+    "nozzle_height": 4,
+    "nozzle_type": "hardened_steel",
+    "retract_length_toolchange": 3,
+    "retraction_length": 1.4,
+    "start_gcode": "M190 S{bed_temperature_initial_layer_single}\nM109 S{nozzle_temperature_initial_layer}\nG90\nM83\nG1 Z2 F6000\nG1 X50 Y220 Z0.25 F4800\nG1 X70 E3 F900\nG1 X200 E10 F1800\nG0 Y219.6\nG1 X130 E5 F1800\nG92 E0"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: Flashforge AD5X 0.6 nozzle"
+}

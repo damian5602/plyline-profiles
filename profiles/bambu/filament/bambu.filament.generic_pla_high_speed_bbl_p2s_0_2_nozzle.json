@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.generic_pla_high_speed_bbl_p2s_0_2_nozzle",
+  "type": "filament",
+  "name": "Generic PLA High Speed @BBL P2S 0.2 nozzle",
+  "inherits": "bambu.filament.generic_pla_high_speed_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.p2s') && has_tag('nozzle:0.2')",
+  "settings": {
+    "eng_plate_temp": 55,
+    "eng_plate_temp_initial_layer": 55,
+    "filament_adaptive_volumetric_speed": false,
+    "filament_cooling_before_tower": 10,
+    "filament_flush_temp": 0,
+    "filament_flush_volumetric_speed": 3,
+    "filament_max_volumetric_speed": 2,
+    "filament_pre_cooling_temperature": 0,
+    "filament_ramming_travel_time": 0,
+    "filament_ramming_volumetric_speed": -1,
+    "filament_start_gcode": "; filament start gcode\n",
+    "first_x_layer_fan_speed": 40,
+    "long_retractions_when_ec": false,
+    "nozzle_temperature": 220,
+    "nozzle_temperature_initial_layer": 220,
+    "retraction_distances_when_ec": 0,
+    "slow_down_layer_time": 4,
+    "slow_down_min_speed": 20,
+    "volumetric_speed_coefficients": "0 0 0 0 0 0"
+  },
+  "overrides": {
+    "long_retractions_when_cut": true,
+    "retract_on_layer_change": true,
+    "wipe": true
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Generic PLA High Speed @BBL P2S 0.2 nozzle"
+}

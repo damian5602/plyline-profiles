@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.generic_abs_qidi_q1_pro_0_6_nozzle",
+  "type": "filament",
+  "name": "Generic ABS @Qidi Q1 Pro 0.6 nozzle",
+  "inherits": "qidi.filament.fdm_filament_abs",
+  "origin": "system",
+  "compatible": "(has_tag('model:qidi.q1pro') || has_tag('model:qidi.x_plus4')) && has_tag('nozzle:0.6')",
+  "settings": {
+    "activate_chamber_temp_control": false,
+    "during_print_exhaust_fan_speed": 0,
+    "filament_flow_ratio": 0.95,
+    "filament_max_volumetric_speed": 24.5,
+    "filament_vendor": "Generic",
+    "nozzle_temperature": 250,
+    "pressure_advance": 0.014
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: Generic ABS @Qidi Q1 Pro 0.6 nozzle"
+}

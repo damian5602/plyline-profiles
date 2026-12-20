@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.qidi_asa_cf_qidi_x_max_3_0_8_nozzle",
+  "type": "filament",
+  "name": "QIDI ASA-CF @Qidi X-Max 3 0.8 nozzle",
+  "inherits": "qidi.filament.qidi_asa_cf",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.x_max3') && has_tag('nozzle:0.8')",
+  "settings": {
+    "during_print_exhaust_fan_speed": 40,
+    "nozzle_temperature": 260,
+    "pressure_advance": 0.011,
+    "slow_down_min_speed": 20
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: QIDI ASA-CF @Qidi X-Max 3 0.8 nozzle"
+}

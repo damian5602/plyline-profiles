@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "tronxy.process.0_20mm_standard_tronxy",
+  "type": "process",
+  "name": "0.20mm Standard",
+  "inherits": "tronxy.process.fdm_process_common",
+  "origin": "system",
+  "compatible": "has_tag('vendor:tronxy')",
+  "settings": {
+    "bottom_shell_layers": 3,
+    "layer_height": 0.2,
+    "top_shell_layers": 4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Tronxy 2.4.0.2: 0.20mm Standard @Tronxy"
+}

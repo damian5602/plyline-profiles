@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_j1_pet_base",
+  "type": "filament",
+  "name": "Snapmaker J1 PET @base",
+  "inherits": "snapmaker.filament.fdm_filament_pet",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "fan_max_speed": 50,
+    "fan_min_speed": 26,
+    "filament_max_volumetric_speed": 6.8,
+    "overhang_fan_speed": 40,
+    "slow_down_min_speed": 35
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker J1 PET @base"
+}

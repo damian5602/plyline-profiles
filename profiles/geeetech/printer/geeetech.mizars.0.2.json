@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "geeetech.mizars.0.2",
+  "type": "printer",
+  "name": "Geeetech Mizar S 0.2 nozzle",
+  "inherits": "geeetech.printer.mizars_common",
+  "origin": "system",
+  "tags": [
+    "vendor:geeetech",
+    "model:geeetech.mizars",
+    "nozzle:0.2"
+  ],
+  "printer_model": "geeetech.model.mizars",
+  "settings": {
+    "max_layer_height": 0.14,
+    "min_layer_height": 0.04,
+    "nozzle_diameter": 0.2
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Geeetech 2.4.0.2: Geeetech Mizar S 0.2 nozzle"
+}

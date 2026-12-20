@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "flashforge.filament.flashforge_pla_metal_ff_ad5m_0_25_nozzle",
+  "type": "filament",
+  "name": "Flashforge PLA Metal @FF AD5M 0.25 nozzle",
+  "inherits": "flashforge.filament.flashforge_pla_ff_ad5m_0_25_nozzle",
+  "origin": "system",
+  "compatible": "(has_tag('model:flashforge.ad5x') || has_tag('model:flashforge.adventurer5m') || has_tag('model:flashforge.adventurer5mpro') || has_tag('model:flashforge.adventurera5')) && has_tag('nozzle:0.25') || has_tag('printer:flashforge.guider4.0.25') || has_tag('printer:flashforge.guider4pro.0.25')",
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: Flashforge PLA Metal @FF AD5M 0.25 nozzle"
+}

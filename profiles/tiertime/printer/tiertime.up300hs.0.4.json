@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "tiertime.up300hs.0.4",
+  "type": "printer",
+  "name": "Tiertime UP300 HS 0.4 nozzle",
+  "inherits": "tiertime.printer.fdm_tiertime_common",
+  "origin": "system",
+  "tags": [
+    "vendor:tiertime",
+    "model:tiertime.up300hs",
+    "nozzle:0.4"
+  ],
+  "printer_model": "tiertime.model.up300hs",
+  "settings": {
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 207,
+    "bed_size_y": 255,
+    "extruder_count": 1,
+    "max_print_height": 230,
+    "nozzle_diameter": 0.4,
+    "printer_model": "Tiertime UP300 HS"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Tiertime 2.4.0.5: Tiertime UP300 HS 0.4 nozzle"
+}

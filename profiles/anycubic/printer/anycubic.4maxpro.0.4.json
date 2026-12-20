@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "anycubic.4maxpro.0.4",
+  "type": "printer",
+  "name": "Anycubic 4Max Pro 0.4 nozzle",
+  "inherits": "anycubic.printer.fdm_machine_common",
+  "origin": "system",
+  "tags": [
+    "vendor:anycubic",
+    "model:anycubic.4maxpro",
+    "nozzle:0.4"
+  ],
+  "printer_model": "anycubic.model.4maxpro",
+  "settings": {
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 270,
+    "bed_size_y": 205,
+    "end_gcode": "PRINT_END",
+    "extruder_count": 1,
+    "layer_change_gcode": "",
+    "max_print_height": 200,
+    "nozzle_diameter": 0.4,
+    "nozzle_type": "hardened_steel",
+    "printer_model": "Anycubic 4Max Pro",
+    "start_gcode": "M190 S{bed_temperature_initial_layer_single}\nM109 S{nozzle_temperature_initial_layer}\nPRINT_START EXTRUDER={nozzle_temperature_initial_layer} BED={bed_temperature_initial_layer_single}\n; You can use following code instead if your PRINT_START macro support Chamber and print area bedmesh\n; PRINT_START EXTRUDER={nozzle_temperature_initial_layer} BED={bed_temperature_initial_layer_single} Chamber={chamber_temperature} PRINT_MIN={first_layer_print_min[0]},{first_layer_print_min[1]} PRINT_MAX={first_layer_print_max[0]},{first_layer_print_max[1]}"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Anycubic 2.4.0.10: Anycubic 4Max Pro 0.4 nozzle"
+}

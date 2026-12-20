@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "colido.process.fdm_process_colido160v2_common",
+  "type": "process",
+  "name": "fdm_process_colido160v2_common",
+  "inherits": "colido.process.fdm_process_colidox16_common",
+  "instantiable": false,
+  "origin": "system",
+  "source": "OrcaSlicer 2.5.0 vendor profile CoLiDo 2.4.0.7: fdm_process_colido160v2_common"
+}

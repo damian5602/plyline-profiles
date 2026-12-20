@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "prusa.model.miniis",
+  "type": "printer_model",
+  "name": "Prusa MINI IS",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Prusa Research",
+    "model": "Prusa MINI IS",
+    "nozzles": [
+      0.25,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/miniis.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Prusa MINI IS"
+}

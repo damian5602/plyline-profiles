@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "prusa.process.0_08mm_standard_mk4",
+  "type": "process",
+  "name": "0.08mm Standard",
+  "inherits": "prusa.process.process_common_mk4",
+  "origin": "system",
+  "compatible": "has_tag('model:prusa.mk4mmu3') || has_tag('model:prusa.mk4mmu3hf') || has_tag('model:prusa.mk4') && (has_tag('nozzle:0.25') || has_tag('nozzle:0.4'))",
+  "settings": {
+    "layer_height": 0.08,
+    "support_bottom_z_distance": 0.08,
+    "support_top_z_distance": 0.08
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: 0.08mm Standard @MK4"
+}

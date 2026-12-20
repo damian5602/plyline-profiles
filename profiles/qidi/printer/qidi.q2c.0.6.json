@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "qidi.q2c.0.6",
+  "type": "printer",
+  "name": "Qidi Q2C 0.6 nozzle",
+  "inherits": "qidi.printer.q2c_common",
+  "origin": "system",
+  "tags": [
+    "vendor:qidi",
+    "model:qidi.q2c",
+    "nozzle:0.6"
+  ],
+  "printer_model": "qidi.model.q2c",
+  "settings": {
+    "max_layer_height": 0.42,
+    "min_layer_height": 0.12,
+    "nozzle_diameter": 0.6,
+    "retract_before_travel": 3,
+    "retraction_length": 1.4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: Qidi Q2C 0.6 nozzle"
+}

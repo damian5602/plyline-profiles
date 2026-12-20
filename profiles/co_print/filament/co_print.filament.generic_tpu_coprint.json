@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "co_print.filament.generic_tpu_coprint",
+  "type": "filament",
+  "name": "Generic TPU",
+  "inherits": "co_print.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "has_tag('vendor:co_print')",
+  "settings": {
+    "bed_temperature": 50,
+    "bed_temperature_initial_layer": 50,
+    "fan_max_speed": 80,
+    "fan_min_speed": 80,
+    "filament_flow_ratio": 0.97,
+    "filament_type": "TPU",
+    "filament_vendor": "Generic",
+    "nozzle_temperature": 230,
+    "nozzle_temperature_initial_layer": 230
+  },
+  "overrides": {
+    "deretraction_speed": 20,
+    "retract_on_layer_change": false,
+    "retraction_length": 1.8,
+    "retraction_speed": 20
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Co Print 2.4.0.4: Generic TPU @CoPrint"
+}

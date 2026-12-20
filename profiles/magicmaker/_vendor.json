@@ -1,0 +1,6 @@
+{
+  "vendor": "magicmaker",
+  "version": "2.2.0",
+  "name": "MagicMaker",
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"MagicMaker\" 2.4.0.6 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 5 printers (5 models), 1 filaments, 14 processes."
+}

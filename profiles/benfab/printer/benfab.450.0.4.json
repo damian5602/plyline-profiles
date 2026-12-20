@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "benfab.450.0.4",
+  "type": "printer",
+  "name": "BenFab 450 0.4 nozzle",
+  "inherits": "benfab.printer.450_common",
+  "origin": "system",
+  "tags": [
+    "vendor:benfab",
+    "model:benfab.450",
+    "nozzle:0.4"
+  ],
+  "printer_model": "benfab.model.450",
+  "source": "OrcaSlicer 2.5.0 vendor profile BenFab 1.0.0.0: BenFab 450 0.4 nozzle"
+}

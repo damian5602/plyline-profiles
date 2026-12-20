@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.qidi_tpu_aero",
+  "type": "filament",
+  "name": "QIDI TPU-Aero",
+  "inherits": "qidi.filament.fdm_filament_tpu",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.q1pro') || has_tag('model:qidi.x_cfpro') || has_tag('model:qidi.x_max') || has_tag('model:qidi.x_max3') || has_tag('model:qidi.x_plus') || has_tag('model:qidi.x_plus3') || has_tag('model:qidi.x_plus4') || has_tag('model:qidi.x_smart3')",
+  "settings": {
+    "filament_density": 1.15,
+    "filament_flow_ratio": 0.5,
+    "filament_max_volumetric_speed": 6,
+    "filament_type": "OTHER",
+    "nozzle_temperature": 250,
+    "nozzle_temperature_initial_layer": 250,
+    "nozzle_temperature_range_high": 270,
+    "nozzle_temperature_range_low": 230,
+    "pressure_advance": 0.03,
+    "slow_down_layer_time": 14
+  },
+  "overrides": {
+    "retraction_length": 0
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: QIDI TPU-Aero"
+}

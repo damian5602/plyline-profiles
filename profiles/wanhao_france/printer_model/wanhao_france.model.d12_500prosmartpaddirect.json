@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "wanhao_france.model.d12_500prosmartpaddirect",
+  "type": "printer_model",
+  "name": "D12 500 PRO SMARTPAD DIRECT",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Wanhao France",
+    "model": "D12 500 PRO SMARTPAD DIRECT",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/d12_500prosmartpaddirect.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Wanhao France 2.4.0.7: D12 500 PRO SMARTPAD DIRECT"
+}

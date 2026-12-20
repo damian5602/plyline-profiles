@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wanhao.d9_300mk1bltouchkit.0.4",
+  "type": "printer",
+  "name": "Wanhao D9-300 MK1 BLTouch kit 0.4 nozzle",
+  "inherits": "wanhao.printer.fdm_wanhao_d9_common",
+  "origin": "system",
+  "tags": [
+    "vendor:wanhao",
+    "model:wanhao.d9_300mk1bltouchkit",
+    "nozzle:0.4"
+  ],
+  "printer_model": "wanhao.model.d9_300mk1bltouchkit",
+  "settings": {
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 300,
+    "bed_size_y": 300,
+    "max_print_height": 400,
+    "printer_model": "Wanhao D9-300 MK1 BLTouch kit"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Wanhao 2.4.0.4: Wanhao D9-300 MK1 BLTouch kit 0.4 nozzle"
+}

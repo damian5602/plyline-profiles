@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "ratrig.filament.generic_pla_ratrig",
+  "type": "filament",
+  "name": "Generic PLA @RatRig",
+  "inherits": "ratrig.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "has_tag('model:ratrig.v_cast') || has_tag('model:ratrig.v_core3_200') || has_tag('model:ratrig.v_core3_300') || has_tag('model:ratrig.v_core3_400') || has_tag('model:ratrig.v_core3_500') || has_tag('model:ratrig.v_minion') || (has_tag('model:ratrig.v_core4_300') || has_tag('model:ratrig.v_core4_400') || has_tag('model:ratrig.v_core4_500') || has_tag('model:ratrig.v_core4hybrid300') || has_tag('model:ratrig.v_core4hybrid400') || has_tag('model:ratrig.v_core4hybrid500') || has_tag('model:ratrig.v_core4idex300') || has_tag('model:ratrig.v_core4idex400') || has_tag('model:ratrig.v_core4idex500')) && (has_tag('nozzle:0.4') || has_tag('nozzle:0.5') || has_tag('nozzle:0.6'))",
+  "settings": {
+    "filament_flow_ratio": 0.92,
+    "filament_max_volumetric_speed": 20,
+    "nozzle_temperature": 200,
+    "nozzle_temperature_initial_layer": 205,
+    "pressure_advance": 0.05,
+    "slow_down_layer_time": 8
+  },
+  "overrides": {
+    "z_hop": 0
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Ratrig 2.4.0.7: Generic PLA @RatRig"
+}

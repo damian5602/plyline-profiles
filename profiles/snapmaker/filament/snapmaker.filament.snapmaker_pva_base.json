@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_pva_base",
+  "type": "filament",
+  "name": "Snapmaker PVA @base",
+  "inherits": "snapmaker.filament.fdm_filament_pva",
+  "instantiable": false,
+  "origin": "system",
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker PVA @base"
+}

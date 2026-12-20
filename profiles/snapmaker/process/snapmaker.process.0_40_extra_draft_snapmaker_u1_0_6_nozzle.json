@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "snapmaker.process.0_40_extra_draft_snapmaker_u1_0_6_nozzle",
+  "type": "process",
+  "name": "0.40 Extra Draft",
+  "inherits": "snapmaker.process.fdm_process_u1_0_6_common",
+  "origin": "system",
+  "compatible": "has_tag('printer:snapmaker.u1.0.6')",
+  "settings": {
+    "initial_layer_height": 0.35,
+    "inner_wall_speed": 330,
+    "layer_height": 0.4,
+    "ooze_prevention": true,
+    "outer_wall_speed": 220,
+    "preheat_time": 30,
+    "prime_tower_brim_width": 5,
+    "prime_tower_width": 30,
+    "prime_volume": 90,
+    "slowdown_for_curled_perimeters": false,
+    "solid_infill_speed": 300,
+    "sparse_infill_speed": 320,
+    "standby_temperature_delta": -150,
+    "wipe_tower_cone_angle": 15,
+    "wipe_tower_filament": 0
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: 0.40 Extra Draft @Snapmaker U1 (0.6 nozzle)"
+}

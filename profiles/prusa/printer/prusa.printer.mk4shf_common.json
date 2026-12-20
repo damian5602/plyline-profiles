@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "prusa.printer.mk4shf_common",
+  "type": "printer",
+  "name": "Prusa MK4S HF (common)",
+  "inherits": "prusa.printer.fdm_machine_common_mk4s",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "nozzle_high_flow": true,
+    "printer_notes": "Don't remove the following keywords! These keywords are used in the \"compatible printer\" condition of the print and filament profiles to link the particular print and filament profiles to this printer profile.\nPRINTER_MODEL_MK4S\nPG\nHF_NOZZLE\nNO_TEMPLATES"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Prusa MK4S HF (common)"
+}

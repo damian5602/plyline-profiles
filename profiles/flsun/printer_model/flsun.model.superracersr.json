@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "flsun.model.superracersr",
+  "type": "printer_model",
+  "name": "FLSun Super Racer (SR)",
+  "origin": "system",
+  "metadata": {
+    "vendor": "FLSun",
+    "model": "FLSun Super Racer (SR)",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/superracersr.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FLSun 2.4.0.5: FLSun Super Racer (SR)"
+}

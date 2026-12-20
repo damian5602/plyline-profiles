@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wondermaker.process.fdm_process_wm_0_20",
+  "type": "process",
+  "name": "fdm_process_wm_0.20",
+  "inherits": "wondermaker.process.fdm_process_wm_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bridge_flow": 1,
+    "elephant_foot_compensation": 0.15,
+    "gap_fill_speed": 250,
+    "initial_layer_infill_speed": 105,
+    "initial_layer_speed": 50,
+    "inner_wall_speed": 300,
+    "outer_wall_speed": 200,
+    "solid_infill_speed": 250,
+    "sparse_infill_speed": 270,
+    "top_shell_layers": 5,
+    "top_shell_thickness": 1
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile WonderMaker 2.4.0.5: fdm_process_wm_0.20"
+}

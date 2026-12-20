@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "blocks.process.0_50mm_optimal_1_2_nozzle_blocks_pro_s100",
+  "type": "process",
+  "name": "0.50mm Optimal 1.2 nozzle",
+  "inherits": "blocks.process.fdm_process_common_1_2_nozzle",
+  "origin": "system",
+  "compatible": "has_tag('model:blocks.pros100') && has_tag('nozzle:1.2')",
+  "settings": {
+    "bottom_shell_layers": 2,
+    "layer_height": 0.5
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Blocks 2.4.0.15: 0.50mm Optimal 1.2 nozzle @Blocks_Pro_S100"
+}

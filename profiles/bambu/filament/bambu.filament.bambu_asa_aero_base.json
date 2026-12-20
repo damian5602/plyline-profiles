@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_asa_aero_base",
+  "type": "filament",
+  "name": "Bambu ASA-Aero @base",
+  "inherits": "bambu.filament.fdm_filament_asa",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "fan_cooling_layer_time": 30,
+    "fan_max_speed": 50,
+    "fan_min_speed": 30,
+    "filament_cost": 46.99,
+    "filament_density": 0.99,
+    "filament_flow_ratio": 0.52,
+    "filament_max_volumetric_speed": 12,
+    "filament_type": "OTHER",
+    "filament_vendor": "Bambu Lab",
+    "nozzle_temperature": 270,
+    "nozzle_temperature_initial_layer": 270,
+    "overhang_fan_speed": 50,
+    "reduce_fan_stop_start_freq": false,
+    "slow_down_layer_time": 5
+  },
+  "overrides": {
+    "retraction_length": 1.5,
+    "wipe_distance": 5,
+    "z_hop_types": "normal"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu ASA-Aero @base"
+}

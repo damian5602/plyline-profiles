@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "anker.filament.generic_pa_anker_base",
+  "type": "filament",
+  "name": "Generic PA @Anker base",
+  "inherits": "anker.filament.fdm_filament_pa",
+  "instantiable": false,
+  "origin": "system",
+  "source": "OrcaSlicer 2.5.0 vendor profile Anker 2.4.0.7: Generic PA @Anker base"
+}

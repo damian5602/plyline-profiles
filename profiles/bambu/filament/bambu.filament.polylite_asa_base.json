@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.polylite_asa_base",
+  "type": "filament",
+  "name": "PolyLite ASA @base",
+  "inherits": "bambu.filament.fdm_filament_asa",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_temperature": 100,
+    "bed_temperature_initial_layer": 100,
+    "eng_plate_temp": 100,
+    "eng_plate_temp_initial_layer": 100,
+    "filament_cost": 23.6,
+    "filament_density": 1.02,
+    "filament_flow_ratio": 0.95,
+    "filament_max_volumetric_speed": 12,
+    "filament_vendor": "Polymaker",
+    "textured_plate_temp": 100,
+    "textured_plate_temp_initial_layer": 100
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: PolyLite ASA @base"
+}

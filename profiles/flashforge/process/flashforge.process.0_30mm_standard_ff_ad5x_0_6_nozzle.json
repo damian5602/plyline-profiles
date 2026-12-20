@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "flashforge.process.0_30mm_standard_ff_ad5x_0_6_nozzle",
+  "type": "process",
+  "name": "0.30mm Standard @FF AD5X 0.6 nozzle",
+  "inherits": "flashforge.process.fdm_process_flashforge_0_30",
+  "origin": "system",
+  "compatible": "has_tag('model:flashforge.ad5x') && has_tag('nozzle:0.6')",
+  "settings": {
+    "brim_type": "outer",
+    "exclude_object_tolerance": 0.2,
+    "filter_out_gap_fill": 0.1,
+    "gap_fill": true,
+    "infill_wall_overlap": 20,
+    "post_process": "",
+    "prime_tower_width": 45,
+    "skirt_loops": 0,
+    "support_bottom_z_distance": 0.3,
+    "support_top_z_distance": 0.3
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: 0.30mm Standard @FF AD5X 0.6 nozzle"
+}

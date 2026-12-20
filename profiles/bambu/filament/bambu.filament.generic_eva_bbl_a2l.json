@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.generic_eva_bbl_a2l",
+  "type": "filament",
+  "name": "Generic EVA",
+  "inherits": "bambu.filament.generic_eva_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.a2l')",
+  "settings": {
+    "filament_start_gcode": ""
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Generic EVA @BBL A2L"
+}

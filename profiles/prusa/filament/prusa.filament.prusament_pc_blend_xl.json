@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "prusa.filament.prusament_pc_blend_xl",
+  "type": "filament",
+  "name": "Prusament PC Blend",
+  "inherits": "prusa.filament.fdm_filament_pc",
+  "origin": "system",
+  "compatible": "has_tag('model:prusa.xl') || has_tag('model:prusa.xl5t')",
+  "settings": {
+    "bed_temperature": 105,
+    "bed_temperature_initial_layer": 100,
+    "disable_fan_first_layers": 4,
+    "fan_max_speed": 10,
+    "fan_min_speed": 10,
+    "filament_cooling_final_speed": 50,
+    "filament_cooling_initial_speed": 10,
+    "filament_cooling_moves": 5,
+    "filament_flow_ratio": 1,
+    "filament_loading_speed": 14,
+    "filament_loading_speed_start": 19,
+    "filament_max_volumetric_speed": 9,
+    "filament_multitool_ramming": true,
+    "filament_multitool_ramming_flow": 40,
+    "filament_multitool_ramming_volume": 5,
+    "filament_stamping_distance": 45,
+    "filament_stamping_loading_speed": 29,
+    "filament_start_gcode": "; filament start gcode\nM900 K{if nozzle_diameter[0]==0.4}0.07{elsif nozzle_diameter[0]==0.3}0.09{elsif nozzle_diameter[0]==0.35}0.08{elsif nozzle_diameter[0]==0.6}0.04{elsif nozzle_diameter[0]==0.5}0.05{elsif nozzle_diameter[0]==0.8}0.02{else}0{endif} ; Filament gcode\n\n{if printer_notes=~/.*PRINTER_MODEL_XLIS.*/}\nM572 S{if nozzle_diameter[0]==0.4}0.05{elsif nozzle_diameter[0]==0.5}0.035{elsif nozzle_diameter[0]==0.6}0.025{elsif nozzle_diameter[0]==0.8}0.016{elsif nozzle_diameter[0]==0.25}0.14{elsif nozzle_diameter[0]==0.3}0.09{else}0{endif} ; Filament gcode\n{endif}\n\nM142 S45 ; set heatbreak target temp",
+    "filament_unloading_speed": 20,
+    "filament_unloading_speed_start": 100,
+    "filament_vendor": "Prusa Polymers",
+    "nozzle_temperature": 275,
+    "nozzle_temperature_initial_layer": 275,
+    "overhang_fan_speed": 30,
+    "slow_down_layer_time": 20,
+    "slow_down_min_speed": 15
+  },
+  "overrides": {
+    "retract_lift_below": 1.5
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Prusament PC Blend @XL"
+}

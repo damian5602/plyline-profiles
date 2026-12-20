@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "lulzbot.filament.generic_petg_lulzbot_mini_1",
+  "type": "filament",
+  "name": "Generic PETG @Lulzbot Mini 1",
+  "inherits": "lulzbot.filament.fdm_filament_pet",
+  "origin": "system",
+  "compatible": "has_tag('model:lulzbot.mini1')",
+  "settings": {
+    "bed_temperature": 80,
+    "bed_temperature_initial_layer": 80,
+    "cool_plate_temp": 80,
+    "cool_plate_temp_initial_layer": 80,
+    "eng_plate_temp": 80,
+    "eng_plate_temp_initial_layer": 80,
+    "fan_max_speed": 60,
+    "fan_min_speed": 40,
+    "filament_density": 1.24,
+    "filament_diameter": 2.85,
+    "filament_max_volumetric_speed": 6,
+    "nozzle_temperature": 230,
+    "nozzle_temperature_initial_layer": 235,
+    "supertack_plate_temp": 80,
+    "supertack_plate_temp_initial_layer": 80,
+    "textured_cool_plate_temp": 80,
+    "textured_cool_plate_temp_initial_layer": 80,
+    "textured_plate_temp": 80,
+    "textured_plate_temp_initial_layer": 80
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Lulzbot 2.4.0.6: Generic PETG @Lulzbot Mini 1"
+}

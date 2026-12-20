@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "qidi.process.0_20mm_standard_x_plus_5",
+  "type": "process",
+  "name": "0.20mm Standard",
+  "inherits": "qidi.process.fdm_process_n_common",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.x_plus5')",
+  "settings": {
+    "bridge_flow": 1,
+    "elephant_foot_compensation": 0.15,
+    "gap_fill_speed": 250,
+    "inner_wall_acceleration": 0,
+    "inner_wall_speed": 300,
+    "ironing_flow": 15,
+    "outer_wall_acceleration": 5000,
+    "outer_wall_speed": 200,
+    "prime_tower_flat_ironing": true,
+    "prime_tower_width": 60,
+    "small_perimeter_speed": 100,
+    "solid_infill_speed": 250,
+    "sparse_infill_speed": 350,
+    "top_color_penetration_layers": 5,
+    "top_shell_layers": 5,
+    "top_shell_thickness": 1
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: 0.20mm Standard @X-Plus 5"
+}

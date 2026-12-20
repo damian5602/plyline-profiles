@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.qidi_abs_odorless_qidi_q1_pro_0_4_nozzle",
+  "type": "filament",
+  "name": "QIDI ABS Odorless @Qidi Q1 Pro 0.4 nozzle",
+  "inherits": "qidi.filament.fdm_filament_abs",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.q1pro')",
+  "settings": {
+    "activate_chamber_temp_control": false,
+    "chamber_temperature": 55,
+    "during_print_exhaust_fan_speed": 0,
+    "fan_cooling_layer_time": 60,
+    "filament_density": 1.02,
+    "filament_flow_ratio": 0.92,
+    "filament_max_volumetric_speed": 22,
+    "nozzle_temperature": 260,
+    "pressure_advance": 0.023
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: QIDI ABS Odorless @Qidi Q1 Pro 0.4 nozzle"
+}

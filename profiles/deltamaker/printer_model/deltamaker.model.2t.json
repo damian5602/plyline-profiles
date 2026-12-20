@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "deltamaker.model.2t",
+  "type": "printer_model",
+  "name": "DeltaMaker 2T",
+  "origin": "system",
+  "metadata": {
+    "vendor": "DeltaMaker",
+    "model": "DeltaMaker 2T",
+    "nozzles": [
+      0.5
+    ],
+    "cover": "cover/2t.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile DeltaMaker 2.4.0.4: DeltaMaker 2T"
+}

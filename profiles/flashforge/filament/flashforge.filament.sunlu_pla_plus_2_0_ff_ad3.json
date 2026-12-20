@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "flashforge.filament.sunlu_pla_plus_2_0_ff_ad3",
+  "type": "filament",
+  "name": "SUNLU PLA+ 2.0",
+  "inherits": "flashforge.filament.sunlu_pla_plus_2_0_base",
+  "origin": "system",
+  "compatible": "has_tag('model:flashforge.adventurer3series')",
+  "settings": {
+    "nozzle_temperature": 210,
+    "nozzle_temperature_initial_layer": 215
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: SUNLU PLA+ 2.0 @FF AD3"
+}

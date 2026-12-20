@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.qidi_asa_cf_qidi_x_smart_3_0_4_nozzle",
+  "type": "filament",
+  "name": "QIDI ASA-CF @Qidi X-Smart 3 0.4 nozzle",
+  "inherits": "qidi.filament.qidi_asa_cf",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.x_smart3')",
+  "settings": {
+    "additional_cooling_fan_speed": 0,
+    "chamber_temperature": 0,
+    "filament_max_volumetric_speed": 15,
+    "pressure_advance": 0.024
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: QIDI ASA-CF @Qidi X-Smart 3 0.4 nozzle"
+}

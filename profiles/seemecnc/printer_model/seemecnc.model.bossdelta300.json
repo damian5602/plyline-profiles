@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "seemecnc.model.bossdelta300",
+  "type": "printer_model",
+  "name": "SeeMeCNC BOSSdelta 300",
+  "origin": "system",
+  "metadata": {
+    "vendor": "SeeMeCNC",
+    "model": "SeeMeCNC BOSSdelta 300",
+    "nozzles": [
+      0.4,
+      0.5,
+      0.7,
+      1
+    ],
+    "cover": "cover/bossdelta300.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile SeeMeCNC 2.4.0.6: SeeMeCNC BOSSdelta 300"
+}

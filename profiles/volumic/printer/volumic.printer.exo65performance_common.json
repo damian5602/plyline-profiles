@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "volumic.printer.exo65performance_common",
+  "type": "printer",
+  "name": "EXO65 Performance (common)",
+  "inherits": "volumic.printer.fdm_volumic_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "auxiliary_fan": false,
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 650,
+    "bed_size_y": 650,
+    "deretraction_speed": 30,
+    "end_gcode": "END_PRINT",
+    "extruder_count": 1,
+    "gcode_flavor": "klipper",
+    "layer_change_gcode": "TIMELAPSE_TAKE_FRAME",
+    "machine_max_acceleration_x": 4500,
+    "machine_max_acceleration_y": 4500,
+    "machine_max_acceleration_z": 50,
+    "max_print_height": 650,
+    "min_layer_height": 0.05,
+    "printer_model": "EXO65 Performance",
+    "start_gcode": "START_PRINT BED={first_layer_bed_temperature} EXTRUDER={first_layer_temperature}"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Volumic 2.4.0.5: EXO65 Performance (common)"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "wemake3d.process.0_2mm_standard_wemake3d_phoenixprov1_0_4mm_nozzle",
+  "type": "process",
+  "name": "0.2mm Standard",
+  "inherits": "wemake3d.process.fdm_process_phoenixprov1_common",
+  "origin": "system",
+  "compatible": "has_tag('model:wemake3d.phoenixprov1') && has_tag('nozzle:0.4')",
+  "settings": {
+    "infill_line_width": 0.5,
+    "initial_layer_height": 0.32,
+    "initial_layer_line_width": 0.5,
+    "inner_wall_line_width": 0.5,
+    "internal_solid_infill_line_width": 0.5,
+    "layer_height": 0.2,
+    "line_width": 0.42,
+    "outer_wall_line_width": 0.42,
+    "support_line_width": 0.5,
+    "thick_bridges": true,
+    "top_surface_line_width": 0.42,
+    "wall_sequence": "inner_outer_inner"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile WEMAKE3D 2.4.0.3: 0.2mm Standard @WEMAKE3D PhoenixProV1 0.4mm nozzle"
+}

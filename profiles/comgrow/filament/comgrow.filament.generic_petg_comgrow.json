@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "comgrow.filament.generic_petg_comgrow",
+  "type": "filament",
+  "name": "Generic PETG @Comgrow",
+  "inherits": "comgrow.filament.fdm_filament_pet",
+  "origin": "system",
+  "compatible": "has_tag('model:comgrow.t500')",
+  "settings": {
+    "fan_cooling_layer_time": 30,
+    "fan_max_speed": 25,
+    "fan_min_speed": 10,
+    "filament_flow_ratio": 0.98,
+    "filament_max_volumetric_speed": 8,
+    "filament_start_gcode": "; filament start gcode\n",
+    "nozzle_temperature_initial_layer": 260,
+    "overhang_fan_speed": 90,
+    "overhang_fan_threshold": "25%",
+    "reduce_fan_stop_start_freq": true,
+    "slow_down_layer_time": 8,
+    "slow_down_min_speed": 10
+  },
+  "overrides": {
+    "retraction_length": 0.5
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Comgrow 2.4.0.6: Generic PETG @Comgrow"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "benfab.process.0_20mm_strength_benfab_450_0_4_nozzle",
+  "type": "process",
+  "name": "0.20mm Strength",
+  "inherits": "benfab.process.fdm_process_benfab_04020",
+  "origin": "system",
+  "compatible": "has_tag('vendor:benfab')",
+  "settings": {
+    "default_acceleration": 3000,
+    "filename_format": "BenFab450_{nozzle_diameter[0]}_{input_filename_base}_{filament_name}_{layer_height}_{print_time}.gcode",
+    "min_width_top_surface": 0.2,
+    "outer_wall_acceleration": 1500,
+    "reduce_crossing_wall": true,
+    "wall_loops": 6,
+    "wall_sequence": "inner_outer_inner"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BenFab 1.0.0.0: 0.20mm Strength @BenFab 450 0.4 nozzle"
+}

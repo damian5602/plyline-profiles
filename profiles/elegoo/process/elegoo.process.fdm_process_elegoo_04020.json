@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "elegoo.process.fdm_process_elegoo_04020",
+  "type": "process",
+  "name": "fdm_process_elegoo_04020",
+  "inherits": "elegoo.process.fdm_process_elegoo_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bridge_flow": 1,
+    "elephant_foot_compensation": 0.1,
+    "gap_fill_speed": 250,
+    "initial_layer_infill_speed": 105,
+    "initial_layer_speed": 50,
+    "inner_wall_speed": 200,
+    "outer_wall_speed": 160,
+    "solid_infill_speed": 250,
+    "sparse_infill_speed": 200,
+    "top_shell_layers": 5,
+    "top_shell_thickness": 1
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: fdm_process_elegoo_04020"
+}

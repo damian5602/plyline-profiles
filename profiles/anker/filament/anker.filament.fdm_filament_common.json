@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "anker.filament.fdm_filament_common",
+  "type": "filament",
+  "name": "fdm_filament_common",
+  "inherits": "fdm.filament.common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "fan_cooling_layer_time": 60
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Anker 2.4.0.7: fdm_filament_common"
+}

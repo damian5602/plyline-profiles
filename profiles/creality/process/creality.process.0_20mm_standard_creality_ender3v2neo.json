@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "creality.process.0_20mm_standard_creality_ender3v2neo",
+  "type": "process",
+  "name": "0.20mm Standard",
+  "inherits": "creality.process.fdm_process_creality_common",
+  "origin": "system",
+  "compatible": "has_tag('model:creality.ender_3v2neo')",
+  "settings": {
+    "top_shell_layers": 4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: 0.20mm Standard @Creality Ender3V2Neo"
+}

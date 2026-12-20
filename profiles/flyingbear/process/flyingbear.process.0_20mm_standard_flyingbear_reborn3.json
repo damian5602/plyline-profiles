@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "flyingbear.process.0_20mm_standard_flyingbear_reborn3",
+  "type": "process",
+  "name": "0.20mm Standard",
+  "inherits": "flyingbear.process.fdm_process_common",
+  "origin": "system",
+  "compatible": "has_tag('model:flyingbear.reborn3')",
+  "settings": {
+    "bottom_shell_layers": 3,
+    "gap_fill_speed": 250,
+    "initial_layer_speed": 25,
+    "inner_wall_speed": 300,
+    "internal_bridge_speed": 50,
+    "label_objects": true,
+    "layer_height": 0.2,
+    "overhang_1_4_speed": 50,
+    "overhang_2_4_speed": 50,
+    "overhang_3_4_speed": 30,
+    "solid_infill_speed": 250,
+    "sparse_infill_speed": 270,
+    "top_shell_layers": 5,
+    "top_shell_thickness": 1,
+    "top_solid_infill_flow_ratio": 0.97,
+    "tree_support_wall_count": 1
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FlyingBear 2.4.0.6: 0.20mm Standard @FlyingBear Reborn3"
+}

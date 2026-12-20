@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "colido.process.0_15mm_optimal_colido_diy_4_0",
+  "type": "process",
+  "name": "0.15mm Optimal",
+  "inherits": "colido.process.fdm_process_colidodiy40_common",
+  "origin": "system",
+  "compatible": "has_tag('model:colido.diy4_0')",
+  "settings": {
+    "bottom_shell_layers": 4,
+    "layer_height": 0.15
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile CoLiDo 2.4.0.7: 0.15mm Optimal @CoLiDo DIY 4.0"
+}

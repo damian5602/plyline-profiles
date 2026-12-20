@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "wondermaker.printer.zrultras_common",
+  "type": "printer",
+  "name": "WonderMaker ZR Ultra S (common)",
+  "inherits": "wondermaker.printer.fdm_ultra_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "printer_model": "WonderMaker ZR Ultra S",
+    "support_air_filtration": true,
+    "support_chamber_temp_control": true
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile WonderMaker 2.4.0.5: WonderMaker ZR Ultra S (common)"
+}

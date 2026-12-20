@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "flashforge.filament.generic_pla_silk_ff_c5",
+  "type": "filament",
+  "name": "Generic PLA Silk",
+  "inherits": "flashforge.filament.fdm_filament_pla_silk",
+  "origin": "system",
+  "compatible": "has_tag('model:flashforge.creator5') && (has_tag('nozzle:0.4') || has_tag('nozzle:0.6') || has_tag('nozzle:0.8'))",
+  "settings": {
+    "additional_cooling_fan_speed": 40,
+    "bed_temperature": 65,
+    "bed_temperature_initial_layer": 65,
+    "complete_print_exhaust_fan_speed": 40,
+    "cool_plate_temp": 40,
+    "cool_plate_temp_initial_layer": 40,
+    "during_print_exhaust_fan_speed": 40,
+    "eng_plate_temp": 65,
+    "eng_plate_temp_initial_layer": 65,
+    "fan_max_speed": 70,
+    "fan_min_speed": 70,
+    "filament_max_volumetric_speed": 12,
+    "filament_start_gcode": "; filament start gcode",
+    "nozzle_temperature": 230,
+    "nozzle_temperature_initial_layer": 230,
+    "slow_down_min_speed": 20,
+    "supertack_plate_temp": 40,
+    "supertack_plate_temp_initial_layer": 40,
+    "textured_plate_temp": 65,
+    "textured_plate_temp_initial_layer": 65
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: Generic PLA Silk @FF C5"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "creality.printer.cr_6max_common",
+  "type": "printer",
+  "name": "Creality CR-6 Max (common)",
+  "inherits": "creality.printer.fdm_creality_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_exclude_area": "-5x-5",
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 390,
+    "bed_size_y": 390,
+    "extruder_count": 1,
+    "kinematics": "cartesian",
+    "max_print_height": 400,
+    "printer_model": "Creality CR-6 Max"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: Creality CR-6 Max (common)"
+}

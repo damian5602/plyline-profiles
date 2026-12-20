@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "rh3d.printer.virtue3_common",
+  "type": "printer",
+  "name": "VIRTU E3 (common)",
+  "inherits": "rh3d.printer.fdm_common_virtu_e3",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "extruder_count": 1
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile RH3D 2.4.0.6: VIRTU E3 (common)"
+}

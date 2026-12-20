@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "flyingbear.process.0_16mm_optimal_flyingbear_ghost7",
+  "type": "process",
+  "name": "0.16mm Optimal",
+  "inherits": "flyingbear.process.fdm_process_common_ghost7",
+  "origin": "system",
+  "compatible": "has_tag('model:flyingbear.ghost7')",
+  "settings": {
+    "bottom_shell_layers": 4,
+    "gap_fill_speed": 250,
+    "inner_wall_acceleration": 3000,
+    "inner_wall_speed": 250,
+    "internal_bridge_speed": 50,
+    "layer_height": 0.16,
+    "outer_wall_speed": 120,
+    "overhang_1_4_speed": 50,
+    "overhang_2_4_speed": 50,
+    "overhang_3_4_speed": 30,
+    "print_flow_ratio": 0.95,
+    "small_perimeter_speed": 60,
+    "solid_infill_speed": 300,
+    "sparse_infill_speed": 330,
+    "top_shell_layers": 6,
+    "top_shell_thickness": 1
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FlyingBear 2.4.0.6: 0.16mm Optimal @FlyingBear Ghost7"
+}

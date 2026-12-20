@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "snapmaker.process.0_20_support_snapmaker_u1_0_4_nozzle",
+  "type": "process",
+  "name": "0.20 Support",
+  "inherits": "snapmaker.process.fdm_process_u1_0_20",
+  "origin": "system",
+  "compatible": "has_tag('printer:snapmaker.u1.0.4')",
+  "settings": {
+    "enable_support": true,
+    "initial_layer_height": 0.25,
+    "ooze_prevention": true,
+    "preheat_time": 30,
+    "prime_tower_brim_width": 5,
+    "prime_tower_width": 40,
+    "prime_volume": 15,
+    "slowdown_for_curled_perimeters": false,
+    "standby_temperature_delta": -150,
+    "support_interface_layers": 3,
+    "support_interface_spacing": 0,
+    "wipe_tower_cone_angle": 15,
+    "wipe_tower_filament": 0
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: 0.20 Support @Snapmaker U1 (0.4 nozzle)"
+}

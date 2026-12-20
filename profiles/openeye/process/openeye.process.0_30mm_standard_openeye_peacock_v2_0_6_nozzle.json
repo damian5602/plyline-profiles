@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "openeye.process.0_30mm_standard_openeye_peacock_v2_0_6_nozzle",
+  "type": "process",
+  "name": "0.30mm Standard",
+  "inherits": "openeye.process.fdm_process_openeye_0_30_nozzle_0_6",
+  "origin": "system",
+  "compatible": "has_tag('model:openeye.peacockv2') && has_tag('nozzle:0.6')",
+  "settings": {
+    "bridge_speed": 50,
+    "default_acceleration": 8000,
+    "gap_fill_speed": 250,
+    "initial_layer_infill_speed": 105,
+    "initial_layer_speed": 50,
+    "inner_wall_speed": 300,
+    "outer_wall_speed": 200,
+    "overhang_3_4_speed": 30,
+    "prime_tower_brim_width": 3,
+    "small_perimeter_speed": 100,
+    "solid_infill_speed": 250,
+    "sparse_infill_acceleration": 8000,
+    "sparse_infill_speed": 350,
+    "top_surface_speed": 200
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile OpenEYE 2.4.0.4: 0.30mm Standard @OpenEYE Peacock V2 0.6 nozzle"
+}

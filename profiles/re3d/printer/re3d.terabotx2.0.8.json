@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "re3d.terabotx2.0.8",
+  "type": "printer",
+  "name": "re3D TerabotX 2 0.8 nozzle",
+  "inherits": "re3d.printer.terabotx2_common",
+  "origin": "system",
+  "tags": [
+    "vendor:re3d",
+    "model:re3d.terabotx2",
+    "nozzle:0.8"
+  ],
+  "printer_model": "re3d.model.terabotx2",
+  "settings": {
+    "max_layer_height": 0.6,
+    "min_layer_height": 0.3,
+    "nozzle_diameter": 0.8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile re3D 3.0.0.13: re3D TerabotX 2 0.8 nozzle"
+}

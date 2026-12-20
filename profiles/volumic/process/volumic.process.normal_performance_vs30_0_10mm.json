@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "volumic.process.normal_performance_vs30_0_10mm",
+  "type": "process",
+  "name": "Normal performance VS30 - 0.10mm",
+  "inherits": "volumic.process.fdm_process_volumic_common",
+  "origin": "system",
+  "compatible": "has_tag('model:volumic.vs30sc2performance')",
+  "settings": {
+    "bottom_shell_layers": 10,
+    "gap_fill_speed": 150,
+    "initial_layer_height": 0.1,
+    "initial_layer_infill_speed": 100,
+    "initial_layer_speed": 100,
+    "initial_layer_travel_speed": 300,
+    "inner_wall_speed": 150,
+    "layer_height": 0.1,
+    "outer_wall_speed": 100,
+    "skirt_speed": 100,
+    "solid_infill_speed": 150,
+    "sparse_infill_speed": 150,
+    "support_interface_speed": 150,
+    "support_speed": 150,
+    "top_shell_layers": 10,
+    "top_surface_speed": 100,
+    "travel_speed": 300
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Volumic 2.4.0.5: Normal performance VS30 - 0.10mm"
+}

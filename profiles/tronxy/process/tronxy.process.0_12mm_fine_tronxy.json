@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "tronxy.process.0_12mm_fine_tronxy",
+  "type": "process",
+  "name": "0.12mm Fine",
+  "inherits": "tronxy.process.fdm_process_common",
+  "origin": "system",
+  "compatible": "has_tag('vendor:tronxy')",
+  "settings": {
+    "bottom_shell_layers": 5,
+    "layer_height": 0.12,
+    "top_shell_layers": 6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Tronxy 2.4.0.2: 0.12mm Fine @Tronxy"
+}

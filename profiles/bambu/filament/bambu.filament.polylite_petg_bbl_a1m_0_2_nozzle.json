@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.polylite_petg_bbl_a1m_0_2_nozzle",
+  "type": "filament",
+  "name": "PolyLite PETG @BBL A1M 0.2 nozzle",
+  "inherits": "bambu.filament.polylite_petg_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.a1mini') && has_tag('nozzle:0.2')",
+  "settings": {
+    "filament_max_volumetric_speed": 1,
+    "nozzle_temperature_range_high": 270
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: PolyLite PETG @BBL A1M 0.2 nozzle"
+}

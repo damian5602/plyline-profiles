@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_pc_bbl_a1",
+  "type": "filament",
+  "name": "Bambu PC @BBL A1",
+  "inherits": "bambu.filament.bambu_pc_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.a1')",
+  "settings": {
+    "bed_temperature": 100,
+    "bed_temperature_initial_layer": 100,
+    "eng_plate_temp": 100,
+    "eng_plate_temp_initial_layer": 100,
+    "fan_max_speed": 20,
+    "reduce_fan_stop_start_freq": false,
+    "slow_down_layer_time": 12,
+    "textured_plate_temp": 100,
+    "textured_plate_temp_initial_layer": 100
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu PC @BBL A1"
+}

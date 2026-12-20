@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "flashforge.filament.flashforge_abs_basic_ff_ad5x_0_25_nozzle",
+  "type": "filament",
+  "name": "Flashforge ABS Basic @FF AD5X 0.25 nozzle",
+  "inherits": "flashforge.filament.flashforge_abs_ff_ad5m_0_25_nozzle",
+  "origin": "system",
+  "compatible": "has_tag('model:flashforge.ad5x') && has_tag('nozzle:0.25')",
+  "settings": {
+    "bed_temperature": 100,
+    "bed_temperature_initial_layer": 100,
+    "eng_plate_temp": 100,
+    "eng_plate_temp_initial_layer": 100,
+    "fan_max_speed": 20,
+    "filament_cost": 20,
+    "filament_flow_ratio": 0.96,
+    "filament_max_volumetric_speed": 8,
+    "nozzle_temperature": 260,
+    "pressure_advance": 0.04,
+    "textured_cool_plate_temp": 0,
+    "textured_cool_plate_temp_initial_layer": 0,
+    "textured_plate_temp": 100,
+    "textured_plate_temp_initial_layer": 100
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: Flashforge ABS Basic @FF AD5X 0.25 nozzle"
+}

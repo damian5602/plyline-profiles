@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "folgertech.process.0_18mm_fine_ft_0_6_nozzle",
+  "type": "process",
+  "name": "0.18mm Fine",
+  "inherits": "folgertech.process.fdm_process_folgertech_common",
+  "origin": "system",
+  "compatible": "(has_tag('model:folgertech.ft_5') || has_tag('model:folgertech.ft_6') || has_tag('model:folgertech.i3')) && has_tag('nozzle:0.6')",
+  "settings": {
+    "bridge_flow": 1,
+    "bridge_speed": 30,
+    "gap_fill_speed": 40,
+    "infill_line_width": 0.62,
+    "initial_layer_height": 0.3,
+    "initial_layer_infill_speed": 55,
+    "initial_layer_line_width": 0.62,
+    "initial_layer_speed": 35,
+    "inner_wall_line_width": 0.62,
+    "inner_wall_speed": 75,
+    "internal_solid_infill_line_width": 0.62,
+    "layer_height": 0.18,
+    "line_width": 0.62,
+    "outer_wall_line_width": 0.62,
+    "outer_wall_speed": 60,
+    "overhang_2_4_speed": 50,
+    "solid_infill_speed": 80,
+    "sparse_infill_speed": 80,
+    "support_line_width": 0.62,
+    "top_surface_line_width": 0.62,
+    "top_surface_speed": 50
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Folgertech 2.4.0.3: 0.18mm Fine @FT 0.6 nozzle"
+}

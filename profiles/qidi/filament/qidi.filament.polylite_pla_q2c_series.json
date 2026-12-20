@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.polylite_pla_q2c_series",
+  "type": "filament",
+  "name": "PolyLite PLA@Q2C-Series",
+  "inherits": "qidi.filament.fdm_filament_q_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "additional_cooling_fan_speed": 100,
+    "cool_plate_temp": 45,
+    "cool_plate_temp_initial_layer": 45,
+    "filament_density": 1.2,
+    "filament_flow_ratio": 1,
+    "filament_max_volumetric_speed": 11,
+    "filament_vendor": "Polymaker",
+    "nozzle_temperature_range_high": 240,
+    "nozzle_temperature_range_low": 190,
+    "overhang_fan_threshold": "50%",
+    "slow_down_layer_time": 10,
+    "supertack_plate_temp": 45,
+    "supertack_plate_temp_initial_layer": 45,
+    "temperature_vitrification": 45,
+    "textured_cool_plate_temp": 45,
+    "textured_cool_plate_temp_initial_layer": 45,
+    "textured_plate_temp": 60,
+    "textured_plate_temp_initial_layer": 60
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: PolyLite PLA@Q2C-Series"
+}

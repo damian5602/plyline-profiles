@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wondermaker.zr.0.2",
+  "type": "printer",
+  "name": "WonderMaker ZR 0.2 nozzle",
+  "inherits": "wondermaker.printer.zr_common",
+  "origin": "system",
+  "tags": [
+    "vendor:wondermaker",
+    "model:wondermaker.zr",
+    "nozzle:0.2"
+  ],
+  "printer_model": "wondermaker.model.zr",
+  "settings": {
+    "max_layer_height": 0.14,
+    "min_layer_height": 0.04,
+    "nozzle_diameter": 0.2,
+    "retract_before_travel": 0.5,
+    "retraction_length": 0.4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile WonderMaker 2.4.0.5: WonderMaker ZR 0.2 nozzle"
+}

@@ -1,0 +1,6 @@
+{
+  "vendor": "vivedino",
+  "version": "2.2.0",
+  "name": "Vivedino",
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"Vivedino\" 2.4.0.13 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 14 printers (6 models), 0 filaments, 23 processes."
+}

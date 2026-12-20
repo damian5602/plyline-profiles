@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "printcepts.printer.fdm_belt_common",
+  "type": "printer",
+  "name": "fdm_belt_common",
+  "inherits": "printcepts.printer.fdm_klipper_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "auxiliary_fan": false,
+    "belt_printer": true,
+    "extruder_offset": "0x0",
+    "long_retractions_when_cut": false,
+    "max_layer_height": 0.32,
+    "min_layer_height": 0.08,
+    "purge_in_prime_tower": false,
+    "retract_before_wipe": 70,
+    "retract_lift_above": 0,
+    "retract_lift_below": 0,
+    "retract_lift_enforce": "all",
+    "retract_on_layer_change": true,
+    "retract_restart_extra": 0,
+    "retract_restart_extra_toolchange": 0,
+    "retraction_distances_when_cut": 18,
+    "single_extruder_multi_material": false,
+    "travel_slope": 3,
+    "wipe": true,
+    "wipe_distance": 1,
+    "z_hop": 0,
+    "z_hop_types": "normal"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Printcepts 1.0.0.4: fdm_belt_common"
+}

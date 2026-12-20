@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.generic_pla_base",
+  "type": "filament",
+  "name": "Generic PLA @base",
+  "inherits": "bambu.filament.fdm_filament_pla",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_density": 1.25,
+    "filament_max_volumetric_speed": 16,
+    "filament_start_gcode": "; filament start gcode\n",
+    "filament_vendor": "Generic"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Generic PLA @base"
+}

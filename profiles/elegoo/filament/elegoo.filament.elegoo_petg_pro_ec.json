@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "elegoo.filament.elegoo_petg_pro_ec",
+  "type": "filament",
+  "name": "Elegoo PETG PRO",
+  "inherits": "elegoo.filament.elegoo_petg_pro_base",
+  "origin": "system",
+  "compatible": "has_tag('model:elegoo.centauri') || has_tag('model:elegoo.centauricarbon')",
+  "settings": {
+    "overhang_fan_threshold": "50%",
+    "pressure_advance": 0.024
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo PETG PRO @EC"
+}

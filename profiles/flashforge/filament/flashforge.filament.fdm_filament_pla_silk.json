@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "flashforge.filament.fdm_filament_pla_silk",
+  "type": "filament",
+  "name": "fdm_filament_pla_silk",
+  "inherits": "flashforge.filament.fdm_filament_pla",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_flow_ratio": 0.98,
+    "filament_multitool_ramming_flow": 10,
+    "slow_down_layer_time": 8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: fdm_filament_pla_silk"
+}

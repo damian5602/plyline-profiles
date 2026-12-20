@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "volumic.process.full_performance_vs30_0_20mm",
+  "type": "process",
+  "name": "Full performance VS30 - 0.20mm",
+  "inherits": "volumic.process.fdm_process_volumic_common",
+  "origin": "system",
+  "compatible": "has_tag('model:volumic.vs30sc2performance')",
+  "settings": {
+    "bottom_shell_layers": 6,
+    "gap_fill_speed": 280,
+    "initial_layer_height": 0.2,
+    "initial_layer_infill_speed": 180,
+    "initial_layer_speed": 180,
+    "initial_layer_travel_speed": 300,
+    "inner_wall_speed": 250,
+    "outer_wall_speed": 200,
+    "skirt_speed": 200,
+    "solid_infill_speed": 280,
+    "sparse_infill_speed": 280,
+    "support_interface_speed": 280,
+    "support_speed": 280,
+    "top_shell_layers": 6,
+    "top_surface_speed": 160,
+    "travel_speed": 300
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Volumic 2.4.0.5: Full performance VS30 - 0.20mm"
+}

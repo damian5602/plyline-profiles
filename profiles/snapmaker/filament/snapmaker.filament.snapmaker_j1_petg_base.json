@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_j1_petg_base",
+  "type": "filament",
+  "name": "Snapmaker J1 PETG @base",
+  "inherits": "snapmaker.filament.fdm_filament_petg",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "fan_max_speed": 30,
+    "fan_min_speed": 10,
+    "filament_density": 1.25,
+    "nozzle_temperature": 255,
+    "nozzle_temperature_range_low": 240,
+    "overhang_fan_speed": 35,
+    "temperature_vitrification": 178
+  },
+  "overrides": {
+    "retraction_speed": 35,
+    "z_hop_types": "spiral"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker J1 PETG @base"
+}

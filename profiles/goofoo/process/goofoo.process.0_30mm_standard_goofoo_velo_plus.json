@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "goofoo.process.0_30mm_standard_goofoo_velo_plus",
+  "type": "process",
+  "name": "0.30mm Standard",
+  "inherits": "goofoo.process.fdm_process_klipper_common",
+  "origin": "system",
+  "compatible": "has_tag('model:goofoo.velo') && has_tag('nozzle:0.6')",
+  "settings": {
+    "initial_layer_height": 0.3,
+    "layer_height": 0.3
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Goofoo 2.4.0.1: 0.30mm Standard @Goofoo Velo+"
+}

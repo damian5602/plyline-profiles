@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "elegoo.model.neptune3pro",
+  "type": "printer_model",
+  "name": "Elegoo Neptune 3 Pro",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Elegoo",
+    "model": "Elegoo Neptune 3 Pro",
+    "nozzles": [
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      1
+    ],
+    "cover": "cover/neptune3pro.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo Neptune 3 Pro"
+}

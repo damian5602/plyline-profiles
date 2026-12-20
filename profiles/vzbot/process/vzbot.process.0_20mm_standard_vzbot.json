@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "vzbot.process.0_20mm_standard_vzbot",
+  "type": "process",
+  "name": "0.20mm Standard @Vzbot",
+  "inherits": "vzbot.process.fdm_process_vzbot_common",
+  "origin": "system",
+  "compatible": "has_tag('vendor:vzbot')",
+  "settings": {
+    "top_shell_layers": 4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Vzbot 2.4.0.4: 0.20mm Standard @Vzbot"
+}

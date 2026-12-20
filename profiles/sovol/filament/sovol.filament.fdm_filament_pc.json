@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "sovol.filament.fdm_filament_pc",
+  "type": "filament",
+  "name": "fdm_filament_pc",
+  "inherits": "sovol.filament.fdm_filament_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_type": "PC"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Sovol 2.4.0.10: fdm_filament_pc"
+}

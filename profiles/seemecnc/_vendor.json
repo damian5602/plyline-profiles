@@ -1,0 +1,6 @@
+{
+  "vendor": "seemecnc",
+  "version": "2.2.0",
+  "name": "SeeMeCNC",
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"SeeMeCNC\" 2.4.0.6 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 28 printers (7 models), 6 filaments, 19 processes."
+}

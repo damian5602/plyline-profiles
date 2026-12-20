@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "elegoo.filament.elegoo_paht_cf_ec",
+  "type": "filament",
+  "name": "Elegoo PAHT-CF",
+  "inherits": "elegoo.filament.elegoo_paht_cf_base",
+  "origin": "system",
+  "compatible": "has_tag('model:elegoo.centauri') || has_tag('model:elegoo.centauricarbon')",
+  "settings": {
+    "disable_fan_first_layers": 3,
+    "fan_cooling_layer_time": 5,
+    "fan_max_speed": 30,
+    "fan_min_speed": 10,
+    "filament_max_volumetric_speed": 8,
+    "filament_start_gcode": "; filament start gcode\n{if  (bed_temperature[current_extruder] >55)||(bed_temperature_initial_layer[current_extruder] >55)}M106 P3 S200\n{elsif(bed_temperature[current_extruder] >50)||(bed_temperature_initial_layer[current_extruder] >50)}M106 P3 S150\n{elsif(bed_temperature[current_extruder] >45)||(bed_temperature_initial_layer[current_extruder] >45)}M106 P3 S50\n{endif}\n\n{if activate_air_filtration[current_extruder] && support_air_filtration}\nM106 P3 S{during_print_exhaust_fan_speed_num[current_extruder]} \n{endif}",
+    "nozzle_temperature": 290,
+    "nozzle_temperature_initial_layer": 290,
+    "nozzle_temperature_range_high": 290,
+    "nozzle_temperature_range_low": 260,
+    "overhang_fan_speed": 40,
+    "overhang_fan_threshold": "0%",
+    "pressure_advance": 0.024,
+    "reduce_fan_stop_start_freq": false,
+    "slow_down_layer_time": 2,
+    "slow_down_min_speed": 10,
+    "textured_plate_temp": 100,
+    "textured_plate_temp_initial_layer": 100
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo PAHT-CF @EC"
+}

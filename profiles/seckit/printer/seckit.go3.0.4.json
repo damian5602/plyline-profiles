@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "seckit.go3.0.4",
+  "type": "printer",
+  "name": "SecKit Go3 0.4 nozzle",
+  "inherits": "seckit.printer.fdm_klipper_common",
+  "origin": "system",
+  "tags": [
+    "vendor:seckit",
+    "model:seckit.go3",
+    "nozzle:0.4"
+  ],
+  "printer_model": "seckit.model.go3",
+  "settings": {
+    "auxiliary_fan": false,
+    "machine_load_filament_time": 0,
+    "machine_unload_filament_time": 0,
+    "max_print_height": 275,
+    "printer_model": "Seckit Go3"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile SecKit 2.4.0.4: SecKit Go3 0.4 nozzle"
+}

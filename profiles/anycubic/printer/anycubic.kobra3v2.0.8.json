@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "anycubic.kobra3v2.0.8",
+  "type": "printer",
+  "name": "Anycubic Kobra 3 V2 0.8 nozzle",
+  "inherits": "anycubic.printer.kobra3v2_common",
+  "origin": "system",
+  "tags": [
+    "vendor:anycubic",
+    "model:anycubic.kobra3v2",
+    "nozzle:0.8"
+  ],
+  "printer_model": "anycubic.model.kobra3v2",
+  "settings": {
+    "deretraction_speed": 0,
+    "end_gcode": "M400 ; wait for buffer to clear\nG92 E0 ; zero the extruder\nG1 E-2 F3000 ; retract\n{if max_layer_z < max_print_height-1}G1 Z{max_layer_z+2} F600 ; Move print head further up{endif}\nG1 X250 Y220 F12000 ; present print\nM140 S0 ; turn off heatbed\nM104 S0 ; turn off temperature\nM107;turn off fan\nM84; disable motors\n; disable stepper motors\n\n",
+    "max_layer_height": 0.56,
+    "min_layer_height": 0.16,
+    "nozzle_diameter": 0.8,
+    "retract_before_travel": 1,
+    "retract_lift_above": 0.3,
+    "retract_lift_below": 259.6,
+    "retraction_length": 1,
+    "retraction_speed": 40,
+    "start_gcode": "G9111 bedTemp={first_layer_bed_temperature} extruderTemp={first_layer_temperature[initial_tool]}\nM117\nM900 K0.051\n; print_bed_min = {print_bed_min[0]},{print_bed_min[1]}\n; print_bed_max = {print_bed_max[0]},{print_bed_max[1]}\n; print_bed_size = {print_bed_size[0]},{print_bed_size[1]}\n; first_layer_print_min = {first_layer_print_min[0]},{first_layer_print_min[1]}\n; first_layer_print_max = {first_layer_print_max[0]},{first_layer_print_max[1]}\n; first_layer_print_size = {first_layer_print_size[0]},{first_layer_print_size[1]}",
+    "support_air_filtration": true,
+    "support_chamber_temp_control": true,
+    "wipe_distance": 2,
+    "z_hop_types": "auto"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Anycubic 2.4.0.10: Anycubic Kobra 3 V2 0.8 nozzle"
+}

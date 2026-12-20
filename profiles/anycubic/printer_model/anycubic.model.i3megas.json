@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "anycubic.model.i3megas",
+  "type": "printer_model",
+  "name": "Anycubic i3 Mega S",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Anycubic",
+    "model": "Anycubic i3 Mega S",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/i3megas.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Anycubic 2.4.0.10: Anycubic i3 Mega S"
+}

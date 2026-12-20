@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_petg_translucent_bbl_a1_0_8_nozzle",
+  "type": "filament",
+  "name": "Bambu PETG Translucent @BBL A1 0.8 nozzle",
+  "inherits": "bambu.filament.bambu_petg_translucent_base",
+  "origin": "system",
+  "compatible": "(has_tag('model:bambu.a1') || has_tag('model:bambu.a1mini')) && (has_tag('nozzle:0.6') || has_tag('nozzle:0.8'))",
+  "settings": {
+    "fan_max_speed": 60,
+    "fan_min_speed": 20,
+    "filament_max_volumetric_speed": 16,
+    "slow_down_layer_time": 8
+  },
+  "overrides": {
+    "long_retractions_when_cut": true,
+    "retraction_distances_when_cut": 18,
+    "retraction_length": 0.2
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu PETG Translucent @BBL A1 0.8 nozzle"
+}

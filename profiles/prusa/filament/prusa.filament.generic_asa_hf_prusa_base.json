@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "prusa.filament.generic_asa_hf_prusa_base",
+  "type": "filament",
+  "name": "Generic ASA HF @Prusa base",
+  "inherits": "prusa.filament.fdm_filament_asa",
+  "instantiable": false,
+  "origin": "system",
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Generic ASA HF @Prusa base"
+}

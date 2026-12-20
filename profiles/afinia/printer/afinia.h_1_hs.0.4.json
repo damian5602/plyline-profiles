@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "afinia.h_1_hs.0.4",
+  "type": "printer",
+  "name": "Afinia H+1(HS) 0.4 nozzle",
+  "inherits": "afinia.printer.h_1_hs_common",
+  "origin": "system",
+  "tags": [
+    "vendor:afinia",
+    "model:afinia.h_1_hs",
+    "nozzle:0.4"
+  ],
+  "printer_model": "afinia.model.h_1_hs",
+  "settings": {
+    "nozzle_diameter": 0.4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Afinia 2.4.0.6: Afinia H+1(HS) 0.4 nozzle"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_dual_abs_0_2_nozzle",
+  "type": "filament",
+  "name": "Snapmaker Dual ABS",
+  "inherits": "snapmaker.filament.snapmaker_dual_abs_base",
+  "origin": "system",
+  "compatible": "(has_tag('model:snapmaker.a250dual') || has_tag('model:snapmaker.a250dualbkit') || has_tag('model:snapmaker.a250dualqs_bkit') || has_tag('model:snapmaker.a250dualqskit') || has_tag('model:snapmaker.a350dual') || has_tag('model:snapmaker.a350dualbkit') || has_tag('model:snapmaker.a350dualqs_bkit') || has_tag('model:snapmaker.a350dualqskit') || has_tag('model:snapmaker.artisan')) && has_tag('nozzle:0.2')",
+  "settings": {
+    "bed_temperature": 90,
+    "bed_temperature_initial_layer": 90,
+    "fan_max_speed": 80,
+    "filament_cooling_final_speed": 3.4,
+    "filament_cooling_initial_speed": 2.2,
+    "filament_cooling_moves": 0,
+    "filament_flow_ratio": 0.93,
+    "filament_loading_speed": 25,
+    "filament_loading_speed_start": 3,
+    "filament_max_volumetric_speed": 2,
+    "filament_unloading_speed": 25,
+    "filament_unloading_speed_start": 3,
+    "overhang_fan_speed": 80,
+    "pressure_advance": 0.015
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker Dual ABS @0.2 nozzle"
+}

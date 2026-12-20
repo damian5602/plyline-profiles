@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "creality.filament.generic_petg_creality_k1_all",
+  "type": "filament",
+  "name": "Generic PETG @Creality K1-all",
+  "inherits": "creality.filament.fdm_filament_pet",
+  "origin": "system",
+  "compatible": "has_tag('model:creality.k1c') && (has_tag('nozzle:0.6') || has_tag('nozzle:0.8'))",
+  "settings": {
+    "bed_temperature": 70,
+    "bed_temperature_initial_layer": 70,
+    "cool_plate_temp": 70,
+    "cool_plate_temp_initial_layer": 70,
+    "eng_plate_temp": 70,
+    "eng_plate_temp_initial_layer": 70,
+    "fan_cooling_layer_time": 30,
+    "fan_max_speed": 90,
+    "fan_min_speed": 40,
+    "filament_flow_ratio": 0.95,
+    "filament_max_volumetric_speed": 9,
+    "filament_start_gcode": "; filament start gcode\n",
+    "nozzle_temperature": 250,
+    "nozzle_temperature_initial_layer": 250,
+    "overhang_fan_speed": 90,
+    "overhang_fan_threshold": "25%",
+    "reduce_fan_stop_start_freq": false,
+    "slow_down_layer_time": 12,
+    "slow_down_min_speed": 20,
+    "textured_plate_temp": 70,
+    "textured_plate_temp_initial_layer": 70
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: Generic PETG @Creality K1-all"
+}

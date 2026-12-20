@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "ginger_additive.g1.1.2",
+  "type": "printer",
+  "name": "Ginger G1 1.2 nozzle",
+  "inherits": "ginger_additive.printer.g1_common",
+  "origin": "system",
+  "tags": [
+    "vendor:ginger_additive",
+    "model:ginger_additive.g1",
+    "nozzle:1.2"
+  ],
+  "printer_model": "ginger_additive.model.g1",
+  "settings": {
+    "max_layer_height": 1,
+    "nozzle_diameter": 1.2
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Ginger Additive 2.4.0.5: Ginger G1 1.2 nozzle"
+}

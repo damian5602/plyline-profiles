@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "seckit.filament.generic_pla_cf_seckit",
+  "type": "filament",
+  "name": "Generic PLA-CF",
+  "inherits": "seckit.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "has_tag('vendor:seckit')",
+  "settings": {
+    "filament_flow_ratio": 0.92,
+    "filament_max_volumetric_speed": 12,
+    "filament_type": "PLA-CF",
+    "nozzle_temperature": 205,
+    "nozzle_temperature_initial_layer": 210,
+    "pressure_advance": 0.05,
+    "slow_down_layer_time": 7
+  },
+  "overrides": {
+    "z_hop": 0
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile SecKit 2.4.0.4: Generic PLA-CF @SecKit"
+}

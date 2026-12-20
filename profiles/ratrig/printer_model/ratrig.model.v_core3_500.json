@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "ratrig.model.v_core3_500",
+  "type": "printer_model",
+  "name": "RatRig V-Core 3 500",
+  "origin": "system",
+  "metadata": {
+    "vendor": "RatRig",
+    "model": "RatRig V-Core 3 500",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/v_core3_500.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Ratrig 2.4.0.7: RatRig V-Core 3 500"
+}

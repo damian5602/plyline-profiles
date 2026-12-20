@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "id": "fdm.filament.common",
+  "type": "filament",
+  "name": "FDM filament common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_diameter": 1.75,
+    "filament_vendor": "Generic"
+  }
+}

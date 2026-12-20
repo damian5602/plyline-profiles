@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "elegoo.filament.elegoo_pla_cf_en2_series",
+  "type": "filament",
+  "name": "Elegoo PLA-CF",
+  "inherits": "elegoo.filament.elegoo_pla_cf_base",
+  "origin": "system",
+  "compatible": "has_tag('model:elegoo.neptune') || has_tag('model:elegoo.neptune2') || has_tag('model:elegoo.neptune2d') || has_tag('model:elegoo.neptune2s') || has_tag('model:elegoo.neptune3') || has_tag('model:elegoo.neptune3max') || has_tag('model:elegoo.neptune3plus') || has_tag('model:elegoo.neptune3pro') || has_tag('model:elegoo.neptunex')",
+  "settings": {
+    "cool_plate_temp": 45,
+    "cool_plate_temp_initial_layer": 45,
+    "fan_max_speed": 100,
+    "fan_min_speed": 80,
+    "filament_abrasive": true,
+    "filament_density": 1.21,
+    "filament_max_volumetric_speed": 8,
+    "nozzle_temperature": 220,
+    "nozzle_temperature_initial_layer": 220,
+    "overhang_fan_threshold": "75%",
+    "required_nozzle_HRC": 40,
+    "slow_down_layer_time": 6,
+    "slow_down_min_speed": 10
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo PLA-CF @EN2 Series"
+}

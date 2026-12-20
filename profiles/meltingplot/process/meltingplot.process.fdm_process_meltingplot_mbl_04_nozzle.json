@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "meltingplot.process.fdm_process_meltingplot_mbl_04_nozzle",
+  "type": "process",
+  "name": "fdm_process_meltingplot_mbl_04_nozzle",
+  "inherits": "meltingplot.process.fdm_process_meltingplot_mbl_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bridge_flow": 0.85,
+    "infill_line_width": 0.45999999999999996,
+    "initial_layer_height": 0.3,
+    "inner_wall_line_width": 0.45999999999999996,
+    "internal_solid_infill_line_width": 0.45999999999999996,
+    "line_width": 0.45999999999999996,
+    "outer_wall_line_width": 0.45999999999999996
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Meltingplot 2.4.0.2: fdm_process_meltingplot_mbl_04_nozzle"
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "elegoo.neptune2s.0.4",
+  "type": "printer",
+  "name": "Elegoo Neptune 2S 0.4 nozzle",
+  "inherits": "elegoo.printer.neptune2s_common",
+  "origin": "system",
+  "tags": [
+    "vendor:elegoo",
+    "model:elegoo.neptune2s",
+    "nozzle:0.4"
+  ],
+  "printer_model": "elegoo.model.neptune2s",
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo Neptune 2S 0.4 nozzle"
+}

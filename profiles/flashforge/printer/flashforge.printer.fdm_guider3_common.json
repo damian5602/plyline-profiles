@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "flashforge.printer.fdm_guider3_common",
+  "type": "printer",
+  "name": "fdm_guider3_common",
+  "inherits": "flashforge.printer.fdm_flashforge_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "gcode_flavor": "klipper",
+    "machine_max_acceleration_extruding": 20000,
+    "machine_max_acceleration_retracting": 5000,
+    "machine_max_acceleration_travel": 20000,
+    "machine_max_acceleration_x": 20000,
+    "machine_max_acceleration_y": 20000,
+    "machine_max_acceleration_z": 500,
+    "machine_max_jerk_e": 2.5,
+    "machine_max_jerk_x": 9,
+    "machine_max_jerk_y": 9,
+    "machine_max_jerk_z": 3,
+    "machine_max_speed_e": 30,
+    "machine_max_speed_x": 600,
+    "machine_max_speed_y": 600,
+    "machine_max_speed_z": 20
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: fdm_guider3_common"
+}

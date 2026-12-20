@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "eryone.model.thinkerx400",
+  "type": "printer_model",
+  "name": "Thinker X400",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Eryone",
+    "model": "Thinker X400",
+    "nozzles": [
+      0.2,
+      0.4
+    ],
+    "cover": "cover/thinkerx400.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Eryone 2.4.0.7: Thinker X400"
+}

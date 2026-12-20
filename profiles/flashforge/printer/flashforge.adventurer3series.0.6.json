@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "flashforge.adventurer3series.0.6",
+  "type": "printer",
+  "name": "Flashforge Adventurer 3 Series 0.6 Nozzle",
+  "inherits": "flashforge.printer.adventurer3series_common",
+  "origin": "system",
+  "tags": [
+    "vendor:flashforge",
+    "model:flashforge.adventurer3series",
+    "nozzle:0.6"
+  ],
+  "printer_model": "flashforge.model.adventurer3series",
+  "settings": {
+    "max_layer_height": 0.6,
+    "nozzle_diameter": 0.6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: Flashforge Adventurer 3 Series 0.6 Nozzle"
+}

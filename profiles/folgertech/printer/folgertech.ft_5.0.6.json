@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "folgertech.ft_5.0.6",
+  "type": "printer",
+  "name": "Folgertech FT-5 0.6 nozzle",
+  "inherits": "folgertech.printer.ft_5_common",
+  "origin": "system",
+  "tags": [
+    "vendor:folgertech",
+    "model:folgertech.ft_5",
+    "nozzle:0.6"
+  ],
+  "printer_model": "folgertech.model.ft_5",
+  "settings": {
+    "nozzle_diameter": 0.6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Folgertech 2.4.0.3: Folgertech FT-5 0.6 nozzle"
+}

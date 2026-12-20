@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "ratrig.v_core4hybrid400.0.8",
+  "type": "printer",
+  "name": "RatRig V-Core 4 HYBRID 400 0.8 nozzle",
+  "inherits": "ratrig.printer.v_core4hybrid400_common",
+  "origin": "system",
+  "tags": [
+    "vendor:ratrig",
+    "model:ratrig.v_core4hybrid400",
+    "nozzle:0.8"
+  ],
+  "printer_model": "ratrig.model.v_core4hybrid400",
+  "settings": {
+    "max_layer_height": 0.5,
+    "min_layer_height": 0.12,
+    "nozzle_diameter": 0.8,
+    "retract_lift_below": 0.3
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Ratrig 2.4.0.7: RatRig V-Core 4 HYBRID 400 0.8 nozzle"
+}

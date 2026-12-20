@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "wemake3d.printer.tinybotv1_common",
+  "type": "printer",
+  "name": "WEMAKE3D TinyBotV1 (common)",
+  "inherits": "wemake3d.printer.fdm_machine_tinybotv1_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "extruder_count": 1,
+    "nozzle_type": "brass",
+    "printer_model": "WEMAKE3D TinyBotV1"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile WEMAKE3D 2.4.0.3: WEMAKE3D TinyBotV1 (common)"
+}

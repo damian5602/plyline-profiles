@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "vivedino.process.0_20mm_standard_troodon2",
+  "type": "process",
+  "name": "0.20mm Standard",
+  "inherits": "vivedino.process.fdm_process_klipper_common",
+  "origin": "system",
+  "compatible": "has_tag('model:vivedino.troodon2_0klipper') || has_tag('model:vivedino.troodon2_0rrf')",
+  "settings": {
+    "top_shell_layers": 4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Vivedino 2.4.0.13: 0.20mm Standard @Troodon2"
+}

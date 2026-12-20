@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "elegoo.filament.elegoo_petg_pro_en4_series",
+  "type": "filament",
+  "name": "Elegoo PETG PRO @EN4 Series",
+  "inherits": "elegoo.filament.elegoo_petg_pro_base",
+  "origin": "system",
+  "compatible": "has_tag('model:elegoo.neptune4') || has_tag('model:elegoo.neptune4max') || has_tag('model:elegoo.neptune4plus') || has_tag('model:elegoo.neptune4pro')",
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo PETG PRO @EN4 Series"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "voron.trident350.0.2",
+  "type": "printer",
+  "name": "Voron Trident 350 0.2 nozzle",
+  "inherits": "voron.printer.trident350_common",
+  "origin": "system",
+  "tags": [
+    "vendor:voron",
+    "model:voron.trident350",
+    "nozzle:0.2"
+  ],
+  "printer_model": "voron.model.trident350",
+  "settings": {
+    "max_layer_height": 0.16,
+    "min_layer_height": 0.05,
+    "nozzle_diameter": 0.2
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Voron 2.4.0.3: Voron Trident 350 0.2 nozzle"
+}

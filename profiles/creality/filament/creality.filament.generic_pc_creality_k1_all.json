@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "creality.filament.generic_pc_creality_k1_all",
+  "type": "filament",
+  "name": "Generic PC",
+  "inherits": "creality.filament.generic_pc_creality",
+  "origin": "system",
+  "compatible": "has_tag('model:creality.k1') || has_tag('model:creality.k1max') || has_tag('model:creality.k1se') && has_tag('nozzle:0.4') || has_tag('model:creality.k1c') && (has_tag('nozzle:0.6') || has_tag('nozzle:0.8'))",
+  "settings": {
+    "chamber_temperature": 60
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: Generic PC @Creality K1-all"
+}

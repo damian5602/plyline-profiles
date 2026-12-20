@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "snapmaker.printer.a350dualbkit_common",
+  "type": "printer",
+  "name": "Snapmaker A350 Dual BKit (common)",
+  "inherits": "snapmaker.printer.fdm_a350_dual_bk",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "extruder_count": 2,
+    "printer_model": "Snapmaker A350 Dual BKit"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker A350 Dual BKit (common)"
+}

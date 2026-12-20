@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "bambu.process.0_10mm_standard_bbl_h2d_0_2_nozzle",
+  "type": "process",
+  "name": "0.10mm Standard",
+  "inherits": "bambu.process.fdm_process_dual_0_10_nozzle_0_2",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.h2d') && has_tag('nozzle:0.2')",
+  "settings": {
+    "default_acceleration": 8000,
+    "enable_tower_interface_features": true,
+    "initial_layer_speed": 40,
+    "sparse_infill_acceleration": 8000,
+    "travel_speed": 1000
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: 0.10mm Standard @BBL H2D 0.2 nozzle"
+}

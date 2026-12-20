@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "lulzbot.model.tazpros",
+  "type": "printer_model",
+  "name": "Lulzbot Taz Pro S",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Lulzbot",
+    "model": "Lulzbot Taz Pro S",
+    "nozzles": [
+      0.5
+    ],
+    "cover": "cover/tazpros.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Lulzbot 2.4.0.6: Lulzbot Taz Pro S"
+}

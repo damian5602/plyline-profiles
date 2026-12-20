@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.generic_petg_cf_base",
+  "type": "filament",
+  "name": "Generic PETG-CF @base",
+  "inherits": "bambu.filament.fdm_filament_pet",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_type": "PETG-CF"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Generic PETG-CF @base"
+}

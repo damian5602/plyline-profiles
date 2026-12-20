@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "seckit.process.0_12mm_fine_seckit",
+  "type": "process",
+  "name": "0.12mm Fine",
+  "inherits": "seckit.process.fdm_process_seckit_common",
+  "origin": "system",
+  "compatible": "has_tag('vendor:seckit')",
+  "settings": {
+    "bottom_shell_layers": 5,
+    "layer_height": 0.12,
+    "top_shell_layers": 6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile SecKit 2.4.0.4: 0.12mm Fine @SecKit"
+}

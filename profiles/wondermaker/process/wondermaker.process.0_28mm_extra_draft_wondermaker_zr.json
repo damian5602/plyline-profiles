@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "wondermaker.process.0_28mm_extra_draft_wondermaker_zr",
+  "type": "process",
+  "name": "0.28mm Extra Draft",
+  "inherits": "wondermaker.process.fdm_process_wm_0_28",
+  "origin": "system",
+  "compatible": "has_tag('model:wondermaker.zr')",
+  "source": "OrcaSlicer 2.5.0 vendor profile WonderMaker 2.4.0.5: 0.28mm Extra Draft @WonderMaker ZR"
+}

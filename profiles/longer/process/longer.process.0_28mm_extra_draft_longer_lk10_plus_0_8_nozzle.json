@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "longer.process.0_28mm_extra_draft_longer_lk10_plus_0_8_nozzle",
+  "type": "process",
+  "name": "0.28mm Extra Draft",
+  "inherits": "longer.process.fdm_process_common",
+  "origin": "system",
+  "compatible": "has_tag('model:longer.lk10plus') && has_tag('nozzle:0.8')",
+  "settings": {
+    "bottom_shell_layers": 3,
+    "infill_line_width": 0.85,
+    "initial_layer_height": 0.24,
+    "initial_layer_line_width": 0.85,
+    "inner_wall_line_width": 0.85,
+    "internal_solid_infill_line_width": 0.85,
+    "layer_height": 0.28,
+    "line_width": 0.8,
+    "outer_wall_line_width": 0.8,
+    "support_line_width": 0.75,
+    "support_top_z_distance": 0.28,
+    "top_shell_layers": 4,
+    "top_shell_thickness": 0.8,
+    "top_surface_line_width": 0.85
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile LONGER 2.4.0.5: 0.28mm Extra Draft @LONGER LK10 Plus (0.8 nozzle)"
+}

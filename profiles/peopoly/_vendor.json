@@ -1,0 +1,6 @@
+{
+  "vendor": "peopoly",
+  "version": "2.2.0",
+  "name": "Peopoly",
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"Peopoly\" 2.4.0.4 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 3 printers (1 models), 7 filaments, 9 processes."
+}

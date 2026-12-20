@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "flyingbear.process.0_24mm_draft_flyingbear_ghost7",
+  "type": "process",
+  "name": "0.24mm Draft",
+  "inherits": "flyingbear.process.fdm_process_common_ghost7",
+  "origin": "system",
+  "compatible": "has_tag('model:flyingbear.ghost7')",
+  "settings": {
+    "bottom_shell_layers": 3,
+    "brim_width": 3,
+    "gap_fill_speed": 230,
+    "inner_wall_speed": 230,
+    "internal_bridge_speed": 50,
+    "layer_height": 0.24,
+    "overhang_1_4_speed": 50,
+    "overhang_2_4_speed": 50,
+    "overhang_3_4_speed": 30,
+    "solid_infill_speed": 230,
+    "sparse_infill_speed": 230,
+    "top_shell_layers": 4,
+    "top_shell_thickness": 1,
+    "tree_support_wall_count": 1
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FlyingBear 2.4.0.6: 0.24mm Draft @FlyingBear Ghost7"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "re3d.model.terabot4",
+  "type": "printer_model",
+  "name": "re3D Terabot 4",
+  "origin": "system",
+  "metadata": {
+    "vendor": "re3D",
+    "model": "re3D Terabot 4",
+    "nozzles": [
+      0.4,
+      0.8
+    ],
+    "cover": "cover/terabot4.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile re3D 3.0.0.13: re3D Terabot 4"
+}

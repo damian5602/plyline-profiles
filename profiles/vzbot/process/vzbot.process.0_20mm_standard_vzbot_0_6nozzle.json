@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "vzbot.process.0_20mm_standard_vzbot_0_6nozzle",
+  "type": "process",
+  "name": "0.20mm Standard @Vzbot 0.6nozzle",
+  "inherits": "vzbot.process.fdm_process_vzbot_common_0_6_nozzle",
+  "origin": "system",
+  "compatible": "(has_tag('model:vzbot.235awd') || has_tag('model:vzbot.330awd')) && has_tag('nozzle:0.6')",
+  "settings": {
+    "top_shell_layers": 4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Vzbot 2.4.0.4: 0.20mm Standard @Vzbot 0.6nozzle"
+}

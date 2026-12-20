@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.generic_abs_bbl_p1p",
+  "type": "filament",
+  "name": "Generic ABS @BBL P1P",
+  "inherits": "bambu.filament.generic_abs_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.p1p')",
+  "settings": {
+    "bed_temperature": 100,
+    "bed_temperature_initial_layer": 100,
+    "fan_max_speed": 20,
+    "filament_adaptive_volumetric_speed": false,
+    "filament_cooling_before_tower": 0,
+    "filament_flow_ratio": 0.95,
+    "filament_flush_temp": 0,
+    "filament_flush_volumetric_speed": 0,
+    "filament_max_volumetric_speed": 15,
+    "filament_pre_cooling_temperature": 0,
+    "filament_ramming_travel_time": 0,
+    "filament_ramming_volumetric_speed": -1,
+    "long_retractions_when_ec": false,
+    "reduce_fan_stop_start_freq": false,
+    "retraction_distances_when_ec": 0,
+    "textured_plate_temp": 100,
+    "textured_plate_temp_initial_layer": 100,
+    "volumetric_speed_coefficients": "0 0 0 0 0 0"
+  },
+  "overrides": {
+    "long_retractions_when_cut": true,
+    "retract_on_layer_change": true,
+    "retraction_length": 0.4,
+    "wipe": true
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Generic ABS @BBL P1P"
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "flashforge.printer.adventurer3series_common",
+  "type": "printer",
+  "name": "Flashforge Adventurer 3 Series (common)",
+  "inherits": "flashforge.printer.fdm_adventurer3_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "extruder_count": 2,
+    "min_layer_height": 0.01,
+    "printer_model": "Flashforge Adventurer 3 Series"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: Flashforge Adventurer 3 Series (common)"
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "infimech.filament.other_pc_hsn",
+  "type": "filament",
+  "name": "Other PC",
+  "inherits": "infimech.filament.fdm_filament_pc_other_hsn",
+  "origin": "system",
+  "compatible": "has_tag('model:infimech.txhardenedsteelnozzle')",
+  "settings": {
+    "filament_flow_ratio": 0.94,
+    "pressure_advance": 0.058
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile InfiMech 2.4.0.7: Other PC @HSN"
+}

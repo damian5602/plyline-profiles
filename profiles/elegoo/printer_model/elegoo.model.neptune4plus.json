@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "elegoo.model.neptune4plus",
+  "type": "printer_model",
+  "name": "Elegoo Neptune 4 Plus",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Elegoo",
+    "model": "Elegoo Neptune 4 Plus",
+    "nozzles": [
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      1
+    ],
+    "cover": "cover/neptune4plus.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo Neptune 4 Plus"
+}

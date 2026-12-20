@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "pragostroj.model.kinarb1hb",
+  "type": "printer_model",
+  "name": "KINARB 1HB",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Pragostroj",
+    "model": "KINARB 1HB",
+    "nozzles": [
+      0.4,
+      0.5,
+      0.6,
+      0.8,
+      1,
+      1.2,
+      1.6
+    ],
+    "cover": "cover/kinarb1hb.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Pragostroj 1.0.1.1: KINARB 1HB"
+}

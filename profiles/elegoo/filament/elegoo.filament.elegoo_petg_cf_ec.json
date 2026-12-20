@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "elegoo.filament.elegoo_petg_cf_ec",
+  "type": "filament",
+  "name": "Elegoo PETG-CF",
+  "inherits": "elegoo.filament.elegoo_petg_cf_base",
+  "origin": "system",
+  "compatible": "has_tag('model:elegoo.centauri') || has_tag('model:elegoo.centauricarbon') || has_tag('model:elegoo.neptune') || has_tag('model:elegoo.neptune2') || has_tag('model:elegoo.neptune2d') || has_tag('model:elegoo.neptune2s') || has_tag('model:elegoo.neptune3') || has_tag('model:elegoo.neptune3max') || has_tag('model:elegoo.neptune3plus') || has_tag('model:elegoo.neptune3pro') || has_tag('model:elegoo.neptune4') || has_tag('model:elegoo.neptune4max') || has_tag('model:elegoo.neptune4plus') || has_tag('model:elegoo.neptune4pro') || has_tag('model:elegoo.neptunex') || has_tag('model:elegoo.orangestormgiga')",
+  "settings": {
+    "fan_min_speed": 5,
+    "filament_density": 1.26,
+    "filament_max_volumetric_speed": 15,
+    "nozzle_temperature": 250,
+    "nozzle_temperature_initial_layer": 250,
+    "nozzle_temperature_range_low": 240,
+    "overhang_fan_speed": 100,
+    "pressure_advance": 0.024,
+    "slow_down_layer_time": 6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo PETG-CF @EC"
+}

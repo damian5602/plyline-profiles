@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_asa_u1",
+  "type": "filament",
+  "name": "Snapmaker ASA",
+  "inherits": "snapmaker.filament.snapmaker_asa_u1_base",
+  "origin": "system",
+  "compatible": "has_tag('printer:snapmaker.u1.0.4')",
+  "settings": {
+    "additional_cooling_fan_speed": 0,
+    "filament_minimal_purge_on_wipe_tower": 0,
+    "filament_multitool_ramming": false,
+    "filament_multitool_ramming_flow": 10,
+    "filament_multitool_ramming_volume": 0,
+    "nozzle_temperature": 255,
+    "nozzle_temperature_initial_layer": 255,
+    "pressure_advance": 0.04
+  },
+  "overrides": {
+    "retract_length_toolchange": 5
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker ASA @U1"
+}

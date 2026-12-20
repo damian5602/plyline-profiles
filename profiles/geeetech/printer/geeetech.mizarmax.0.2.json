@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "geeetech.mizarmax.0.2",
+  "type": "printer",
+  "name": "Geeetech Mizar Max 0.2 nozzle",
+  "inherits": "geeetech.printer.mizarmax_common",
+  "origin": "system",
+  "tags": [
+    "vendor:geeetech",
+    "model:geeetech.mizarmax",
+    "nozzle:0.2"
+  ],
+  "printer_model": "geeetech.model.mizarmax",
+  "settings": {
+    "max_layer_height": 0.14,
+    "min_layer_height": 0.04,
+    "nozzle_diameter": 0.2
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Geeetech 2.4.0.2: Geeetech Mizar Max 0.2 nozzle"
+}

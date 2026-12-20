@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "flyingbear.process.0_08mm_extra_fine_flyingbear_reborn3",
+  "type": "process",
+  "name": "0.08mm Extra Fine",
+  "inherits": "flyingbear.process.fdm_process_common",
+  "origin": "system",
+  "compatible": "has_tag('model:flyingbear.reborn3')",
+  "settings": {
+    "bottom_shell_layers": 7,
+    "gap_fill_speed": 120,
+    "inner_wall_acceleration": 3000,
+    "inner_wall_speed": 120,
+    "internal_bridge_speed": 50,
+    "label_objects": true,
+    "layer_height": 0.08,
+    "outer_wall_speed": 60,
+    "overhang_1_4_speed": 30,
+    "overhang_2_4_speed": 30,
+    "overhang_3_4_speed": 10,
+    "solid_infill_speed": 150,
+    "sparse_infill_speed": 150,
+    "top_shell_layers": 9,
+    "top_shell_thickness": 0.8,
+    "top_surface_speed": 150,
+    "tree_support_wall_count": 1
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FlyingBear 2.4.0.6: 0.08mm Extra Fine @FlyingBear Reborn3"
+}

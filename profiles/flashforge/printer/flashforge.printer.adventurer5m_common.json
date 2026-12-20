@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "flashforge.printer.adventurer5m_common",
+  "type": "printer",
+  "name": "Flashforge Adventurer 5M (common)",
+  "inherits": "flashforge.printer.fdm_adventurer5m_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "extruder_count": 1,
+    "printer_model": "Flashforge Adventurer 5M"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: Flashforge Adventurer 5M (common)"
+}

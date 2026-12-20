@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "vzbot.filament.generic_tpu_vzbot",
+  "type": "filament",
+  "name": "Generic TPU",
+  "inherits": "vzbot.filament.fdm_filament_tpu",
+  "origin": "system",
+  "compatible": "has_tag('vendor:vzbot')",
+  "settings": {
+    "filament_max_volumetric_speed": 50
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Vzbot 2.4.0.4: Generic TPU @Vzbot"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "sovol.model.sv06ace",
+  "type": "printer_model",
+  "name": "Sovol SV06 ACE",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Sovol",
+    "model": "Sovol SV06 ACE",
+    "nozzles": [
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/sv06ace.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Sovol 2.4.0.10: Sovol SV06 ACE"
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "elegoo.printer.neptune3plus_common",
+  "type": "printer",
+  "name": "Elegoo Neptune 3 Plus (common)",
+  "inherits": "elegoo.printer.fdm_elegoo_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_size_x": 325,
+    "bed_size_y": 325,
+    "deretraction_speed": 30,
+    "end_gcode": ";PRINT_END\nG90 ;Absolute positionning\nM83 ; extruder relative mode\nG1 X10 Y{print_bed_max[1]*0.8} Z{min(max_layer_z+50, printable_height)} E-5 F{travel_speed*60} ; Move print head up\nM106 S0 ;Turn-off fan\nM104 S0 ;Turn-off hotend\nM140 S0 ;Turn-off bed\nM84 X Y E ;Disable all steppers but Z",
+    "machine_max_jerk_e": 5,
+    "machine_max_jerk_x": 8,
+    "machine_max_jerk_y": 8,
+    "machine_max_jerk_z": 0.4,
+    "machine_max_speed_e": 60,
+    "machine_max_speed_z": 10,
+    "max_print_height": 400,
+    "printer_model": "Elegoo Neptune 3 Plus",
+    "retract_before_wipe": 85,
+    "retract_lift_below": 399,
+    "retraction_speed": 30,
+    "start_gcode": ";;===== date: 20240520 =====================\nM400 ; wait for buffer to clear\n;Elegoo Neptune 3 Plus\n;initial_filament:{filament_type[initial_extruder]}\n;curr_bed_type={curr_bed_type}\nM220 S100 ;Set the feed speed to 100%\nM221 S100 ;Set the flow rate to 100%\nM104 S140\nM190 S{bed_temperature_initial_layer_single}\nG90\nG28 ;home\n;G29 ; run abl mesh\nM420 S1 ; load mesh\nG1 Z10 F300\nG1 X{print_bed_max[0]*0.5-50} Y0.5 F6000\nG1 Z0.4 F300\nM109 S{nozzle_temperature_initial_layer}\nG92 E0 ;Reset Extruder\nG1 X{print_bed_max[0]*0.5+50} E30 F400 ;Draw the first line\nG1 Z0.6 F120.0 ;Move to side a little\nG1 X{print_bed_max[0]*0.5+47} F3000\nG92 E0 ;Reset Extruder\n;LAYER_COUNT:{total_layer_count}\n;LAYER:0\n",
+    "thumbnails": "200x200/COLPIC, 160x160/COLPIC, 160x160/PNG",
+    "toolchange_gcode": "M600"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo Neptune 3 Plus (common)"
+}

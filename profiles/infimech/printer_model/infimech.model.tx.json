@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "infimech.model.tx",
+  "type": "printer_model",
+  "name": "InfiMech TX",
+  "origin": "system",
+  "metadata": {
+    "vendor": "InfiMech",
+    "model": "InfiMech TX",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/tx.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile InfiMech 2.4.0.7: InfiMech TX"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "seckit.filament.generic_pa_seckit",
+  "type": "filament",
+  "name": "Generic PA",
+  "inherits": "seckit.filament.fdm_filament_pa",
+  "origin": "system",
+  "compatible": "has_tag('vendor:seckit')",
+  "settings": {
+    "bed_temperature": 80,
+    "bed_temperature_initial_layer": 80,
+    "filament_density": 1.24,
+    "nozzle_temperature": 270,
+    "nozzle_temperature_initial_layer": 270,
+    "nozzle_temperature_range_high": 280,
+    "overhang_fan_speed": 50,
+    "pressure_advance": 0.045
+  },
+  "overrides": {
+    "z_hop": 0
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile SecKit 2.4.0.4: Generic PA @SecKit"
+}

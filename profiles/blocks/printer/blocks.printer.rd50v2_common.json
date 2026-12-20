@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "blocks.printer.rd50v2_common",
+  "type": "printer",
+  "name": "BLOCKS RD50 V2 (common)",
+  "inherits": "blocks.printer.fdm_klipper_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_size_x": 500,
+    "bed_size_y": 500,
+    "deretraction_speed": 80,
+    "max_print_height": 500,
+    "printer_model": "BLOCKS RD50 V2",
+    "retraction_length": 1.2
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Blocks 2.4.0.15: BLOCKS RD50 V2 (common)"
+}

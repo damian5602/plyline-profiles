@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.qidi_tpu_95a_hf_qidi_q2_0_4_nozzle",
+  "type": "filament",
+  "name": "QIDI TPU 95A-HF @Qidi Q2 0.4 nozzle",
+  "inherits": "qidi.filament.qidi_tpu_95a_hf_q2_series",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.q2')",
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: QIDI TPU 95A-HF @Qidi Q2 0.4 nozzle"
+}

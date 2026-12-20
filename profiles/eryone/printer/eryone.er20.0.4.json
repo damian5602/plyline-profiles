@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "eryone.er20.0.4",
+  "type": "printer",
+  "name": "Eryone ER20 0.4 nozzle",
+  "inherits": "eryone.printer.er20_common",
+  "origin": "system",
+  "tags": [
+    "vendor:eryone",
+    "model:eryone.er20",
+    "nozzle:0.4"
+  ],
+  "printer_model": "eryone.model.er20",
+  "source": "OrcaSlicer 2.5.0 vendor profile Eryone 2.4.0.7: Eryone ER20 0.4 nozzle"
+}

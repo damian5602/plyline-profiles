@@ -1,0 +1,6 @@
+{
+  "vendor": "tronxy",
+  "version": "2.2.0",
+  "name": "Tronxy",
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"Tronxy\" 2.4.0.2 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 1 printers (1 models), 0 filaments, 6 processes."
+}

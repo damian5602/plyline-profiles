@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "twotrees.filament.generic_tpu_95a_twotrees_sk1",
+  "type": "filament",
+  "name": "Generic TPU 95A @TwoTrees SK1",
+  "inherits": "twotrees.filament.fdm_filament_tpu",
+  "origin": "system",
+  "compatible": "has_tag('model:twotrees.sk1')",
+  "settings": {
+    "fan_cooling_layer_time": 60,
+    "fan_max_speed": 100,
+    "fan_min_speed": 35,
+    "filament_minimal_purge_on_wipe_tower": 15,
+    "full_fan_speed_layer": 0,
+    "nozzle_temperature": 235,
+    "nozzle_temperature_initial_layer": 235,
+    "reduce_fan_stop_start_freq": false,
+    "slow_down_layer_time": 5,
+    "slow_down_min_speed": 10
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile TwoTrees 2.4.0.5: Generic TPU 95A @TwoTrees SK1"
+}

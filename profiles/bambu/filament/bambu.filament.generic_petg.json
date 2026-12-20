@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.generic_petg",
+  "type": "filament",
+  "name": "Generic PETG",
+  "inherits": "bambu.filament.generic_petg_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.p1s') || has_tag('model:bambu.x1') || has_tag('model:bambu.x1carbon') || has_tag('model:bambu.x1e')",
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Generic PETG"
+}

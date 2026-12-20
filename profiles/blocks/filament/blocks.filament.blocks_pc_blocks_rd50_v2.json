@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "blocks.filament.blocks_pc_blocks_rd50_v2",
+  "type": "filament",
+  "name": "Blocks PC",
+  "inherits": "blocks.filament.blocks_pc_base",
+  "origin": "system",
+  "compatible": "has_tag('model:blocks.rd50v2') || has_tag('model:blocks.rf50')",
+  "source": "OrcaSlicer 2.5.0 vendor profile Blocks 2.4.0.15: Blocks PC @Blocks_RD50_V2"
+}

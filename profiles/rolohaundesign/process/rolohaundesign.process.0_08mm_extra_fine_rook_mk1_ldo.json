@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "rolohaundesign.process.0_08mm_extra_fine_rook_mk1_ldo",
+  "type": "process",
+  "name": "0.08mm Extra Fine",
+  "inherits": "rolohaundesign.process.fdm_process_rook_mk1_ldo_common",
+  "origin": "system",
+  "compatible": "has_tag('model:rolohaundesign.rookmk1ldo') && (has_tag('nozzle:0.2') || has_tag('nozzle:0.4') || has_tag('nozzle:0.6'))",
+  "settings": {
+    "bottom_shell_layers": 7,
+    "layer_height": 0.08,
+    "support_bottom_z_distance": 0.08,
+    "support_top_z_distance": 0.08,
+    "top_shell_layers": 9
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile RolohaunDesign 2.4.0.3: 0.08mm Extra Fine @Rook MK1 LDO"
+}

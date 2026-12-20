@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "eryone.process.0_20mm_standard_eryone_er20",
+  "type": "process",
+  "name": "0.20mm Standard",
+  "inherits": "eryone.process.fdm_process_er20_0_20",
+  "origin": "system",
+  "compatible": "has_tag('model:eryone.er20') && has_tag('nozzle:0.4')",
+  "settings": {
+    "notes": ""
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Eryone 2.4.0.7: 0.20mm Standard @Eryone ER20"
+}

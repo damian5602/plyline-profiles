@@ -1,0 +1,6 @@
+{
+  "vendor": "generic",
+  "version": "1.0.0",
+  "name": "Generic",
+  "changelog": "Common base presets, generic PLA, PETG, ABS, ASA and TPU, processes 0.12–0.28 mm."
+}

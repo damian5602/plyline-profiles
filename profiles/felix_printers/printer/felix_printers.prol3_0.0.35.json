@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "felix_printers.prol3_0.0.35",
+  "type": "printer",
+  "name": "FELIX Pro L 3.0 0.35mm nozzle",
+  "inherits": "felix_printers.printer.prol3_0_common",
+  "origin": "system",
+  "tags": [
+    "vendor:felix_printers",
+    "model:felix_printers.prol3_0",
+    "nozzle:0.35"
+  ],
+  "printer_model": "felix_printers.model.prol3_0",
+  "settings": {
+    "min_layer_height": 0.05,
+    "nozzle_diameter": 0.35
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FELIX Printers 1.0.0.0: FELIX Pro L 3.0 0.35mm nozzle"
+}

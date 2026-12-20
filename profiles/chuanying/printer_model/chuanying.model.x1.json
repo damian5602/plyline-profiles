@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "chuanying.model.x1",
+  "type": "printer_model",
+  "name": "Chuanying X1",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Chuanying",
+    "model": "Chuanying X1",
+    "nozzles": [
+      0.25,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/x1.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Chuanying 2.4.0.6: Chuanying X1"
+}

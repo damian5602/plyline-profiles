@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "prusa.filament.prusament_rpla_base",
+  "type": "filament",
+  "name": "Prusament rPLA @base",
+  "inherits": "prusa.filament.fdm_filament_pla",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_vendor": "Prusa Polymers"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Prusament rPLA @base"
+}

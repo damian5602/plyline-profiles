@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "prusa.filament.generic_pa_cf_prusa_mk3_5",
+  "type": "filament",
+  "name": "Generic PA-CF @Prusa MK3.5",
+  "inherits": "prusa.filament.fdm_filament_pa",
+  "origin": "system",
+  "compatible": "has_tag('model:prusa.mk3_5')",
+  "settings": {
+    "filament_flow_ratio": 1,
+    "filament_max_volumetric_speed": 6.5,
+    "filament_type": "PA-CF",
+    "nozzle_temperature": 280,
+    "nozzle_temperature_initial_layer": 280,
+    "pressure_advance": 0.05
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Generic PA-CF @Prusa MK3.5"
+}

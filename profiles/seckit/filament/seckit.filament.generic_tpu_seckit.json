@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "seckit.filament.generic_tpu_seckit",
+  "type": "filament",
+  "name": "Generic TPU",
+  "inherits": "seckit.filament.fdm_filament_tpu",
+  "origin": "system",
+  "compatible": "has_tag('vendor:seckit')",
+  "settings": {
+    "filament_max_volumetric_speed": 5,
+    "nozzle_temperature": 220,
+    "nozzle_temperature_initial_layer": 220,
+    "pressure_advance": 0.1
+  },
+  "overrides": {
+    "z_hop": 0
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile SecKit 2.4.0.4: Generic TPU @SecKit"
+}

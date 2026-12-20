@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "prusa.filament.generic_pa_prusa_miniis",
+  "type": "filament",
+  "name": "Generic PA @Prusa MINIIS",
+  "inherits": "prusa.filament.generic_pa_prusa_base",
+  "origin": "system",
+  "compatible": "has_tag('model:prusa.miniis')",
+  "settings": {
+    "filament_flow_ratio": 1,
+    "nozzle_temperature": 280,
+    "nozzle_temperature_initial_layer": 280,
+    "pressure_advance": 0.19
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Generic PA @Prusa MINIIS"
+}

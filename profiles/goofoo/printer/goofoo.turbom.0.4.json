@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "goofoo.turbom.0.4",
+  "type": "printer",
+  "name": "Goofoo TurboM 0.4 nozzle",
+  "inherits": "goofoo.printer.fdm_klipper_common",
+  "origin": "system",
+  "tags": [
+    "vendor:goofoo",
+    "model:goofoo.turbom",
+    "nozzle:0.4"
+  ],
+  "printer_model": "goofoo.model.turbom",
+  "settings": {
+    "bed_size_x": 230,
+    "bed_size_y": 200,
+    "end_gcode": "M104 S0 ; turn off temperature\nM140 S0 ; turn off heatbed\nG92 E0.0 ; reset extruder distance position；\nG1 E-1 F2100 ; retract\nG28 X Y; home X Y axis\n;M84    ; disable motors\nM107 ; turn off fan\n;SET_VELOCITY_LIMIT ACCEL_TO_DECEL=4000",
+    "extruder_clearance_height_to_lid": 350,
+    "extruder_clearance_height_to_rod": 60,
+    "extruder_clearance_radius": 50,
+    "machine_max_speed_x": 500,
+    "machine_max_speed_y": 500,
+    "machine_max_speed_z": 12,
+    "max_print_height": 200,
+    "nozzle_type": "brass",
+    "printer_model": "Goofoo TurboM",
+    "start_gcode": "M107 ; Turn off the fan\nG21  ; set units to millimeters\nG90  ; use absolute coordinates\nM83  ; use relative distances for extrusion\n\n\nM140 S{first_layer_bed_temperature}  ; set bed temp\nM190 S{first_layer_bed_temperature}  ; wait for bed temp\n\nG28   ;home\n\nG1 X2 Y10 F3000;\n\nM104 S{first_layer_temperature}      ; set extruder temp\nM140 S{first_layer_bed_temperature}  ; set bed temp\nM109 S{first_layer_temperature}      ; wait for extruder temp\nM190 S{first_layer_bed_temperature}  ; wait for bed temp\n\nG1 Z0.28 F240\n\nG92 E0\n\nG1 Y140 E10 F1500 ; prime the nozzle\n\nG1 X2.3 F5000\nG92 E0\n\nG1 Y10 E10 F1200 ; prime the nozzle\n;G0 Z2.0 F600;\nG92 E0.0 ; reset extruder distance position；\nM82\n;SET_PRESSURE_ADVANCE ADVANCE=0.05\n;SET_VELOCITY_LIMIT ACCEL_TO_DECEL=10000\n",
+    "z_hop": 0
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Goofoo 2.4.0.1: Goofoo TurboM 0.4 nozzle"
+}

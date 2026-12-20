@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "bambu.model.h2s",
+  "type": "printer_model",
+  "name": "Bambu Lab H2S",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Bambu Lab",
+    "model": "Bambu Lab H2S",
+    "nozzles": [
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/h2s.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu Lab H2S"
+}

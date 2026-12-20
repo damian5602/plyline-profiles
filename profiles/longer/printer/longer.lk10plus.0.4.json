@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "longer.lk10plus.0.4",
+  "type": "printer",
+  "name": "LONGER LK10 Plus (0.4 nozzle)",
+  "inherits": "longer.printer.lk10plus_common",
+  "origin": "system",
+  "tags": [
+    "vendor:longer",
+    "model:longer.lk10plus",
+    "nozzle:0.4"
+  ],
+  "printer_model": "longer.model.lk10plus",
+  "settings": {
+    "nozzle_diameter": 0.4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile LONGER 2.4.0.5: LONGER LK10 Plus (0.4 nozzle)"
+}

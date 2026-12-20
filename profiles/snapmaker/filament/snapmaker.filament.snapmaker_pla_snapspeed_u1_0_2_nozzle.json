@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_pla_snapspeed_u1_0_2_nozzle",
+  "type": "filament",
+  "name": "Snapmaker PLA SnapSpeed",
+  "inherits": "snapmaker.filament.snapmaker_pla_snapspeed_u1_base2",
+  "origin": "system",
+  "compatible": "has_tag('printer:snapmaker.u1.0.2')",
+  "settings": {
+    "bed_temperature": 65,
+    "bed_temperature_initial_layer": 65,
+    "filament_flow_ratio": 1.01,
+    "filament_max_volumetric_speed": 2,
+    "filament_multitool_ramming_flow": 30,
+    "pressure_advance": 0,
+    "textured_plate_temp": 65,
+    "textured_plate_temp_initial_layer": 65
+  },
+  "overrides": {
+    "deretraction_speed": 30,
+    "retract_length_toolchange": 5,
+    "retraction_speed": 30,
+    "z_hop_types": "slope"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker PLA SnapSpeed @U1 0.2 nozzle"
+}

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "qidi.process.0_20mm_steady_x_smart_5",
+  "type": "process",
+  "name": "0.20mm Steady",
+  "inherits": "qidi.process.fdm_process_n_common",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.x_smart5')",
+  "settings": {
+    "bridge_flow": 1,
+    "default_acceleration": 3500,
+    "elephant_foot_compensation": 0.075,
+    "gap_fill_speed": 150,
+    "initial_layer_travel_acceleration": 5000,
+    "inner_wall_acceleration": 0,
+    "outer_wall_acceleration": 3500,
+    "outer_wall_speed": 150,
+    "overhang_2_4_speed": 30,
+    "overhang_3_4_speed": 10,
+    "small_perimeter_speed": 75,
+    "sparse_infill_speed": 150,
+    "top_color_penetration_layers": 5,
+    "top_shell_layers": 5,
+    "top_shell_thickness": 1,
+    "top_surface_speed": 150,
+    "travel_acceleration": 4000
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: 0.20mm Steady @X-Smart 5"
+}

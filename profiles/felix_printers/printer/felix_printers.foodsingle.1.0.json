@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "felix_printers.foodsingle.1.0",
+  "type": "printer",
+  "name": "FELIX Food Single 1.00mm nozzle",
+  "inherits": "felix_printers.printer.foodsingle_common",
+  "origin": "system",
+  "tags": [
+    "vendor:felix_printers",
+    "model:felix_printers.foodsingle",
+    "nozzle:1.0"
+  ],
+  "printer_model": "felix_printers.model.foodsingle",
+  "settings": {
+    "max_layer_height": 0.75,
+    "min_layer_height": 0.5,
+    "nozzle_diameter": 1
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FELIX Printers 1.0.0.0: FELIX Food Single 1.00mm nozzle"
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "tiertime.model.up300hs",
+  "type": "printer_model",
+  "name": "Tiertime UP300 HS",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Tiertime",
+    "model": "Tiertime UP300 HS",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/up300hs.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Tiertime 2.4.0.5: Tiertime UP300 HS"
+}

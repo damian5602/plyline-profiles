@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "colido.process.0_12mm_fine_colido_160_v2",
+  "type": "process",
+  "name": "0.12mm Fine",
+  "inherits": "colido.process.fdm_process_colido160v2_common",
+  "origin": "system",
+  "compatible": "has_tag('model:colido.160v2')",
+  "settings": {
+    "bottom_shell_layers": 5,
+    "layer_height": 0.12,
+    "top_shell_layers": 6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile CoLiDo 2.4.0.7: 0.12mm Fine @CoLiDo 160 V2"
+}

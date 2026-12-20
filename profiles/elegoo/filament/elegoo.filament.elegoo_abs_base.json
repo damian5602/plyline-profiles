@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "elegoo.filament.elegoo_abs_base",
+  "type": "filament",
+  "name": "Elegoo ABS @base",
+  "inherits": "elegoo.filament.fdm_filament_abs",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "fan_cooling_layer_time": 35,
+    "filament_density": 1.1,
+    "filament_end_gcode": "; filament end gcode \n",
+    "filament_flow_ratio": 0.98,
+    "filament_start_gcode": "; Filament start gcode\n",
+    "filament_vendor": "Elegoo",
+    "temperature_vitrification": 100
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo ABS @base"
+}

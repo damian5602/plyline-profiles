@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "tiertime.up400pro.0.4",
+  "type": "printer",
+  "name": "Tiertime UP400 Pro 0.4 nozzle",
+  "inherits": "tiertime.printer.up400pro_common",
+  "origin": "system",
+  "tags": [
+    "vendor:tiertime",
+    "model:tiertime.up400pro",
+    "nozzle:0.4"
+  ],
+  "printer_model": "tiertime.model.up400pro",
+  "settings": {
+    "nozzle_diameter": 0.4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Tiertime 2.4.0.5: Tiertime UP400 Pro 0.4 nozzle"
+}

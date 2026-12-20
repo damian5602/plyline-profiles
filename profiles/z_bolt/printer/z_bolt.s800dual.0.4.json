@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "z_bolt.s800dual.0.4",
+  "type": "printer",
+  "name": "Z-Bolt S800 Dual 0.4 nozzle",
+  "inherits": "z_bolt.printer.s800dual_common",
+  "origin": "system",
+  "tags": [
+    "vendor:z_bolt",
+    "model:z_bolt.s800dual",
+    "nozzle:0.4"
+  ],
+  "printer_model": "z_bolt.model.s800dual",
+  "settings": {
+    "max_layer_height": 0.28,
+    "retraction_length": 0.6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Z-Bolt 2.4.0.4: Z-Bolt S800 Dual 0.4 nozzle"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "seckit.filament.generic_abs_seckit",
+  "type": "filament",
+  "name": "Generic ABS @SecKit",
+  "inherits": "seckit.filament.fdm_filament_abs",
+  "origin": "system",
+  "compatible": "has_tag('vendor:seckit')",
+  "settings": {
+    "bed_temperature_initial_layer": 108,
+    "disable_fan_first_layers": 2,
+    "fan_cooling_layer_time": 10,
+    "fan_max_speed": 30,
+    "filament_flow_ratio": 0.98,
+    "filament_max_volumetric_speed": 18,
+    "nozzle_temperature": 243,
+    "nozzle_temperature_initial_layer": 248,
+    "overhang_fan_speed": 30,
+    "pressure_advance": 0.03
+  },
+  "overrides": {
+    "z_hop": 0
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile SecKit 2.4.0.4: Generic ABS @SecKit"
+}

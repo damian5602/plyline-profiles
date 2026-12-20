@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "wondermaker.printer.zrultra_common",
+  "type": "printer",
+  "name": "WonderMaker ZR Ultra (common)",
+  "inherits": "wondermaker.printer.fdm_ultra_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "printer_model": "WonderMaker ZR Ultra"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile WonderMaker 2.4.0.5: WonderMaker ZR Ultra (common)"
+}

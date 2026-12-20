@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "creality.cr_10se.0.6",
+  "type": "printer",
+  "name": "Creality CR-10 SE 0.6 nozzle",
+  "inherits": "creality.printer.cr_10se_common",
+  "origin": "system",
+  "tags": [
+    "vendor:creality",
+    "model:creality.cr_10se",
+    "nozzle:0.6"
+  ],
+  "printer_model": "creality.model.cr_10se",
+  "settings": {
+    "max_layer_height": 0.48,
+    "min_layer_height": 0.12,
+    "nozzle_diameter": 0.6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: Creality CR-10 SE 0.6 nozzle"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "anker.filament.generic_tpu_anker_base",
+  "type": "filament",
+  "name": "Generic TPU @Anker base",
+  "inherits": "anker.filament.fdm_filament_tpu",
+  "instantiable": false,
+  "origin": "system",
+  "overrides": {
+    "deretraction_speed": 50,
+    "retract_before_wipe": 70,
+    "retract_on_layer_change": true,
+    "retraction_speed": 90,
+    "wipe": true
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Anker 2.4.0.7: Generic TPU @Anker base"
+}

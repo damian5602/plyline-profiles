@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.polylite_asa_bbl_a1_0_2_nozzle",
+  "type": "filament",
+  "name": "PolyLite ASA @BBL A1 0.2 nozzle",
+  "inherits": "bambu.filament.polylite_asa_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.a1') && has_tag('nozzle:0.2')",
+  "settings": {
+    "filament_max_volumetric_speed": 2
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: PolyLite ASA @BBL A1 0.2 nozzle"
+}

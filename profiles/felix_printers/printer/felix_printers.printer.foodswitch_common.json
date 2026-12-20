@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "felix_printers.printer.foodswitch_common",
+  "type": "printer",
+  "name": "FELIX Food Switch (common)",
+  "inherits": "felix_printers.printer.fdm_felix_food_switch_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "extruder_count": 2,
+    "printer_model": "FELIX Food Switch"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FELIX Printers 1.0.0.0: FELIX Food Switch (common)"
+}

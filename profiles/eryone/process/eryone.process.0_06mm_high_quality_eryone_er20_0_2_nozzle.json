@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "eryone.process.0_06mm_high_quality_eryone_er20_0_2_nozzle",
+  "type": "process",
+  "name": "0.06mm High Quality",
+  "inherits": "eryone.process.fdm_process_er20_0_06_nozzle_0_2",
+  "origin": "system",
+  "compatible": "has_tag('model:eryone.er20') && has_tag('nozzle:0.2')",
+  "settings": {
+    "infill_combination_max_layer_height": 0.2
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Eryone 2.4.0.7: 0.06mm High Quality @Eryone ER20 0.2 nozzle"
+}

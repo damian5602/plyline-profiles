@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "creality.printer.cr_6se_common",
+  "type": "printer",
+  "name": "Creality CR-6 SE (common)",
+  "inherits": "creality.printer.fdm_creality_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_exclude_area": "-5x0",
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 225,
+    "bed_size_y": 235,
+    "extruder_count": 1,
+    "kinematics": "cartesian",
+    "machine_max_junction_deviation": 0.05,
+    "printer_model": "Creality CR-6 SE"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: Creality CR-6 SE (common)"
+}

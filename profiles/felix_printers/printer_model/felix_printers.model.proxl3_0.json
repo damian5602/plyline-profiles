@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "felix_printers.model.proxl3_0",
+  "type": "printer_model",
+  "name": "FELIX Pro XL 3.0",
+  "origin": "system",
+  "metadata": {
+    "vendor": "FELIX Printers",
+    "model": "FELIX Pro XL 3.0",
+    "nozzles": [
+      0.25,
+      0.35,
+      0.5,
+      0.7
+    ],
+    "cover": "cover/proxl3_0.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FELIX Printers 1.0.0.0: FELIX Pro XL 3.0"
+}

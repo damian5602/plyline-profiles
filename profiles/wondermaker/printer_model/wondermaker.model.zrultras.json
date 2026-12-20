@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "wondermaker.model.zrultras",
+  "type": "printer_model",
+  "name": "WonderMaker ZR Ultra S",
+  "origin": "system",
+  "metadata": {
+    "vendor": "WonderMaker",
+    "model": "WonderMaker ZR Ultra S",
+    "nozzles": [
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/zrultras.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile WonderMaker 2.4.0.5: WonderMaker ZR Ultra S"
+}

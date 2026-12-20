@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.sunlu_silk_pla_plus_base",
+  "type": "filament",
+  "name": "SUNLU Silk PLA+ @base",
+  "inherits": "bambu.filament.fdm_filament_pla",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_cost": 29.99,
+    "filament_density": 1.25,
+    "filament_flow_ratio": 0.98,
+    "filament_max_volumetric_speed": 12,
+    "filament_vendor": "SUNLU",
+    "nozzle_temperature": 230,
+    "nozzle_temperature_initial_layer": 230,
+    "supertack_plate_temp": 0,
+    "supertack_plate_temp_initial_layer": 0,
+    "temperature_vitrification": 54
+  },
+  "overrides": {
+    "long_retractions_when_cut": true,
+    "retraction_distances_when_cut": 18
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: SUNLU Silk PLA+ @base"
+}

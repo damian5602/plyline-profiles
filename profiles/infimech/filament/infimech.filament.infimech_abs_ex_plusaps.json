@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "infimech.filament.infimech_abs_ex_plusaps",
+  "type": "filament",
+  "name": "InfiMech ABS",
+  "inherits": "infimech.filament.fdm_filament_abs_ex_plusaps",
+  "origin": "system",
+  "compatible": "has_tag('model:infimech.ex_aps')",
+  "settings": {
+    "filament_flow_ratio": 0.95,
+    "filament_max_volumetric_speed": 15,
+    "pressure_advance": 0.034
+  },
+  "overrides": {
+    "retraction_length": 0.8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile InfiMech 2.4.0.7: InfiMech ABS @EX+APS"
+}

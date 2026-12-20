@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "lulzbot.filament.generic_abs_lulzbot_mini_1",
+  "type": "filament",
+  "name": "Generic ABS @Lulzbot Mini 1",
+  "inherits": "lulzbot.filament.fdm_filament_abs",
+  "origin": "system",
+  "compatible": "has_tag('model:lulzbot.mini1')",
+  "settings": {
+    "bed_temperature": 110,
+    "bed_temperature_initial_layer": 110,
+    "cool_plate_temp": 110,
+    "cool_plate_temp_initial_layer": 110,
+    "eng_plate_temp": 110,
+    "eng_plate_temp_initial_layer": 110,
+    "fan_max_speed": 60,
+    "fan_min_speed": 40,
+    "filament_density": 1.06,
+    "filament_diameter": 2.85,
+    "filament_max_volumetric_speed": 6,
+    "nozzle_temperature": 240,
+    "nozzle_temperature_initial_layer": 245,
+    "supertack_plate_temp": 110,
+    "supertack_plate_temp_initial_layer": 110,
+    "textured_cool_plate_temp": 110,
+    "textured_cool_plate_temp_initial_layer": 110,
+    "textured_plate_temp": 110,
+    "textured_plate_temp_initial_layer": 110
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Lulzbot 2.4.0.6: Generic ABS @Lulzbot Mini 1"
+}

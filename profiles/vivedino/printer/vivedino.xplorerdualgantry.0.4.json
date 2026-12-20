@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "vivedino.xplorerdualgantry.0.4",
+  "type": "printer",
+  "name": "Xplorer Dual Gantry 0.4 nozzle",
+  "inherits": "vivedino.printer.xplorerdualgantry_common",
+  "origin": "system",
+  "tags": [
+    "vendor:vivedino",
+    "model:vivedino.xplorerdualgantry",
+    "nozzle:0.4"
+  ],
+  "printer_model": "vivedino.model.xplorerdualgantry",
+  "settings": {
+    "max_layer_height": 0.32,
+    "min_layer_height": 0.04
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Vivedino 2.4.0.13: Xplorer Dual Gantry 0.4 nozzle"
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "voron.printer.0_1_common",
+  "type": "printer",
+  "name": "Voron 0.1 (common)",
+  "inherits": "voron.printer.fdm_klipper_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "auxiliary_fan": false,
+    "bed_size_x": 120,
+    "bed_size_y": 120,
+    "max_print_height": 120,
+    "nozzle_type": "undefine",
+    "printer_model": "Voron 0.1"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Voron 2.4.0.3: Voron 0.1 (common)"
+}

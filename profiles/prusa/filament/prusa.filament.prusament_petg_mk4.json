@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "prusa.filament.prusament_petg_mk4",
+  "type": "filament",
+  "name": "Prusament PETG @MK4",
+  "inherits": "prusa.filament.fdm_filament_pet",
+  "origin": "system",
+  "compatible": "has_tag('model:prusa.mk4') || has_tag('model:prusa.mk4mmu3') || has_tag('model:prusa.mk4mmu3hf')",
+  "settings": {
+    "fan_cooling_layer_time": 30,
+    "fan_max_speed": 90,
+    "fan_min_speed": 40,
+    "filament_cost": 29.99,
+    "filament_density": 1.27,
+    "filament_flow_ratio": 0.95,
+    "filament_max_volumetric_speed": 10,
+    "filament_ramming_parameters": "250 100 42.4 42.4 42.4 42.4 42.4 | 0.05 42.4 0.45 42.4 0.95 42.4 1.45 42.4 1.95 42.4 2.45 42.4 2.95 42.4 3.45 42.4 3.95 42.4 4.45 42.4 4.95 42.4",
+    "filament_start_gcode": "; filament start gcode\nM900 K{if nozzle_diameter[0]==0.4}0.035{elsif nozzle_diameter[0]==0.25}0.12{elsif nozzle_diameter[0]==0.3}0.09{elsif nozzle_diameter[0]==0.35}0.08{elsif nozzle_diameter[0]==0.6}0.04{elsif nozzle_diameter[0]==0.5}0.05{elsif nozzle_diameter[0]==0.8}0.02{else}0{endif} ; Filament gcode\n\n{if printer_notes=~/.*PRINTER_MODEL_MK4IS.*/}\nM572 S{if nozzle_diameter[0]==0.4}0.055{elsif nozzle_diameter[0]==0.5}0.042{elsif nozzle_diameter[0]==0.6}0.025{elsif nozzle_diameter[0]==0.8}0.018{elsif nozzle_diameter[0]==0.25}0.18{elsif nozzle_diameter[0]==0.3}0.1{else}0{endif} ; Filament gcode\n{endif}\n\nM142 S36 ; set heatbreak target temp",
+    "filament_vendor": "Prusa Polymers",
+    "overhang_fan_speed": 90,
+    "overhang_fan_threshold": "25%",
+    "reduce_fan_stop_start_freq": true,
+    "slow_down_layer_time": 8,
+    "slow_down_min_speed": 10
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Prusament PETG @MK4"
+}

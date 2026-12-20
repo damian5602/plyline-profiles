@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "flashforge.model.ad5x",
+  "type": "printer_model",
+  "name": "Flashforge AD5X",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Flashforge",
+    "model": "Flashforge AD5X",
+    "nozzles": [
+      0.25,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/ad5x.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: Flashforge AD5X"
+}

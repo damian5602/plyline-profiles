@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "eryone.filament.eryone_pp_0_2_nozzle",
+  "type": "filament",
+  "name": "Eryone PP @0.2 nozzle",
+  "inherits": "eryone.filament.eryone_standard_pla",
+  "origin": "system",
+  "compatible": "has_tag('model:eryone.thinkerx400') && has_tag('nozzle:0.2')",
+  "settings": {
+    "bed_temperature": 100,
+    "bed_temperature_initial_layer": 100,
+    "disable_fan_first_layers": 3,
+    "fan_cooling_layer_time": 30,
+    "fan_max_speed": 35,
+    "fan_min_speed": 20,
+    "filament_end_gcode": "; filament end gcode \nSET_FAN_SPEED FAN=filter_fan SPEED=0",
+    "filament_flow_ratio": 0.95,
+    "filament_max_volumetric_speed": 2,
+    "filament_notes": "Printing platform glue spraying",
+    "filament_start_gcode": "; filament start gcode\nSET_FAN_SPEED FAN=filter_fan SPEED=0",
+    "filament_type": "PP",
+    "nozzle_temperature": 230,
+    "nozzle_temperature_initial_layer": 235,
+    "nozzle_temperature_range_high": 270,
+    "nozzle_temperature_range_low": 225,
+    "overhang_fan_threshold": "25%",
+    "slow_down_layer_time": 10,
+    "support_material_interface_fan_speed": 60,
+    "temperature_vitrification": 160
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Eryone 2.4.0.7: Eryone PP @0.2 nozzle"
+}

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "creality.filament.fdm_filament_pp",
+  "type": "filament",
+  "name": "fdm_filament_pp",
+  "inherits": "creality.filament.fdm_filament_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_type": "PP"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: fdm_filament_pp"
+}

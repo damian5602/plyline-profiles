@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "sovol.zero.0.4hs",
+  "type": "printer",
+  "name": "Sovol Zero 0.4 Hardened Steel nozzle",
+  "inherits": "sovol.printer.zero_common",
+  "origin": "system",
+  "tags": [
+    "vendor:sovol",
+    "model:sovol.zero",
+    "nozzle:0.4",
+    "printer:sovol.zero.0.4hs"
+  ],
+  "printer_model": "sovol.model.zero",
+  "settings": {
+    "max_layer_height": 0.32,
+    "min_layer_height": 0.08,
+    "nozzle_diameter": 0.4,
+    "nozzle_type": "hardened_steel",
+    "retraction_length": 1.8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Sovol 2.4.0.10: Sovol Zero 0.4 Hardened Steel nozzle"
+}

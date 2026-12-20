@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.qidi_petg_rapido_qidi_q2_0_2_nozzle",
+  "type": "filament",
+  "name": "QIDI PETG Rapido @Qidi Q2 0.2 nozzle",
+  "inherits": "qidi.filament.qidi_petg_rapido_q2_series",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.q2') && has_tag('nozzle:0.2')",
+  "settings": {
+    "filament_max_volumetric_speed": 1
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: QIDI PETG Rapido @Qidi Q2 0.2 nozzle"
+}

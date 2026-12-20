@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "meltingplot.process.0_30mm_standard_0_6_nozzle_meltingplot_chx_350",
+  "type": "process",
+  "name": "0.30mm Standard 0.6 nozzle",
+  "inherits": "meltingplot.process.fdm_process_meltingplot_chx_small_nozzle",
+  "origin": "system",
+  "compatible": "has_tag('model:meltingplot.chx350') && has_tag('nozzle:0.6')",
+  "settings": {
+    "infill_line_width": 0.66,
+    "initial_layer_line_width": 0.72,
+    "inner_wall_line_width": 0.66,
+    "internal_solid_infill_line_width": 0.69,
+    "layer_height": 0.3,
+    "line_width": 0.72,
+    "outer_wall_line_width": 0.69,
+    "support_line_width": 0.66,
+    "top_surface_line_width": 0.66
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Meltingplot 2.4.0.2: 0.30mm Standard 0.6 nozzle @Meltingplot CHX 350"
+}

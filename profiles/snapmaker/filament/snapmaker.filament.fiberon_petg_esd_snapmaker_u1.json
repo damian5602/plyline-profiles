@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.fiberon_petg_esd_snapmaker_u1",
+  "type": "filament",
+  "name": "Fiberon PETG-ESD",
+  "inherits": "snapmaker.filament.fiberon_petg_esd_snapmaker_u1_base",
+  "origin": "system",
+  "compatible": "has_tag('printer:snapmaker.u1.0.4')",
+  "settings": {
+    "filament_minimal_purge_on_wipe_tower": 15,
+    "pressure_advance": 0.04,
+    "supertack_plate_temp": 70,
+    "supertack_plate_temp_initial_layer": 70
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Fiberon PETG-ESD @Snapmaker U1"
+}

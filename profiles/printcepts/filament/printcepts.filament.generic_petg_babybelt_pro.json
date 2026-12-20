@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "printcepts.filament.generic_petg_babybelt_pro",
+  "type": "filament",
+  "name": "Generic PETG @BabyBelt Pro",
+  "inherits": "printcepts.filament.fdm_filament_pet",
+  "origin": "system",
+  "compatible": "has_tag('vendor:printcepts')",
+  "settings": {
+    "cool_plate_temp": 80,
+    "cool_plate_temp_initial_layer": 80,
+    "fan_cooling_layer_time": 100,
+    "fan_max_speed": 60,
+    "fan_min_speed": 40,
+    "filament_cost": 25,
+    "filament_flow_ratio": 0.95,
+    "filament_max_volumetric_speed": 10,
+    "filament_start_gcode": "; Generic PETG @BabyBelt Pro — belt PETG, bed 80C",
+    "filament_vendor": "Generic",
+    "full_fan_speed_layer": 8,
+    "nozzle_temperature": 240,
+    "nozzle_temperature_initial_layer": 245,
+    "overhang_fan_speed": 80,
+    "overhang_fan_threshold": "25%",
+    "slow_down_layer_time": 4,
+    "slow_down_min_speed": 20
+  },
+  "overrides": {
+    "deretraction_speed": 40,
+    "retraction_length": 2,
+    "retraction_speed": 40
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Printcepts 1.0.0.4: Generic PETG @BabyBelt Pro"
+}

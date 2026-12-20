@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "flashforge.filament.flashforge_asa_basic_ff_g4_0_25_nozzle",
+  "type": "filament",
+  "name": "Flashforge ASA Basic @FF G4 0.25 nozzle",
+  "inherits": "flashforge.filament.flashforge_abs_ff_ad5m_0_25_nozzle",
+  "origin": "system",
+  "compatible": "has_tag('printer:flashforge.guider4.0.25')",
+  "settings": {
+    "bed_temperature": 100,
+    "bed_temperature_initial_layer": 100,
+    "complete_print_exhaust_fan_speed": 50,
+    "during_print_exhaust_fan_speed": 40,
+    "fan_max_speed": 20,
+    "filament_cost": 20,
+    "filament_flow_ratio": 0.98,
+    "filament_max_volumetric_speed": 12,
+    "filament_start_gcode": "; filament start gcode\n;right_extruder_material: ASA\n",
+    "filament_type": "ASA",
+    "pressure_advance": 0.04,
+    "slow_down_layer_time": 4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: Flashforge ASA Basic @FF G4 0.25 nozzle"
+}

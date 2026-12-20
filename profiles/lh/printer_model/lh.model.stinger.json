@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "lh.model.stinger",
+  "type": "printer_model",
+  "name": "LH Stinger",
+  "origin": "system",
+  "metadata": {
+    "vendor": "LH",
+    "model": "LH Stinger",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/stinger.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile LH 2.4.0.7: LH Stinger"
+}

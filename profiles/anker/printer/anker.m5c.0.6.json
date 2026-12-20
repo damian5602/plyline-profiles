@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "anker.m5c.0.6",
+  "type": "printer",
+  "name": "Anker M5C 0.6 nozzle",
+  "inherits": "anker.printer.m5c_common",
+  "origin": "system",
+  "tags": [
+    "vendor:anker",
+    "model:anker.m5c",
+    "nozzle:0.6"
+  ],
+  "printer_model": "anker.model.m5c",
+  "settings": {
+    "max_layer_height": 0.48,
+    "min_layer_height": 0.15,
+    "nozzle_diameter": 0.6,
+    "retraction_length": 0.8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Anker 2.4.0.7: Anker M5C 0.6 nozzle"
+}

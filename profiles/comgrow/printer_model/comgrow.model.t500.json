@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "comgrow.model.t500",
+  "type": "printer_model",
+  "name": "Comgrow T500",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Comgrow",
+    "model": "Comgrow T500",
+    "nozzles": [
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/t500.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Comgrow 2.4.0.6: Comgrow T500"
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "rh3d.process.0_10mm_standard_virtu_e3",
+  "type": "process",
+  "name": "0.10mm Standard",
+  "inherits": "rh3d.process.process_standard_virtu_e3",
+  "origin": "system",
+  "compatible": "has_tag('model:rh3d.virtue3') && (has_tag('nozzle:0.2') || has_tag('nozzle:0.3') || has_tag('nozzle:0.4'))",
+  "settings": {
+    "initial_layer_height": 0.15,
+    "layer_height": 0.1
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile RH3D 2.4.0.6: 0.10mm Standard @VIRTU E3"
+}

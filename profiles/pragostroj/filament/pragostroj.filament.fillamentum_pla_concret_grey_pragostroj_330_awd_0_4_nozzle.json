@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "pragostroj.filament.fillamentum_pla_concret_grey_pragostroj_330_awd_0_4_nozzle",
+  "type": "filament",
+  "name": "Fillamentum PLA Concret Grey",
+  "inherits": "pragostroj.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "has_tag('vendor:pragostroj')",
+  "settings": {
+    "filament_ramming_parameters": "120 100 6.6 6.8 7.2 7.6 7.9 8.2 8.7 9.4 9.9 10.0| 0.05 6.6 0.45 6.8 0.95 7.8 1.45 8.3 1.95 9.7 2.45 10 2.95 7.6 3.45 7.6 3.95 7.6 4.45 7.6 4.95 7.6",
+    "filament_vendor": "Fillamentum"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Pragostroj 1.0.1.1: Fillamentum PLA Concret Grey @Pragostroj 330 AWD 0.4 nozzle"
+}

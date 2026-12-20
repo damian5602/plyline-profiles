@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "z_bolt.model.s300dual",
+  "type": "printer_model",
+  "name": "Z-Bolt S300 Dual",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Z-Bolt",
+    "model": "Z-Bolt S300 Dual",
+    "nozzles": [
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/s300dual.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Z-Bolt 2.4.0.4: Z-Bolt S300 Dual"
+}

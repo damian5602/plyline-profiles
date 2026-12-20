@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.generic_hips_base",
+  "type": "filament",
+  "name": "Generic HIPS @base",
+  "inherits": "bambu.filament.fdm_filament_hips",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_is_support": true
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Generic HIPS @base"
+}

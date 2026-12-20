@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "volumic.sh65.0.4",
+  "type": "printer",
+  "name": "SH65 (0.4 nozzle)",
+  "inherits": "volumic.printer.fdm_volumic_common",
+  "origin": "system",
+  "tags": [
+    "vendor:volumic",
+    "model:volumic.sh65",
+    "nozzle:0.4"
+  ],
+  "printer_model": "volumic.model.sh65",
+  "settings": {
+    "auxiliary_fan": false,
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 650,
+    "bed_size_y": 300,
+    "deretraction_speed": 30,
+    "end_gcode": "G90\nG0 X1 Y419 F5000\nG0 X1 Y419 F5000\nM107\nG91\nT0\nG1 E-1\nM104 T0 S0\nG92 E0\nM140 S0\nM84\nM300",
+    "extruder_count": 1,
+    "machine_max_acceleration_x": 2000,
+    "machine_max_acceleration_y": 2000,
+    "machine_max_acceleration_z": 50,
+    "max_layer_height": 0.3,
+    "max_print_height": 300,
+    "min_layer_height": 0.025,
+    "nozzle_diameter": 0.4,
+    "printer_model": "SH65"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Volumic 2.4.0.5: SH65 (0.4 nozzle)"
+}

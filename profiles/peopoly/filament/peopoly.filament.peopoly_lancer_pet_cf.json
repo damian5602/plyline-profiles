@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "peopoly.filament.peopoly_lancer_pet_cf",
+  "type": "filament",
+  "name": "Peopoly Lancer PET-CF",
+  "inherits": "peopoly.filament.fdm_filament_abs",
+  "origin": "system",
+  "compatible": "has_tag('vendor:peopoly')",
+  "settings": {
+    "bed_temperature": 80,
+    "bed_temperature_initial_layer": 70,
+    "fan_max_speed": 40,
+    "filament_density": 1.3,
+    "filament_flow_ratio": 0.9,
+    "filament_max_volumetric_speed": 35,
+    "filament_type": "OTHER",
+    "filament_vendor": "Peopoly",
+    "nozzle_temperature": 300,
+    "nozzle_temperature_initial_layer": 280,
+    "overhang_fan_speed": 30,
+    "pressure_advance": 0.005,
+    "reduce_fan_stop_start_freq": false,
+    "slow_down_layer_time": 8
+  },
+  "overrides": {
+    "deretraction_speed": 60,
+    "retraction_length": 0.8,
+    "retraction_speed": 60,
+    "wipe": true,
+    "wipe_distance": 1
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Peopoly 2.4.0.4: Peopoly Lancer PET-CF"
+}

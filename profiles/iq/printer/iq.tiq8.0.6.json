@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "iq.tiq8.0.6",
+  "type": "printer",
+  "name": "iQ TiQ8 0.6 Nozzle",
+  "inherits": "iq.printer.tiq8_common",
+  "origin": "system",
+  "tags": [
+    "vendor:iq",
+    "model:iq.tiq8",
+    "nozzle:0.6"
+  ],
+  "printer_model": "iq.model.tiq8",
+  "settings": {
+    "max_layer_height": 0.6,
+    "nozzle_diameter": 0.6,
+    "printer_notes": "Machine file version 1.0 20251106",
+    "z_hop": 0.6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile iQ 2.4.0.5: iQ TiQ8 0.6 Nozzle"
+}

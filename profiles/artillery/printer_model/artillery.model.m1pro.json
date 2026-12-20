@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "artillery.model.m1pro",
+  "type": "printer_model",
+  "name": "Artillery M1 Pro",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Artillery",
+    "model": "Artillery M1 Pro",
+    "nozzles": [
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/m1pro.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Artillery 2.4.0.6: Artillery M1 Pro"
+}

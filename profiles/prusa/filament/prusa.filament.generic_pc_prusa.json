@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "prusa.filament.generic_pc_prusa",
+  "type": "filament",
+  "name": "Generic PC @Prusa",
+  "inherits": "prusa.filament.fdm_filament_pc",
+  "origin": "system",
+  "compatible": "has_tag('model:prusa.coreonemmu3') || has_tag('model:prusa.mini') || has_tag('model:prusa.mk3s') || has_tag('model:prusa.mk4') || has_tag('model:prusa.mk4mmu3') || has_tag('model:prusa.mk4mmu3hf')",
+  "settings": {
+    "bed_temperature": 100,
+    "bed_temperature_initial_layer": 100,
+    "complete_print_exhaust_fan_speed": 80,
+    "during_print_exhaust_fan_speed": 60,
+    "eng_plate_temp": 100,
+    "eng_plate_temp_initial_layer": 100,
+    "filament_abrasive": false,
+    "filament_end_gcode": "; filament end gcode \n",
+    "filament_max_volumetric_speed": 12,
+    "filament_multitool_ramming": false,
+    "filament_multitool_ramming_flow": 10,
+    "filament_multitool_ramming_volume": 10,
+    "idle_temperature": 0,
+    "nozzle_temperature_range_high": 280,
+    "required_nozzle_HRC": 0,
+    "supertack_plate_temp": 35,
+    "supertack_plate_temp_initial_layer": 35,
+    "temperature_vitrification": 140,
+    "textured_plate_temp": 45,
+    "textured_plate_temp_initial_layer": 45
+  },
+  "overrides": {
+    "long_retractions_when_cut": false,
+    "retraction_distances_when_cut": 18
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Generic PC @Prusa"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "volumic.exo42idre.0.4_991f1c",
+  "type": "printer",
+  "name": "EXO42 IDRE MIRROR MODE (0.4 nozzle)",
+  "inherits": "volumic.printer.exo42idre_common",
+  "origin": "system",
+  "tags": [
+    "vendor:volumic",
+    "model:volumic.exo42idre",
+    "nozzle:0.4",
+    "printer:volumic.exo42idre.0.4_991f1c"
+  ],
+  "printer_model": "volumic.model.exo42idre",
+  "settings": {
+    "bed_size_x": 189,
+    "start_gcode": "START_PRINT BED={first_layer_bed_temperature} EXTRUDER={first_layer_temperature[0]} EXTRUDER1={first_layer_temperature[0]} MIRROR=1"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Volumic 2.4.0.5: EXO42 IDRE MIRROR MODE (0.4 nozzle)"
+}

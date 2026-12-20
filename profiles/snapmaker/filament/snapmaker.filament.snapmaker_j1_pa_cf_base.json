@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_j1_pa_cf_base",
+  "type": "filament",
+  "name": "Snapmaker J1 PA-CF @base",
+  "inherits": "snapmaker.filament.fdm_filament_pa",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "fan_max_speed": 55,
+    "fan_min_speed": 29,
+    "filament_flow_ratio": 0.96,
+    "overhang_fan_speed": 55
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker J1 PA-CF @base"
+}

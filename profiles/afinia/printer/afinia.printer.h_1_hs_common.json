@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "afinia.printer.h_1_hs_common",
+  "type": "printer",
+  "name": "Afinia H+1(HS) (common)",
+  "inherits": "afinia.printer.fdm_afinia_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 207,
+    "bed_size_y": 255,
+    "extruder_count": 1,
+    "max_print_height": 230,
+    "printer_model": "Afinia H+1(HS)"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Afinia 2.4.0.6: Afinia H+1(HS) (common)"
+}

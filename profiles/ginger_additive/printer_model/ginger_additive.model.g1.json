@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "ginger_additive.model.g1",
+  "type": "printer_model",
+  "name": "Ginger G1",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Ginger Additive",
+    "model": "Ginger G1",
+    "nozzles": [
+      1.2,
+      3,
+      5,
+      8
+    ],
+    "cover": "cover/g1.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Ginger Additive 2.4.0.5: Ginger G1"
+}

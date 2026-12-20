@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "vivedino.model.xploreridex",
+  "type": "printer_model",
+  "name": "Xplorer IDEX",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Vivedino",
+    "model": "Xplorer IDEX",
+    "nozzles": [
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/xploreridex.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Vivedino 2.4.0.13: Xplorer IDEX"
+}

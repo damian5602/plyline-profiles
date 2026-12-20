@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "prusa.filament.generic_pc_hf_prusa_base",
+  "type": "filament",
+  "name": "Generic PC HF @Prusa base",
+  "inherits": "prusa.filament.fdm_filament_pc",
+  "instantiable": false,
+  "origin": "system",
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Generic PC HF @Prusa base"
+}

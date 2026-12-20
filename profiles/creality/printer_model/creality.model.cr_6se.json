@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "creality.model.cr_6se",
+  "type": "printer_model",
+  "name": "Creality CR-6 SE",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Creality",
+    "model": "Creality CR-6 SE",
+    "nozzles": [
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/cr_6se.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: Creality CR-6 SE"
+}

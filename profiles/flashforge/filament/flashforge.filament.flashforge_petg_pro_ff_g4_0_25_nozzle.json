@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "flashforge.filament.flashforge_petg_pro_ff_g4_0_25_nozzle",
+  "type": "filament",
+  "name": "Flashforge PETG Pro @FF G4 0.25 nozzle",
+  "inherits": "flashforge.filament.flashforge_petg_ff_ad5m_0_25_nozzle",
+  "origin": "system",
+  "compatible": "has_tag('printer:flashforge.guider4.0.25')",
+  "settings": {
+    "activate_air_filtration": true,
+    "additional_cooling_fan_speed": 40,
+    "bed_temperature": 80,
+    "bed_temperature_initial_layer": 80,
+    "complete_print_exhaust_fan_speed": 40,
+    "during_print_exhaust_fan_speed": 40,
+    "fan_max_speed": 100,
+    "filament_max_volumetric_speed": 12,
+    "pressure_advance": 0.045,
+    "slow_down_layer_time": 5,
+    "slow_down_min_speed": 20
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: Flashforge PETG Pro @FF G4 0.25 nozzle"
+}

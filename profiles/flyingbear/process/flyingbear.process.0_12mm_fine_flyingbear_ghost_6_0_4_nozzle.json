@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "flyingbear.process.0_12mm_fine_flyingbear_ghost_6_0_4_nozzle",
+  "type": "process",
+  "name": "0.12mm Fine",
+  "inherits": "flyingbear.process.fdm_process_ghost_6",
+  "origin": "system",
+  "compatible": "has_tag('model:flyingbear.ghost6')",
+  "settings": {
+    "bottom_shell_layers": 5,
+    "initial_layer_height": 0.12,
+    "layer_height": 0.12,
+    "top_shell_layers": 5
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FlyingBear 2.4.0.6: 0.12mm Fine @FlyingBear Ghost 6 0.4 nozzle"
+}

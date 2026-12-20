@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_support_g_bbl_a1",
+  "type": "filament",
+  "name": "Bambu Support G",
+  "inherits": "bambu.filament.bambu_support_g_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.a1')",
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu Support G @BBL A1"
+}

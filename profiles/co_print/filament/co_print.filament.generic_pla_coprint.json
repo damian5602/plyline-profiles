@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "co_print.filament.generic_pla_coprint",
+  "type": "filament",
+  "name": "Generic PLA @CoPrint",
+  "inherits": "co_print.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "has_tag('vendor:co_print')",
+  "settings": {
+    "filament_vendor": "Generic"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Co Print 2.4.0.4: Generic PLA @CoPrint"
+}

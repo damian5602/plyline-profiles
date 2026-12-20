@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.generic_pva_base",
+  "type": "filament",
+  "name": "Generic PVA @base",
+  "inherits": "bambu.filament.fdm_filament_pva",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_flow_ratio": 0.95,
+    "filament_max_volumetric_speed": 16,
+    "slow_down_layer_time": 7,
+    "slow_down_min_speed": 20
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Generic PVA @base"
+}

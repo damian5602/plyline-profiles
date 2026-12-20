@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "raise3d.model.pro3",
+  "type": "printer_model",
+  "name": "Raise3D Pro3",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Raise3D",
+    "model": "Raise3D Pro3",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/pro3.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Raise3D 2.4.0.3: Raise3D Pro3"
+}

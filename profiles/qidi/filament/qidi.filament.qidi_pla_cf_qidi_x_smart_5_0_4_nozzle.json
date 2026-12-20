@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.qidi_pla_cf_qidi_x_smart_5_0_4_nozzle",
+  "type": "filament",
+  "name": "QIDI PLA-CF @Qidi X-Smart 5 0.4 nozzle",
+  "inherits": "qidi.filament.qidi_pla_cf_x_smart_5_series",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.x_smart5')",
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: QIDI PLA-CF @Qidi X-Smart 5 0.4 nozzle"
+}

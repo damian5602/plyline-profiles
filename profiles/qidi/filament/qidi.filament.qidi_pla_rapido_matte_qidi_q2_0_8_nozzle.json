@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.qidi_pla_rapido_matte_qidi_q2_0_8_nozzle",
+  "type": "filament",
+  "name": "QIDI PLA Rapido Matte @Qidi Q2 0.8 nozzle",
+  "inherits": "qidi.filament.qidi_pla_rapido_matte_q2_series",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.q2') && has_tag('nozzle:0.8')",
+  "settings": {
+    "pressure_advance": 0.008
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: QIDI PLA Rapido Matte @Qidi Q2 0.8 nozzle"
+}

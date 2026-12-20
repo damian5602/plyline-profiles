@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "flyingbear.model.ghost7",
+  "type": "printer_model",
+  "name": "FlyingBear Ghost7",
+  "origin": "system",
+  "metadata": {
+    "vendor": "FlyingBear",
+    "model": "FlyingBear Ghost7",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/ghost7.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FlyingBear 2.4.0.6: FlyingBear Ghost7"
+}

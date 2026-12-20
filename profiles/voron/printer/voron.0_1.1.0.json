@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "voron.0_1.1.0",
+  "type": "printer",
+  "name": "Voron 0.1 1.0 nozzle",
+  "inherits": "voron.printer.0_1_common",
+  "origin": "system",
+  "tags": [
+    "vendor:voron",
+    "model:voron.0_1",
+    "nozzle:1.0"
+  ],
+  "printer_model": "voron.model.0_1",
+  "settings": {
+    "max_layer_height": 0.8,
+    "min_layer_height": 0.25,
+    "nozzle_diameter": 1
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Voron 2.4.0.3: Voron 0.1 1.0 nozzle"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "seckit.sk_tank.0.4",
+  "type": "printer",
+  "name": "SecKit SK-Tank 0.4 nozzle",
+  "inherits": "seckit.printer.fdm_klipper_common",
+  "origin": "system",
+  "tags": [
+    "vendor:seckit",
+    "model:seckit.sk_tank",
+    "nozzle:0.4"
+  ],
+  "printer_model": "seckit.model.sk_tank",
+  "settings": {
+    "bed_size_x": 350,
+    "bed_size_y": 350,
+    "max_print_height": 400,
+    "printer_model": "SecKit SK-Tank"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile SecKit 2.4.0.4: SecKit SK-Tank 0.4 nozzle"
+}

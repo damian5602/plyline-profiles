@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_pa_cf_base",
+  "type": "filament",
+  "name": "Snapmaker PA-CF @base",
+  "inherits": "snapmaker.filament.fdm_filament_pa",
+  "instantiable": false,
+  "origin": "system",
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker PA-CF @base"
+}

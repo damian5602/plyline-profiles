@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "volumic.filament.volumic_pc",
+  "type": "filament",
+  "name": "Volumic PC",
+  "inherits": "volumic.filament.fdm_filament_pc",
+  "origin": "system",
+  "compatible": "has_tag('model:volumic.exo42') || has_tag('model:volumic.exo42stage2') || has_tag('model:volumic.exo65') || has_tag('model:volumic.exo65stage2') || has_tag('model:volumic.sh65') || has_tag('model:volumic.sh65stage2') || has_tag('model:volumic.vs20mk2') || has_tag('model:volumic.vs30mk2') || has_tag('model:volumic.vs30mk3') || has_tag('model:volumic.vs30mk3stage2') || has_tag('model:volumic.vs30sc') || has_tag('model:volumic.vs30sc2') || has_tag('model:volumic.vs30sc2stage2') || has_tag('model:volumic.vs30ultra')",
+  "settings": {
+    "bed_temperature": 115,
+    "fan_max_speed": 0,
+    "fan_min_speed": 0,
+    "filament_flow_ratio": 1,
+    "filament_max_volumetric_speed": 22,
+    "nozzle_temperature": 270
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Volumic 2.4.0.5: Volumic PC"
+}

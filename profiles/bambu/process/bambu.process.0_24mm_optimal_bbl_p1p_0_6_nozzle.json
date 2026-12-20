@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "bambu.process.0_24mm_optimal_bbl_p1p_0_6_nozzle",
+  "type": "process",
+  "name": "0.24mm Optimal",
+  "inherits": "bambu.process.fdm_process_single_0_24_nozzle_0_6",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.p1p') && has_tag('nozzle:0.6')",
+  "settings": {
+    "default_acceleration": 10000,
+    "elephant_foot_compensation": 0.15,
+    "initial_layer_travel_acceleration": 6000,
+    "outer_wall_speed": 120,
+    "small_perimeter_speed": 60,
+    "sparse_infill_acceleration": 10000,
+    "support_interface_speed": 80,
+    "top_solid_infill_flow_ratio": 1,
+    "travel_acceleration": 10000
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: 0.24mm Optimal @BBL P1P 0.6 nozzle"
+}

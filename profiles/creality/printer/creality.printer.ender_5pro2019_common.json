@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "creality.printer.ender_5pro2019_common",
+  "type": "printer",
+  "name": "Creality Ender-5 Pro (2019) (common)",
+  "inherits": "creality.printer.fdm_creality_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 220,
+    "bed_size_y": 220,
+    "extruder_count": 1,
+    "machine_max_junction_deviation": 0.08,
+    "max_print_height": 300,
+    "printer_model": "Creality Ender-5 Pro (2019)"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: Creality Ender-5 Pro (2019) (common)"
+}

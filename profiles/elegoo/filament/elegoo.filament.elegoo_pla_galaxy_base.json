@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "elegoo.filament.elegoo_pla_galaxy_base",
+  "type": "filament",
+  "name": "Elegoo PLA Galaxy @base",
+  "inherits": "elegoo.filament.elegoo_pla_base",
+  "instantiable": false,
+  "origin": "system",
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo PLA Galaxy @base"
+}

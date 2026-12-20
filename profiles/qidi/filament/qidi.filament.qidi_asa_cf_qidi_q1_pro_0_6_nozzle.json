@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.qidi_asa_cf_qidi_q1_pro_0_6_nozzle",
+  "type": "filament",
+  "name": "QIDI ASA-CF @Qidi Q1 Pro 0.6 nozzle",
+  "inherits": "qidi.filament.qidi_asa_cf",
+  "origin": "system",
+  "compatible": "(has_tag('model:qidi.q1pro') || has_tag('model:qidi.x_plus4')) && has_tag('nozzle:0.6')",
+  "settings": {
+    "filament_max_volumetric_speed": 13,
+    "pressure_advance": 0.014
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: QIDI ASA-CF @Qidi Q1 Pro 0.6 nozzle"
+}

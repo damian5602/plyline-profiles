@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "ultimaker.process.0_20mm_draft_ultimaker_2",
+  "type": "process",
+  "name": "0.20mm Draft",
+  "inherits": "ultimaker.process.fdm_process_common",
+  "origin": "system",
+  "compatible": "has_tag('model:ultimaker.2') || has_tag('model:ultimaker.2extended') || has_tag('model:ultimaker.2_1ef4d9')",
+  "settings": {
+    "layer_height": 0.2
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile UltiMaker 2.4.0.6: 0.20mm Draft @UltiMaker 2"
+}

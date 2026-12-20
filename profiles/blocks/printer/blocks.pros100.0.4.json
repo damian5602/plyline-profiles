@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "blocks.pros100.0.4",
+  "type": "printer",
+  "name": "BLOCKS Pro S100 0.4 nozzle",
+  "inherits": "blocks.printer.pros100_common",
+  "origin": "system",
+  "tags": [
+    "vendor:blocks",
+    "model:blocks.pros100",
+    "nozzle:0.4"
+  ],
+  "printer_model": "blocks.model.pros100",
+  "settings": {
+    "max_layer_height": 0.3,
+    "min_layer_height": 0.1
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Blocks 2.4.0.15: BLOCKS Pro S100 0.4 nozzle"
+}

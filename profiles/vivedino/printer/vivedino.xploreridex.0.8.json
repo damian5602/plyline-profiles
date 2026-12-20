@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "vivedino.xploreridex.0.8",
+  "type": "printer",
+  "name": "Xplorer IDEX 0.8 nozzle",
+  "inherits": "vivedino.printer.xploreridex_common",
+  "origin": "system",
+  "tags": [
+    "vendor:vivedino",
+    "model:vivedino.xploreridex",
+    "nozzle:0.8"
+  ],
+  "printer_model": "vivedino.model.xploreridex",
+  "settings": {
+    "max_layer_height": 0.64,
+    "min_layer_height": 0.2,
+    "nozzle_diameter": 0.8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Vivedino 2.4.0.13: Xplorer IDEX 0.8 nozzle"
+}

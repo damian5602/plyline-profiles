@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.qidi_petg_gf_qidi_x_smart_5_0_4_nozzle",
+  "type": "filament",
+  "name": "QIDI PETG-GF @Qidi X-Smart 5 0.4 nozzle",
+  "inherits": "qidi.filament.qidi_petg_gf_x_smart_5_series",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.x_smart5')",
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: QIDI PETG-GF @Qidi X-Smart 5 0.4 nozzle"
+}

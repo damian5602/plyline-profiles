@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "colido.filament.generic_tpu_colido_x16",
+  "type": "filament",
+  "name": "Generic TPU",
+  "inherits": "colido.filament.fdm_filament_tpu",
+  "origin": "system",
+  "compatible": "has_tag('model:colido.160v2') || has_tag('model:colido.x16')",
+  "settings": {
+    "bed_temperature": 40,
+    "bed_temperature_initial_layer": 40,
+    "filament_density": 1.22,
+    "filament_max_volumetric_speed": 3.6,
+    "filament_start_gcode": "; filament start gcode\n",
+    "filament_vendor": "Generic",
+    "nozzle_temperature": 180,
+    "nozzle_temperature_initial_layer": 180,
+    "textured_plate_temp": 45,
+    "textured_plate_temp_initial_layer": 45
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile CoLiDo 2.4.0.7: Generic TPU @CoLiDo X16"
+}

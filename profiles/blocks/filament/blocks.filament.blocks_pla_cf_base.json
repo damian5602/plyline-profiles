@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "blocks.filament.blocks_pla_cf_base",
+  "type": "filament",
+  "name": "Blocks PLA-CF @base",
+  "inherits": "blocks.filament.fdm_filament_pla",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_flow_ratio": 0.95,
+    "filament_max_volumetric_speed": 20,
+    "filament_type": "PLA-CF",
+    "filament_vendor": "Blocks",
+    "slow_down_layer_time": 7
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Blocks 2.4.0.15: Blocks PLA-CF @base"
+}

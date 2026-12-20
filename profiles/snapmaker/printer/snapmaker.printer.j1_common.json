@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "snapmaker.printer.j1_common",
+  "type": "printer",
+  "name": "Snapmaker J1 (common)",
+  "inherits": "snapmaker.printer.fdm_idex",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "extruder_count": 2,
+    "printer_model": "Snapmaker J1"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker J1 (common)"
+}

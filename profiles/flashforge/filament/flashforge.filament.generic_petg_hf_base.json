@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "flashforge.filament.generic_petg_hf_base",
+  "type": "filament",
+  "name": "Generic PETG HF @base",
+  "inherits": "flashforge.filament.fdm_filament_pet",
+  "instantiable": false,
+  "origin": "system",
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: Generic PETG HF @base"
+}

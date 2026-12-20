@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "geeetech.model.thunder",
+  "type": "printer_model",
+  "name": "Geeetech Thunder",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Geeetech",
+    "model": "Geeetech Thunder",
+    "nozzles": [
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/thunder.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Geeetech 2.4.0.2: Geeetech Thunder"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "wondermaker.model.zr",
+  "type": "printer_model",
+  "name": "WonderMaker ZR",
+  "origin": "system",
+  "metadata": {
+    "vendor": "WonderMaker",
+    "model": "WonderMaker ZR",
+    "nozzles": [
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/zr.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile WonderMaker 2.4.0.5: WonderMaker ZR"
+}

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.fiberon_pps_gf20_snapmaker_u1",
+  "type": "filament",
+  "name": "Fiberon PPS-GF20",
+  "inherits": "snapmaker.filament.fiberon_pps_gf20_snapmaker_u1_base",
+  "origin": "system",
+  "compatible": "has_tag('printer:snapmaker.u1.0.4')",
+  "settings": {
+    "filament_minimal_purge_on_wipe_tower": 15
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Fiberon PPS-GF20 @Snapmaker U1"
+}

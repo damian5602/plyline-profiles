@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "ratrig.v_core4idex400copymode.0.6",
+  "type": "printer",
+  "name": "RatRig V-Core 4 IDEX 400 COPY MODE 0.6 nozzle",
+  "inherits": "ratrig.printer.v_core4idex400copymode_common",
+  "origin": "system",
+  "tags": [
+    "vendor:ratrig",
+    "model:ratrig.v_core4idex400copymode",
+    "nozzle:0.6"
+  ],
+  "printer_model": "ratrig.model.v_core4idex400copymode",
+  "settings": {
+    "nozzle_diameter": 0.6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Ratrig 2.4.0.7: RatRig V-Core 4 IDEX 400 COPY MODE 0.6 nozzle"
+}

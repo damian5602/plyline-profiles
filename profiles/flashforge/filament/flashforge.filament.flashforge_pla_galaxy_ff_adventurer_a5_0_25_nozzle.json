@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "flashforge.filament.flashforge_pla_galaxy_ff_adventurer_a5_0_25_nozzle",
+  "type": "filament",
+  "name": "Flashforge PLA Galaxy @FF Adventurer A5 0.25 nozzle",
+  "inherits": "flashforge.filament.flashforge_pla_ff_ad5m_0_25_nozzle",
+  "origin": "system",
+  "compatible": "has_tag('model:flashforge.adventurera5') && has_tag('nozzle:0.25')",
+  "settings": {
+    "bed_temperature": 60,
+    "bed_temperature_initial_layer": 60,
+    "cool_plate_temp": 40,
+    "cool_plate_temp_initial_layer": 40,
+    "eng_plate_temp_initial_layer": 60,
+    "textured_plate_temp_initial_layer": 60
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: Flashforge PLA Galaxy @FF Adventurer A5 0.25 nozzle"
+}

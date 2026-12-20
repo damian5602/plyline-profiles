@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_pla_tough_plus_bbl_x1c",
+  "type": "filament",
+  "name": "Bambu PLA Tough+ @BBL X1C",
+  "inherits": "bambu.filament.bambu_pla_tough_plus_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.p1s') || has_tag('model:bambu.x1carbon') || has_tag('model:bambu.x1e')",
+  "settings": {
+    "filament_adaptive_volumetric_speed": false,
+    "filament_cooling_before_tower": 0,
+    "filament_flush_temp": 0,
+    "filament_flush_volumetric_speed": 0,
+    "filament_max_volumetric_speed": 18,
+    "filament_pre_cooling_temperature": 0,
+    "filament_ramming_travel_time": 0,
+    "filament_ramming_volumetric_speed": -1,
+    "filament_start_gcode": "; filament start gcode\n{if  (bed_temperature[current_extruder] >55)||(bed_temperature_initial_layer[current_extruder] >55)}M106 P3 S200\n{elsif(bed_temperature[current_extruder] >50)||(bed_temperature_initial_layer[current_extruder] >50)}M106 P3 S150\n{elsif(bed_temperature[current_extruder] >45)||(bed_temperature_initial_layer[current_extruder] >45)}M106 P3 S50\n{endif}\nM142 P1 R35 S40\n{if activate_air_filtration[current_extruder] && support_air_filtration}\nM106 P3 S{during_print_exhaust_fan_speed_num[current_extruder]} \n{endif}",
+    "long_retractions_when_ec": false,
+    "retraction_distances_when_ec": 0,
+    "slow_down_min_speed": 20,
+    "volumetric_speed_coefficients": "0 0 0 0 0 0"
+  },
+  "overrides": {
+    "long_retractions_when_cut": true,
+    "retract_on_layer_change": true,
+    "retraction_distances_when_cut": 18,
+    "wipe": true
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu PLA Tough+ @BBL X1C"
+}

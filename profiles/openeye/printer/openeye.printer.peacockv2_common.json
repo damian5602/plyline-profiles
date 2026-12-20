@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "openeye.printer.peacockv2_common",
+  "type": "printer",
+  "name": "OpenEYE Peacock V2 (common)",
+  "inherits": "openeye.printer.fdm_openeye_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "adaptive_bed_mesh_margin": 10,
+    "bed_exclude_area": "-1.5x-7",
+    "bed_mesh_max": "211x211",
+    "bed_mesh_min": "1.5x7",
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 233.5,
+    "bed_size_y": 228,
+    "extruder_count": 1,
+    "machine_load_filament_time": 30,
+    "machine_unload_filament_time": 30,
+    "max_print_height": 200,
+    "printer_model": "OpenEYE Peacock V2"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile OpenEYE 2.4.0.4: OpenEYE Peacock V2 (common)"
+}

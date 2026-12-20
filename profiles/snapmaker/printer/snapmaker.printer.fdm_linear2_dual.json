@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "snapmaker.printer.fdm_linear2_dual",
+  "type": "printer",
+  "name": "fdm_linear2_dual",
+  "inherits": "snapmaker.printer.fdm_linear2",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "deretraction_speed": 35,
+    "extruder_clearance_height_to_lid": 285,
+    "extruder_clearance_height_to_rod": 60,
+    "extruder_offset": [
+      "0x0",
+      "0x0"
+    ],
+    "retract_length_toolchange": 18,
+    "retraction_speed": 35
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: fdm_linear2_dual"
+}

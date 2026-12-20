@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "blocks.filament.blocks_asa_base",
+  "type": "filament",
+  "name": "Blocks ASA @base",
+  "inherits": "blocks.filament.fdm_filament_asa",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "additional_cooling_fan_speed": 0,
+    "complete_print_exhaust_fan_speed": 100,
+    "disable_fan_first_layers": 4,
+    "during_print_exhaust_fan_speed": 100,
+    "enable_overhang_bridge_fan": true,
+    "fan_cooling_layer_time": 30,
+    "fan_max_speed": 100,
+    "filament_flow_ratio": 0.95,
+    "filament_max_volumetric_speed": 18,
+    "filament_shrink": 99.5,
+    "filament_vendor": "Blocks",
+    "nozzle_temperature_range_low": 230,
+    "overhang_fan_speed": 100,
+    "slow_down_layer_time": 10,
+    "slow_down_min_speed": 30
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Blocks 2.4.0.15: Blocks ASA @base"
+}

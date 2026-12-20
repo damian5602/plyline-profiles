@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.qidi_wood_rapido",
+  "type": "filament",
+  "name": "QIDI WOOD Rapido",
+  "inherits": "qidi.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.x_cfpro') || has_tag('model:qidi.x_max') || has_tag('model:qidi.x_max3') || has_tag('model:qidi.x_plus') || has_tag('model:qidi.x_plus3') || has_tag('model:qidi.x_smart3')",
+  "settings": {
+    "additional_cooling_fan_speed": 100,
+    "filament_flow_ratio": 0.95,
+    "filament_max_volumetric_speed": 16,
+    "pressure_advance": 0.03,
+    "slow_down_layer_time": 8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: QIDI WOOD Rapido"
+}

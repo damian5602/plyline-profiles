@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "wondermaker.process.0_12mm_draft_wondermaker_zr_0_2_nozzle",
+  "type": "process",
+  "name": "0.12mm Draft",
+  "inherits": "wondermaker.process.fdm_process_wm_0_12_nozzle_0_2",
+  "origin": "system",
+  "compatible": "has_tag('model:wondermaker.zr') && has_tag('nozzle:0.2')",
+  "settings": {
+    "elephant_foot_compensation": 0.15
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile WonderMaker 2.4.0.5: 0.12mm Draft @WonderMaker ZR 0.2 nozzle"
+}

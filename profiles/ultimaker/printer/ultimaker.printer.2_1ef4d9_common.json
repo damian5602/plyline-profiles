@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ultimaker.printer.2_1ef4d9_common",
+  "type": "printer",
+  "name": "UltiMaker 2+ (common)",
+  "inherits": "ultimaker.printer.fdm_machine_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 223,
+    "bed_size_y": 223,
+    "extruder_clearance_height_to_lid": 140,
+    "extruder_clearance_height_to_rod": 36,
+    "extruder_clearance_radius": 65,
+    "extruder_count": 1,
+    "max_print_height": 205,
+    "nozzle_type": "undefine",
+    "printer_model": "UltiMaker 2+"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile UltiMaker 2.4.0.6: UltiMaker 2+ (common)"
+}

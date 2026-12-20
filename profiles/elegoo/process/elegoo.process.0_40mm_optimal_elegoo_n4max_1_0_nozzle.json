@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "elegoo.process.0_40mm_optimal_elegoo_n4max_1_0_nozzle",
+  "type": "process",
+  "name": "0.40mm Optimal",
+  "inherits": "elegoo.process.fdm_process_elegoo_10050",
+  "origin": "system",
+  "compatible": "has_tag('model:elegoo.neptune4max') && has_tag('nozzle:1.0')",
+  "settings": {
+    "default_acceleration": 3000,
+    "filename_format": "EN4Max_{nozzle_diameter[0]}_{input_filename_base}_{filament_name}_{layer_height}_{print_time}.gcode",
+    "layer_height": 0.4,
+    "min_width_top_surface": 0.5,
+    "outer_wall_acceleration": 1500
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: 0.40mm Optimal @Elegoo N4Max 1.0 nozzle"
+}

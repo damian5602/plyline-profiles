@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "iq.model.tiq8",
+  "type": "printer_model",
+  "name": "TiQ8",
+  "origin": "system",
+  "metadata": {
+    "vendor": "innovatiQ",
+    "model": "TiQ8",
+    "nozzles": [
+      0.25,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/tiq8.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile iQ 2.4.0.5: TiQ8"
+}

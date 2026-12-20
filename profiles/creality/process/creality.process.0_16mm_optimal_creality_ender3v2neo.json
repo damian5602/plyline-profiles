@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "creality.process.0_16mm_optimal_creality_ender3v2neo",
+  "type": "process",
+  "name": "0.16mm Optimal",
+  "inherits": "creality.process.fdm_process_creality_common",
+  "origin": "system",
+  "compatible": "has_tag('model:creality.ender_3v2neo')",
+  "settings": {
+    "bottom_shell_layers": 5,
+    "layer_height": 0.16,
+    "skirt_loops": 0,
+    "top_shell_layers": 6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: 0.16mm Optimal @Creality Ender3V2Neo"
+}

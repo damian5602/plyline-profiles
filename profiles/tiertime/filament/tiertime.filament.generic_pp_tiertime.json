@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "tiertime.filament.generic_pp_tiertime",
+  "type": "filament",
+  "name": "Generic PP",
+  "inherits": "tiertime.filament.fdm_filament_pp",
+  "origin": "system",
+  "compatible": "has_tag('vendor:tiertime')",
+  "source": "OrcaSlicer 2.5.0 vendor profile Tiertime 2.4.0.5: Generic PP @Tiertime"
+}

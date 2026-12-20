@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "biqu.process.0_12mm_fine_biqu_b1_0_4_nozzle",
+  "type": "process",
+  "name": "0.12mm Fine",
+  "inherits": "biqu.process.fdm_process_biqu_common",
+  "origin": "system",
+  "compatible": "has_tag('vendor:biqu')",
+  "settings": {
+    "bottom_shell_layers": 5,
+    "layer_height": 0.12,
+    "top_shell_layers": 6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BIQU 2.4.0.3: 0.12mm Fine @BIQU B1 (0.4 nozzle)"
+}

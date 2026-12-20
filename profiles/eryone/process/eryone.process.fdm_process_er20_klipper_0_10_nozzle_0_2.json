@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "eryone.process.fdm_process_er20_klipper_0_10_nozzle_0_2",
+  "type": "process",
+  "name": "fdm_process_ER20_Klipper_0.10_nozzle_0.2",
+  "inherits": "eryone.process.fdm_process_eryone_er20_klipper_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bottom_shell_layers": 5,
+    "bridge_flow": 1,
+    "infill_line_width": 0.22,
+    "initial_layer_line_width": 0.25,
+    "inner_wall_line_width": 0.22,
+    "internal_solid_infill_line_width": 0.22,
+    "ironing_inset": 0.11,
+    "layer_height": 0.1,
+    "line_width": 0.22,
+    "min_width_top_surface": 0.7,
+    "outer_wall_line_width": 0.22,
+    "support_bottom_z_distance": 0.1,
+    "support_line_width": 0.22,
+    "support_top_z_distance": 0.1,
+    "top_shell_layers": 7,
+    "top_surface_line_width": 0.22,
+    "wall_loops": 4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Eryone 2.4.0.7: fdm_process_ER20_Klipper_0.10_nozzle_0.2"
+}

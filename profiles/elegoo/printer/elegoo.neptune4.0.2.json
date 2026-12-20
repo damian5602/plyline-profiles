@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "elegoo.neptune4.0.2",
+  "type": "printer",
+  "name": "Elegoo Neptune 4 0.2 nozzle",
+  "inherits": "elegoo.printer.neptune4_common",
+  "origin": "system",
+  "tags": [
+    "vendor:elegoo",
+    "model:elegoo.neptune4",
+    "nozzle:0.2"
+  ],
+  "printer_model": "elegoo.model.neptune4",
+  "settings": {
+    "max_layer_height": 0.14,
+    "min_layer_height": 0.06,
+    "nozzle_diameter": 0.2,
+    "retract_before_travel": 0.4,
+    "retraction_length": 0.5,
+    "wipe_distance": 0.8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo Neptune 4 0.2 nozzle"
+}

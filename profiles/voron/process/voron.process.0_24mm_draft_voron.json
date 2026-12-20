@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "voron.process.0_24mm_draft_voron",
+  "type": "process",
+  "name": "0.24mm Draft",
+  "inherits": "voron.process.fdm_process_voron_common",
+  "origin": "system",
+  "compatible": "(has_tag('model:voron.0_1') || has_tag('model:voron.2_4_250') || has_tag('model:voron.2_4_300') || has_tag('model:voron.2_4_350') || has_tag('model:voron.switchwire250') || has_tag('model:voron.trident250') || has_tag('model:voron.trident300') || has_tag('model:voron.trident350')) && has_tag('nozzle:0.4')",
+  "settings": {
+    "layer_height": 0.24,
+    "top_shell_layers": 4,
+    "top_surface_line_width": 0.45
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Voron 2.4.0.3: 0.24mm Draft @Voron"
+}

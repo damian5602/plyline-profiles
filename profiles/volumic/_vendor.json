@@ -1,0 +1,6 @@
+{
+  "vendor": "volumic",
+  "version": "2.2.0",
+  "name": "Volumic",
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"Volumic\" 2.4.0.5 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 29 printers (21 models), 27 filaments, 80 processes."
+}

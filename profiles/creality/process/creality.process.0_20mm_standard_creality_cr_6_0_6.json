@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "creality.process.0_20mm_standard_creality_cr_6_0_6",
+  "type": "process",
+  "name": "0.20mm Standard",
+  "inherits": "creality.process.fdm_process_creality_common",
+  "origin": "system",
+  "compatible": "(has_tag('model:creality.cr_6max') || has_tag('model:creality.cr_6se')) && has_tag('nozzle:0.6')",
+  "settings": {
+    "infill_line_width": 0.66,
+    "initial_layer_height": 0.3,
+    "initial_layer_line_width": 0.63,
+    "inner_wall_line_width": 0.66,
+    "internal_solid_infill_line_width": 0.66,
+    "line_width": 0.66,
+    "outer_wall_line_width": 0.66,
+    "support_line_width": 0.54,
+    "top_surface_line_width": 0.66,
+    "travel_acceleration": 500
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: 0.20mm Standard @Creality CR-6 0.6"
+}

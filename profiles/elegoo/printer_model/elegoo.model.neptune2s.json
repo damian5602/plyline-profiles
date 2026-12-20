@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "elegoo.model.neptune2s",
+  "type": "printer_model",
+  "name": "Elegoo Neptune 2S",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Elegoo",
+    "model": "Elegoo Neptune 2S",
+    "nozzles": [
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/neptune2s.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo Neptune 2S"
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "flashforge.process.0_18mm_fine_ff_adventurer_a5_0_6_nozzle",
+  "type": "process",
+  "name": "0.18mm Fine @FF Adventurer A5 0.6 nozzle",
+  "inherits": "flashforge.process.fdm_process_flashforge_0_30",
+  "origin": "system",
+  "compatible": "has_tag('model:flashforge.adventurera5') && has_tag('nozzle:0.6')",
+  "settings": {
+    "enable_support": true,
+    "exclude_object_tolerance": 0.2,
+    "infill_wall_overlap": 15,
+    "initial_layer_height": 0.25,
+    "initial_layer_line_width": 0.65,
+    "layer_height": 0.18,
+    "post_process": "",
+    "seam_gap": "6%",
+    "seam_slope_conditional": true,
+    "seam_slope_inner_walls": true,
+    "skirt_loops": 0,
+    "slowdown_for_curled_perimeters": false,
+    "small_perimeter_speed": 25,
+    "support_bottom_interface_spacing": 0.35,
+    "support_bottom_z_distance": 0.2,
+    "support_interface_bottom_layers": 0,
+    "support_interface_spacing": 0.35,
+    "support_interface_speed": 40,
+    "support_object_xy_distance": 0.4,
+    "support_speed": 100,
+    "support_top_z_distance": 0.2
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: 0.18mm Fine @FF Adventurer A5 0.6 nozzle"
+}

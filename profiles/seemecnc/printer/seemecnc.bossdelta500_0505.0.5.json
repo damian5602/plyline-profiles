@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "seemecnc.bossdelta500_0505.0.5",
+  "type": "printer",
+  "name": "SeeMeCNC BOSSdelta 500 0505 0.5 nozzle",
+  "inherits": "seemecnc.printer.bossdelta500_0505_common",
+  "origin": "system",
+  "tags": [
+    "vendor:seemecnc",
+    "model:seemecnc.bossdelta500_0505",
+    "nozzle:0.5"
+  ],
+  "printer_model": "seemecnc.model.bossdelta500_0505",
+  "settings": {
+    "max_layer_height": 0.4,
+    "nozzle_diameter": 0.5
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile SeeMeCNC 2.4.0.6: SeeMeCNC BOSSdelta 500 0505 0.5 nozzle"
+}

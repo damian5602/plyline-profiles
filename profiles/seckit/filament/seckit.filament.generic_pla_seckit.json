@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "seckit.filament.generic_pla_seckit",
+  "type": "filament",
+  "name": "Generic PLA @SecKit",
+  "inherits": "seckit.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "has_tag('vendor:seckit')",
+  "settings": {
+    "filament_flow_ratio": 0.92,
+    "filament_max_volumetric_speed": 20,
+    "nozzle_temperature": 200,
+    "nozzle_temperature_initial_layer": 205,
+    "pressure_advance": 0.05,
+    "slow_down_layer_time": 8
+  },
+  "overrides": {
+    "z_hop": 0
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile SecKit 2.4.0.4: Generic PLA @SecKit"
+}

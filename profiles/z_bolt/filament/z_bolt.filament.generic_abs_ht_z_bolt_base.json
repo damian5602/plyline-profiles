@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "z_bolt.filament.generic_abs_ht_z_bolt_base",
+  "type": "filament",
+  "name": "Generic ABS HT @Z-Bolt Base",
+  "inherits": "z_bolt.filament.generic_abs_z_bolt_base",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "chamber_temperature": 60
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Z-Bolt 2.4.0.4: Generic ABS HT @Z-Bolt Base"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "wemake3d.phoenixprov1.0.6",
+  "type": "printer",
+  "name": "WEMAKE3D PhoenixProV1 0.6mm nozzle",
+  "inherits": "wemake3d.printer.phoenixprov1_common",
+  "origin": "system",
+  "tags": [
+    "vendor:wemake3d",
+    "model:wemake3d.phoenixprov1",
+    "nozzle:0.6"
+  ],
+  "printer_model": "wemake3d.model.phoenixprov1",
+  "settings": {
+    "max_layer_height": 0.48,
+    "min_layer_height": 0.12,
+    "nozzle_diameter": 0.6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile WEMAKE3D 2.4.0.3: WEMAKE3D PhoenixProV1 0.6mm nozzle"
+}

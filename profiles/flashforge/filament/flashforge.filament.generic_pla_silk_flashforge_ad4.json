@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "flashforge.filament.generic_pla_silk_flashforge_ad4",
+  "type": "filament",
+  "name": "Generic PLA Silk",
+  "inherits": "flashforge.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "has_tag('printer:flashforge.adventurer4series.0.3') || has_tag('printer:flashforge.adventurer4series.0.4') || has_tag('printer:flashforge.adventurer4series.0.6')",
+  "settings": {
+    "additional_cooling_fan_speed": 100,
+    "bed_temperature": 50,
+    "bed_temperature_initial_layer": 55,
+    "filament_diameter": 1.75,
+    "filament_end_gcode": "; filament end gcode\n",
+    "filament_flow_ratio": 1.07,
+    "filament_max_volumetric_speed": 16,
+    "filament_start_gcode": "; filament start gcode\n;right_extruder_material: PLA Silk\n",
+    "filament_vendor": "Generic",
+    "nozzle_temperature": 220,
+    "nozzle_temperature_initial_layer": 220,
+    "nozzle_temperature_range_high": 230,
+    "nozzle_temperature_range_low": 190,
+    "pressure_advance": 0.048,
+    "slow_down_layer_time": 8,
+    "slow_down_min_speed": 20,
+    "support_material_interface_fan_speed": 100
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: Generic PLA Silk @Flashforge AD4"
+}

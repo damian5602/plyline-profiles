@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "elegoo.process.0_14mm_extra_draft_elegoo_cc2_0_2_nozzle",
+  "type": "process",
+  "name": "0.14mm Extra Draft",
+  "inherits": "elegoo.process.fdm_process_elegoo_02010",
+  "origin": "system",
+  "compatible": "has_tag('model:elegoo.centauricarbon2') && has_tag('nozzle:0.2')",
+  "settings": {
+    "elephant_foot_compensation": 0.15,
+    "filename_format": "ECC2_{nozzle_diameter[0]}_{input_filename_base}_{filament_name}_{layer_height}_{print_time}.gcode",
+    "layer_height": 0.14,
+    "min_width_top_surface": 0.1,
+    "outer_wall_speed": 160,
+    "sparse_infill_pattern": "rectilinear"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: 0.14mm Extra Draft @Elegoo CC2 0.2 nozzle"
+}

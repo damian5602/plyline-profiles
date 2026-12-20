@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "bambu.process.0_20mm_steady_bbl_a2l",
+  "type": "process",
+  "name": "0.20mm Steady",
+  "inherits": "bambu.process.fdm_process_single_0_20",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.a2l')",
+  "settings": {
+    "default_acceleration": 3500,
+    "enable_arc_fitting": false,
+    "gap_fill_speed": 150,
+    "initial_layer_travel_acceleration": 5000,
+    "inner_wall_speed": 150,
+    "outer_wall_acceleration": 3500,
+    "outer_wall_speed": 150,
+    "small_perimeter_speed": 75,
+    "solid_infill_speed": 150,
+    "sparse_infill_acceleration": 3500,
+    "sparse_infill_speed": 150,
+    "support_interface_speed": 80,
+    "top_solid_infill_flow_ratio": 1,
+    "top_surface_speed": 150,
+    "travel_acceleration": 4000,
+    "travel_speed": 300
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: 0.20mm Steady @BBL A2L"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "flashforge.guider3ultra.0.6",
+  "type": "printer",
+  "name": "Flashforge Guider 3 Ultra 0.6 Nozzle",
+  "inherits": "flashforge.printer.guider3ultra_common",
+  "origin": "system",
+  "tags": [
+    "vendor:flashforge",
+    "model:flashforge.guider3ultra",
+    "nozzle:0.6"
+  ],
+  "printer_model": "flashforge.model.guider3ultra",
+  "settings": {
+    "deretraction_speed": 30,
+    "max_layer_height": 0.42,
+    "min_layer_height": 0.18,
+    "nozzle_diameter": 0.6,
+    "retraction_length": 1.2,
+    "retraction_speed": 40,
+    "z_hop": 0.6,
+    "z_hop_types": "spiral"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: Flashforge Guider 3 Ultra 0.6 Nozzle"
+}

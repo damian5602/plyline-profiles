@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "creality.filament.esun_petg_plushs_k2_plus_all",
+  "type": "filament",
+  "name": "eSUN PETG+HS",
+  "inherits": "creality.filament.fdm_filament_petg",
+  "origin": "system",
+  "compatible": "has_tag('model:creality.k2plus') && has_tag('nozzle:0.4')",
+  "settings": {
+    "cool_plate_temp": 70,
+    "cool_plate_temp_initial_layer": 70,
+    "fan_max_speed": 80,
+    "filament_cost": 22,
+    "filament_density": 1.26,
+    "filament_max_volumetric_speed": 7,
+    "filament_start_gcode": "; filament start gcode\n{if (layer_z > first_layer_height) }\nM104 S{nozzle_temperature}\n{else} \nM104 S{first_layer_temperature}\n{endif}",
+    "filament_vendor": "eSUN",
+    "nozzle_temperature": 250,
+    "nozzle_temperature_initial_layer": 250,
+    "pressure_advance": 0.1,
+    "textured_plate_temp": 70,
+    "textured_plate_temp_initial_layer": 70
+  },
+  "overrides": {
+    "retract_before_wipe": 70
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: eSUN PETG+HS @K2 Plus-all"
+}

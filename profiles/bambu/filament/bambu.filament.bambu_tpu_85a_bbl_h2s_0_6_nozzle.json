@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_tpu_85a_bbl_h2s_0_6_nozzle",
+  "type": "filament",
+  "name": "Bambu TPU 85A @BBL H2S 0.6 nozzle",
+  "inherits": "bambu.filament.bambu_tpu_85a_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.h2s') && has_tag('nozzle:0.6')",
+  "settings": {
+    "additional_cooling_fan_speed": 100,
+    "eng_plate_temp": 35,
+    "eng_plate_temp_initial_layer": 35,
+    "filament_adaptive_volumetric_speed": false,
+    "filament_cooling_before_tower": 10,
+    "filament_end_gcode": "; filament end gcode \n",
+    "filament_flow_ratio": 1,
+    "filament_flush_temp": 0,
+    "filament_flush_volumetric_speed": 0,
+    "filament_max_volumetric_speed": 3,
+    "filament_pre_cooling_temperature": 0,
+    "filament_ramming_travel_time": 0,
+    "filament_ramming_volumetric_speed": 0.55,
+    "filament_start_gcode": "; filament start gcode\n",
+    "long_retractions_when_ec": false,
+    "retraction_distances_when_ec": 0,
+    "slow_down_layer_time": 0,
+    "slow_down_min_speed": 10,
+    "volumetric_speed_coefficients": "12.4717 -2.8601 9.7830 2.9503 3.9235 -1.8644"
+  },
+  "overrides": {
+    "deretraction_speed": 10,
+    "long_retractions_when_cut": true,
+    "retract_on_layer_change": true,
+    "retraction_length": 2,
+    "retraction_speed": 10,
+    "wipe": true,
+    "wipe_distance": 1,
+    "z_hop_types": "spiral"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu TPU 85A @BBL H2S 0.6 nozzle"
+}

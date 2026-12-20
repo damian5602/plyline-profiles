@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "creality.ender_3.0.6",
+  "type": "printer",
+  "name": "Creality Ender-3 0.6 nozzle",
+  "inherits": "creality.printer.ender_3_common",
+  "origin": "system",
+  "tags": [
+    "vendor:creality",
+    "model:creality.ender_3",
+    "nozzle:0.6"
+  ],
+  "printer_model": "creality.model.ender_3",
+  "settings": {
+    "max_layer_height": 0.48,
+    "min_layer_height": 0.12,
+    "nozzle_diameter": 0.6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: Creality Ender-3 0.6 nozzle"
+}

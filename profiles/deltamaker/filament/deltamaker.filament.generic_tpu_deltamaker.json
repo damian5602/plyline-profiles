@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "deltamaker.filament.generic_tpu_deltamaker",
+  "type": "filament",
+  "name": "Generic TPU",
+  "inherits": "deltamaker.filament.fdm_filament_tpu",
+  "origin": "system",
+  "compatible": "has_tag('vendor:deltamaker')",
+  "settings": {
+    "filament_flow_ratio": 0.94,
+    "filament_max_volumetric_speed": 4.5
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile DeltaMaker 2.4.0.4: Generic TPU @DeltaMaker"
+}

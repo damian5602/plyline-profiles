@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "elegoo.filament.elegoo_pla_pro_base",
+  "type": "filament",
+  "name": "Elegoo PLA PRO @base",
+  "inherits": "elegoo.filament.elegoo_pla_base",
+  "instantiable": false,
+  "origin": "system",
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo PLA PRO @base"
+}

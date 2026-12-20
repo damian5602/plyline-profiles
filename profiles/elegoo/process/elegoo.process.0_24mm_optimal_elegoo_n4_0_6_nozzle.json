@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "elegoo.process.0_24mm_optimal_elegoo_n4_0_6_nozzle",
+  "type": "process",
+  "name": "0.24mm Optimal",
+  "inherits": "elegoo.process.fdm_process_elegoo_06030",
+  "origin": "system",
+  "compatible": "has_tag('model:elegoo.neptune4') && has_tag('nozzle:0.6')",
+  "settings": {
+    "default_acceleration": 6000,
+    "filename_format": "EN4_{nozzle_diameter[0]}_{input_filename_base}_{filament_name}_{layer_height}_{print_time}.gcode",
+    "layer_height": 0.24,
+    "min_width_top_surface": 0.3
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: 0.24mm Optimal @Elegoo N4 0.6 nozzle"
+}

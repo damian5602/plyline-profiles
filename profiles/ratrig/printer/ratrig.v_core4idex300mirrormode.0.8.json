@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "ratrig.v_core4idex300mirrormode.0.8",
+  "type": "printer",
+  "name": "RatRig V-Core 4 IDEX 300 MIRROR MODE 0.8 nozzle",
+  "inherits": "ratrig.printer.v_core4idex300mirrormode_common",
+  "origin": "system",
+  "tags": [
+    "vendor:ratrig",
+    "model:ratrig.v_core4idex300mirrormode",
+    "nozzle:0.8"
+  ],
+  "printer_model": "ratrig.model.v_core4idex300mirrormode",
+  "settings": {
+    "nozzle_diameter": 0.8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Ratrig 2.4.0.7: RatRig V-Core 4 IDEX 300 MIRROR MODE 0.8 nozzle"
+}

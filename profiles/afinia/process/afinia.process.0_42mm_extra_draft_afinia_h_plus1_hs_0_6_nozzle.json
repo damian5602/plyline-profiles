@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "afinia.process.0_42mm_extra_draft_afinia_h_plus1_hs_0_6_nozzle",
+  "type": "process",
+  "name": "0.42mm Extra Draft",
+  "inherits": "afinia.process.fdm_process_afinia_0_42_nozzle_0_6_hs",
+  "origin": "system",
+  "compatible": "has_tag('model:afinia.h_1_hs') && has_tag('nozzle:0.6')",
+  "settings": {
+    "elephant_foot_compensation": 0.15
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Afinia 2.4.0.6: 0.42mm Extra Draft @Afinia H+1(HS) 0.6 nozzle"
+}

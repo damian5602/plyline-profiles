@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "sovol.model.sv07",
+  "type": "printer_model",
+  "name": "Sovol SV07",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Sovol",
+    "model": "Sovol SV07",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/sv07.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Sovol 2.4.0.10: Sovol SV07"
+}

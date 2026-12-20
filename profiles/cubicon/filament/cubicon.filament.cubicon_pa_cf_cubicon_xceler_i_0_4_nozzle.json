@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "cubicon.filament.cubicon_pa_cf_cubicon_xceler_i_0_4_nozzle",
+  "type": "filament",
+  "name": "Cubicon PA-CF",
+  "inherits": "cubicon.filament.cubicon_pa_cf_base",
+  "origin": "system",
+  "compatible": "has_tag('vendor:cubicon')",
+  "source": "OrcaSlicer 2.5.0 vendor profile Cubicon 2.4.0.8: Cubicon PA-CF @Cubicon xCeler-I 0.4 nozzle"
+}

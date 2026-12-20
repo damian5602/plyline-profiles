@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "flashforge.creator5.0.4",
+  "type": "printer",
+  "name": "Flashforge Creator 5 0.4 nozzle",
+  "inherits": "flashforge.printer.creator5_common",
+  "origin": "system",
+  "tags": [
+    "vendor:flashforge",
+    "model:flashforge.creator5",
+    "nozzle:0.4"
+  ],
+  "printer_model": "flashforge.model.creator5",
+  "settings": {
+    "max_layer_height": 0.28,
+    "nozzle_diameter": 0.4,
+    "retraction_length": 0.8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: Flashforge Creator 5 0.4 nozzle"
+}

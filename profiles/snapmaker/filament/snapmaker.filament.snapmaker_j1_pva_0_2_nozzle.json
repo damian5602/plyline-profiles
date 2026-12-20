@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_j1_pva_0_2_nozzle",
+  "type": "filament",
+  "name": "Snapmaker J1 PVA",
+  "inherits": "snapmaker.filament.snapmaker_j1_pva_base",
+  "origin": "system",
+  "compatible": "has_tag('model:snapmaker.j1') && has_tag('nozzle:0.2')",
+  "settings": {
+    "filament_max_volumetric_speed": 1.2
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker J1 PVA @0.2 nozzle"
+}

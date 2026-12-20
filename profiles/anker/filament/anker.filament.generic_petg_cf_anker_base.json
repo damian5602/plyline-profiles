@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "anker.filament.generic_petg_cf_anker_base",
+  "type": "filament",
+  "name": "Generic PETG-CF @Anker base",
+  "inherits": "anker.filament.fdm_filament_pet",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_abrasive": true,
+    "filament_cost": 35,
+    "filament_max_volumetric_speed": 6,
+    "filament_type": "PETG-CF",
+    "required_nozzle_HRC": 40
+  },
+  "overrides": {
+    "deretraction_speed": 60,
+    "retract_before_wipe": 100,
+    "retract_on_layer_change": true,
+    "retraction_speed": 20,
+    "wipe": true
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Anker 2.4.0.7: Generic PETG-CF @Anker base"
+}

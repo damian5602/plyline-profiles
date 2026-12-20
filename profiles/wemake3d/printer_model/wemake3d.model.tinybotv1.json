@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "wemake3d.model.tinybotv1",
+  "type": "printer_model",
+  "name": "WEMAKE3D TinyBotV1",
+  "origin": "system",
+  "metadata": {
+    "vendor": "WEMAKE3D",
+    "model": "WEMAKE3D TinyBotV1",
+    "nozzles": [
+      0.2,
+      0.3,
+      0.4,
+      0.6
+    ],
+    "cover": "cover/tinybotv1.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile WEMAKE3D 2.4.0.3: WEMAKE3D TinyBotV1"
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "elegoo.filament.elegoo_asa_ec",
+  "type": "filament",
+  "name": "Elegoo ASA",
+  "inherits": "elegoo.filament.elegoo_asa_base",
+  "origin": "system",
+  "compatible": "has_tag('model:elegoo.centauri') || has_tag('model:elegoo.centauricarbon')",
+  "settings": {
+    "nozzle_temperature": 270,
+    "nozzle_temperature_initial_layer": 270,
+    "pressure_advance": 0.024
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo ASA @EC"
+}

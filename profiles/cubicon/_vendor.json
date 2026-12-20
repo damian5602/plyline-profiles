@@ -1,0 +1,6 @@
+{
+  "vendor": "cubicon",
+  "version": "2.2.0",
+  "name": "Cubicon",
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"Cubicon\" 2.4.0.8 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 3 printers (3 models), 9 filaments, 1 processes."
+}

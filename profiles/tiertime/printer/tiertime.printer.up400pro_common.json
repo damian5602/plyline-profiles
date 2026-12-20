@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "tiertime.printer.up400pro_common",
+  "type": "printer",
+  "name": "Tiertime UP400 Pro (common)",
+  "inherits": "tiertime.printer.fdm_tiertime_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 400,
+    "bed_size_y": 350,
+    "extruder_count": 1,
+    "max_print_height": 380,
+    "printer_model": "Tiertime UP400 Pro"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Tiertime 2.4.0.5: Tiertime UP400 Pro (common)"
+}

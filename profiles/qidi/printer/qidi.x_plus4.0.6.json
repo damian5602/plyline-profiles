@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "qidi.x_plus4.0.6",
+  "type": "printer",
+  "name": "Qidi X-Plus 4 0.6 nozzle",
+  "inherits": "qidi.printer.x_plus4_common",
+  "origin": "system",
+  "tags": [
+    "vendor:qidi",
+    "model:qidi.x_plus4",
+    "nozzle:0.6"
+  ],
+  "printer_model": "qidi.model.x_plus4",
+  "settings": {
+    "max_layer_height": 0.42,
+    "min_layer_height": 0.12,
+    "nozzle_diameter": 0.6,
+    "retract_before_travel": 3,
+    "retract_length_toolchange": 2,
+    "retraction_length": 1.4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: Qidi X-Plus 4 0.6 nozzle"
+}

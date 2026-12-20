@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "tiertime.filament.tiertime_pa6_cf_300hs",
+  "type": "filament",
+  "name": "Tiertime PA6-CF@300HS",
+  "inherits": "tiertime.filament.fdm_filament_pa",
+  "origin": "system",
+  "compatible": "has_tag('model:tiertime.up300hs') || has_tag('model:tiertime.up600hs')",
+  "settings": {
+    "fan_cooling_layer_time": 5,
+    "fan_max_speed": 30,
+    "fan_min_speed": 10,
+    "filament_cost": 79.99,
+    "filament_density": 1.1,
+    "filament_flow_ratio": 0.96,
+    "filament_type": "OTHER",
+    "filament_vendor": "Tiertime",
+    "nozzle_temperature": 275,
+    "nozzle_temperature_initial_layer": 275,
+    "overhang_fan_speed": 40,
+    "overhang_fan_threshold": "0%",
+    "temperature_vitrification": 170
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Tiertime 2.4.0.5: Tiertime PA6-CF@300HS"
+}

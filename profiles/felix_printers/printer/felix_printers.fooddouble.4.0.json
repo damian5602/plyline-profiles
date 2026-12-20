@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "felix_printers.fooddouble.4.0",
+  "type": "printer",
+  "name": "FELIX Food Double 4.00mm nozzle",
+  "inherits": "felix_printers.printer.fooddouble_common",
+  "origin": "system",
+  "tags": [
+    "vendor:felix_printers",
+    "model:felix_printers.fooddouble",
+    "nozzle:4.0"
+  ],
+  "printer_model": "felix_printers.model.fooddouble",
+  "settings": {
+    "max_layer_height": "=nozzle_diameter * 0.75",
+    "min_layer_height": 2
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FELIX Printers 1.0.0.0: FELIX Food Double 4.00mm nozzle"
+}

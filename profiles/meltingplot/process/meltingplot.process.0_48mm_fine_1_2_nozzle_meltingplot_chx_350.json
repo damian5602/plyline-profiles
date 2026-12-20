@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "meltingplot.process.0_48mm_fine_1_2_nozzle_meltingplot_chx_350",
+  "type": "process",
+  "name": "0.48mm Fine 1.2 nozzle",
+  "inherits": "meltingplot.process.fdm_process_meltingplot_chx_large_nozzle",
+  "origin": "system",
+  "compatible": "has_tag('model:meltingplot.chx350') && has_tag('nozzle:1.2')",
+  "settings": {
+    "infill_line_width": 1.32,
+    "initial_layer_line_width": 1.44,
+    "inner_wall_line_width": 1.32,
+    "internal_solid_infill_line_width": 1.38,
+    "layer_height": 0.48,
+    "line_width": 1.44,
+    "outer_wall_line_width": 1.32,
+    "support_line_width": 1.32,
+    "top_surface_line_width": 1.32
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Meltingplot 2.4.0.2: 0.48mm Fine 1.2 nozzle @Meltingplot CHX 350"
+}

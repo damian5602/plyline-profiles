@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "ratrig.model.v_core4idex500mirrormode",
+  "type": "printer_model",
+  "name": "RatRig V-Core 4 IDEX 500 MIRROR MODE",
+  "origin": "system",
+  "metadata": {
+    "vendor": "RatRig",
+    "model": "RatRig V-Core 4 IDEX 500 MIRROR MODE",
+    "nozzles": [
+      0.4,
+      0.5,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/v_core4idex500mirrormode.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Ratrig 2.4.0.7: RatRig V-Core 4 IDEX 500 MIRROR MODE"
+}

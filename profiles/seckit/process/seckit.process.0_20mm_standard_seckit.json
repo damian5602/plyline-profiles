@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "seckit.process.0_20mm_standard_seckit",
+  "type": "process",
+  "name": "0.20mm Standard",
+  "inherits": "seckit.process.fdm_process_seckit_common",
+  "origin": "system",
+  "compatible": "has_tag('vendor:seckit')",
+  "settings": {
+    "top_shell_layers": 4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile SecKit 2.4.0.4: 0.20mm Standard @SecKit"
+}

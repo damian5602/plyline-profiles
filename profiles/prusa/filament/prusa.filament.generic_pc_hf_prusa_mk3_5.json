@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "prusa.filament.generic_pc_hf_prusa_mk3_5",
+  "type": "filament",
+  "name": "Generic PC HF @Prusa MK3.5",
+  "inherits": "prusa.filament.fdm_filament_pc",
+  "origin": "system",
+  "compatible": "has_tag('model:prusa.mk3_5')",
+  "settings": {
+    "filament_flow_ratio": 1,
+    "filament_max_volumetric_speed": 24,
+    "pressure_advance": 0.05
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Generic PC HF @Prusa MK3.5"
+}

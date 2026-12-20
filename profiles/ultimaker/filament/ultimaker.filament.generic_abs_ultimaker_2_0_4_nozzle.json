@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ultimaker.filament.generic_abs_ultimaker_2_0_4_nozzle",
+  "type": "filament",
+  "name": "Generic ABS @UltiMaker 2 0.4 nozzle",
+  "inherits": "ultimaker.filament.fdm_filament_abs",
+  "origin": "system",
+  "compatible": "has_tag('model:ultimaker.2') || has_tag('model:ultimaker.2extended') || has_tag('model:ultimaker.2_1ef4d9')",
+  "settings": {
+    "bed_temperature_initial_layer": 100,
+    "fan_cooling_layer_time": 15,
+    "fan_max_speed": 50,
+    "filament_diameter": 2.85,
+    "filament_flow_ratio": 1,
+    "filament_max_volumetric_speed": 6,
+    "nozzle_temperature": 250,
+    "nozzle_temperature_initial_layer": 250,
+    "overhang_fan_speed": 50,
+    "reduce_fan_stop_start_freq": false
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile UltiMaker 2.4.0.6: Generic ABS @UltiMaker 2 0.4 nozzle"
+}

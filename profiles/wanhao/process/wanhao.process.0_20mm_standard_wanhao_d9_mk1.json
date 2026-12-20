@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "wanhao.process.0_20mm_standard_wanhao_d9_mk1",
+  "type": "process",
+  "name": "0.20mm Standard",
+  "inherits": "wanhao.process.fdm_process_wanhao_d9_mk1_common",
+  "origin": "system",
+  "compatible": "has_tag('model:wanhao.d9_300mk1') || has_tag('model:wanhao.d9_400mk1') || has_tag('model:wanhao.d9_500mk1')",
+  "settings": {
+    "initial_layer_height": 0.24
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Wanhao 2.4.0.4: 0.20mm Standard @Wanhao D9 MK1"
+}

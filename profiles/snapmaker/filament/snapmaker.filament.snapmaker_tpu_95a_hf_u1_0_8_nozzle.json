@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_tpu_95a_hf_u1_0_8_nozzle",
+  "type": "filament",
+  "name": "Snapmaker TPU 95A HF",
+  "inherits": "snapmaker.filament.fdm_filament_tpu",
+  "origin": "system",
+  "compatible": "has_tag('printer:snapmaker.u1.0.8')",
+  "settings": {
+    "activate_air_filtration": false,
+    "additional_cooling_fan_speed": 100,
+    "chamber_temperature": 0,
+    "complete_print_exhaust_fan_speed": 70,
+    "during_print_exhaust_fan_speed": 70,
+    "fan_max_speed": 100,
+    "filament_end_gcode": "; filament end gcode \n\n",
+    "filament_flow_ratio": 1.045,
+    "filament_max_volumetric_speed": 16,
+    "filament_minimal_purge_on_wipe_tower": 15,
+    "filament_multitool_ramming": true,
+    "filament_multitool_ramming_flow": 15,
+    "filament_multitool_ramming_volume": 0.1,
+    "filament_start_gcode": "; filament start gcode\n",
+    "filament_vendor": "Snapmaker",
+    "nozzle_temperature": 215,
+    "nozzle_temperature_initial_layer": 215,
+    "overhang_fan_speed": 100,
+    "overhang_fan_threshold": "95%",
+    "slow_down_layer_time": 12
+  },
+  "overrides": {
+    "long_retractions_when_cut": true,
+    "retract_length_toolchange": 8,
+    "retract_on_layer_change": true,
+    "retraction_length": 1,
+    "z_hop_types": "slope"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker TPU 95A HF @U1 0.8 nozzle"
+}

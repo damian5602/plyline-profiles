@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "biqu.process.0_20mm_standard_biqu_b1_0_4_nozzle",
+  "type": "process",
+  "name": "0.20mm Standard",
+  "inherits": "biqu.process.fdm_process_biqu_common",
+  "origin": "system",
+  "compatible": "has_tag('model:biqu.b1') || has_tag('model:biqu.bx')",
+  "settings": {
+    "top_shell_layers": 4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BIQU 2.4.0.3: 0.20mm Standard @BIQU B1 (0.4 nozzle)"
+}

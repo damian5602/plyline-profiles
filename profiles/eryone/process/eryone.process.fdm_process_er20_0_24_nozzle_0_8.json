@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "eryone.process.fdm_process_er20_0_24_nozzle_0_8",
+  "type": "process",
+  "name": "fdm_process_ER20_0.24_nozzle_0.8",
+  "inherits": "eryone.process.fdm_process_eryone_er20_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bridge_flow": 1,
+    "infill_line_width": 0.82,
+    "initial_layer_height": 0.4,
+    "initial_layer_line_width": 0.82,
+    "inner_wall_line_width": 0.82,
+    "internal_solid_infill_line_width": 0.82,
+    "ironing_inset": 0.41,
+    "layer_height": 0.24,
+    "line_width": 0.82,
+    "min_width_top_surface": 2.5,
+    "outer_wall_line_width": 0.82,
+    "overhang_3_4_speed": 25,
+    "overhang_4_4_speed": 5,
+    "support_line_width": 0.82,
+    "top_surface_line_width": 0.82
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Eryone 2.4.0.7: fdm_process_ER20_0.24_nozzle_0.8"
+}

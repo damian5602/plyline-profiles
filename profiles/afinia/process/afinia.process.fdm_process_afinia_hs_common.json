@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "afinia.process.fdm_process_afinia_hs_common",
+  "type": "process",
+  "name": "fdm_process_afinia_HS_common",
+  "inherits": "afinia.process.fdm_process_afinia_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "default_acceleration": 4000,
+    "inner_wall_acceleration": 3000,
+    "outer_wall_acceleration": 2500,
+    "travel_acceleration": 4000,
+    "travel_speed": 200
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Afinia 2.4.0.6: fdm_process_afinia_HS_common"
+}

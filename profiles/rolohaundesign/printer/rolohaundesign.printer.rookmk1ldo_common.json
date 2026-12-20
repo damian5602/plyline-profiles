@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "rolohaundesign.printer.rookmk1ldo_common",
+  "type": "printer",
+  "name": "Rook MK1 LDO (common)",
+  "inherits": "rolohaundesign.printer.fdm_common_rook_mk1_ldo",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 110,
+    "bed_size_y": 110,
+    "extruder_count": 1,
+    "max_print_height": 111,
+    "printer_model": "Rook MK1 LDO"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile RolohaunDesign 2.4.0.3: Rook MK1 LDO (common)"
+}

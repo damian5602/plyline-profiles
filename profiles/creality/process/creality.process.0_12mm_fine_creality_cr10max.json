@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "creality.process.0_12mm_fine_creality_cr10max",
+  "type": "process",
+  "name": "0.12mm Fine",
+  "inherits": "creality.process.fdm_process_creality_common",
+  "origin": "system",
+  "compatible": "has_tag('model:creality.cr_10max') || has_tag('model:creality.ender_3v2') || has_tag('model:creality.ender_5pro2019') && has_tag('nozzle:0.4')",
+  "settings": {
+    "bottom_shell_layers": 5,
+    "layer_height": 0.12,
+    "top_shell_layers": 6,
+    "travel_acceleration": 500
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: 0.12mm Fine @Creality CR10Max"
+}

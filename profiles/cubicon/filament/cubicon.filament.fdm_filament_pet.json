@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "cubicon.filament.fdm_filament_pet",
+  "type": "filament",
+  "name": "fdm_filament_pet",
+  "inherits": "cubicon.filament.fdm_filament_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_type": "PETG"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Cubicon 2.4.0.8: fdm_filament_pet"
+}

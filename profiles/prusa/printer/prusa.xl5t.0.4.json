@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "prusa.xl5t.0.4",
+  "type": "printer",
+  "name": "Prusa XL 5T 0.4 nozzle",
+  "inherits": "prusa.printer.xl5t_common",
+  "origin": "system",
+  "tags": [
+    "vendor:prusa",
+    "model:prusa.xl5t",
+    "nozzle:0.4"
+  ],
+  "printer_model": "prusa.model.xl5t",
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Prusa XL 5T 0.4 nozzle"
+}

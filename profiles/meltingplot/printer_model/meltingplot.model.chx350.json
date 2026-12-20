@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "meltingplot.model.chx350",
+  "type": "printer_model",
+  "name": "Meltingplot CHX 350",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Meltingplot",
+    "model": "Meltingplot CHX 350",
+    "nozzles": [
+      0.4,
+      0.6,
+      0.8,
+      1,
+      1.2
+    ],
+    "cover": "cover/chx350.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Meltingplot 2.4.0.2: Meltingplot CHX 350"
+}

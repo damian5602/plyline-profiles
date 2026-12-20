@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "elegoo.filament.elegoo_rapid_petg_base",
+  "type": "filament",
+  "name": "Elegoo Rapid PETG @base",
+  "inherits": "elegoo.filament.elegoo_petg_base",
+  "instantiable": false,
+  "origin": "system",
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo Rapid PETG @base"
+}

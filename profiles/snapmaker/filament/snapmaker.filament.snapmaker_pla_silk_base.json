@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_pla_silk_base",
+  "type": "filament",
+  "name": "Snapmaker PLA Silk @base",
+  "inherits": "snapmaker.filament.fdm_filament_pla",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_temperature_initial_layer": 65,
+    "filament_cost": 70,
+    "filament_max_volumetric_speed": 7.5
+  },
+  "overrides": {
+    "retraction_length": 0.5
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker PLA Silk @base"
+}

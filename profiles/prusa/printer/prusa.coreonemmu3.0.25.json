@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "prusa.coreonemmu3.0.25",
+  "type": "printer",
+  "name": "Prusa CORE One MMU3 0.25 nozzle",
+  "inherits": "prusa.printer.coreonemmu3_common",
+  "origin": "system",
+  "tags": [
+    "vendor:prusa",
+    "model:prusa.coreonemmu3",
+    "nozzle:0.25"
+  ],
+  "printer_model": "prusa.model.coreonemmu3",
+  "settings": {
+    "max_layer_height": 0.15,
+    "min_layer_height": 0.05,
+    "nozzle_diameter": 0.25,
+    "retraction_length": 0.8,
+    "z_hop": 0.15
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Prusa CORE One MMU3 0.25 nozzle"
+}

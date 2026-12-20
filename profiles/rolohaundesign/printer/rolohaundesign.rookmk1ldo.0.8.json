@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "rolohaundesign.rookmk1ldo.0.8",
+  "type": "printer",
+  "name": "Rook MK1 LDO 0.8 nozzle",
+  "inherits": "rolohaundesign.printer.rookmk1ldo_common",
+  "origin": "system",
+  "tags": [
+    "vendor:rolohaundesign",
+    "model:rolohaundesign.rookmk1ldo",
+    "nozzle:0.8"
+  ],
+  "printer_model": "rolohaundesign.model.rookmk1ldo",
+  "settings": {
+    "max_layer_height": 0.6,
+    "min_layer_height": 0.2,
+    "nozzle_diameter": 0.8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile RolohaunDesign 2.4.0.3: Rook MK1 LDO 0.8 nozzle"
+}

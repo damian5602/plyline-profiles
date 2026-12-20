@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_tpu_85a_bbl_p1p",
+  "type": "filament",
+  "name": "Bambu TPU 85A",
+  "inherits": "bambu.filament.bambu_tpu_85a_base",
+  "origin": "system",
+  "compatible": "(has_tag('model:bambu.p1p') || has_tag('model:bambu.p1s') || has_tag('model:bambu.x1') || has_tag('model:bambu.x1carbon') || has_tag('model:bambu.x1e')) && (has_tag('nozzle:0.6') || has_tag('nozzle:0.8'))",
+  "settings": {
+    "filament_adaptive_volumetric_speed": false,
+    "filament_cooling_before_tower": 0,
+    "filament_flow_ratio": 1,
+    "filament_flush_temp": 0,
+    "filament_flush_volumetric_speed": 0,
+    "filament_pre_cooling_temperature": 0,
+    "filament_ramming_travel_time": 0,
+    "filament_ramming_volumetric_speed": -1,
+    "long_retractions_when_ec": false,
+    "retraction_distances_when_ec": 0,
+    "slow_down_min_speed": 10,
+    "volumetric_speed_coefficients": "0 0 0 0 0 0"
+  },
+  "overrides": {
+    "long_retractions_when_cut": true,
+    "retract_on_layer_change": true,
+    "wipe": true
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu TPU 85A @BBL P1P"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "magicmaker.filament.generic_peek_mm",
+  "type": "filament",
+  "name": "Generic PEEK",
+  "inherits": "magicmaker.filament.fdm_filament_peek",
+  "origin": "system",
+  "compatible": "has_tag('model:magicmaker.mmboneking') || has_tag('model:magicmaker.mmhjsk')",
+  "settings": {
+    "bed_temperature": 60,
+    "bed_temperature_initial_layer": 60,
+    "fan_max_speed": 40,
+    "filament_cost": 1000,
+    "filament_diameter": 1.75,
+    "filament_max_volumetric_speed": 10,
+    "full_fan_speed_layer": 5,
+    "nozzle_temperature": 420,
+    "nozzle_temperature_initial_layer": 420,
+    "nozzle_temperature_range_high": 460,
+    "nozzle_temperature_range_low": 380,
+    "temperature_vitrification": 340
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile MagicMaker 2.4.0.6: Generic PEEK @MM"
+}

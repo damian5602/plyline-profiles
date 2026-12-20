@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "folgertech.printer.ft_6_common",
+  "type": "printer",
+  "name": "Folgertech FT-6 (common)",
+  "inherits": "folgertech.printer.fdm_folgertech_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 700,
+    "bed_size_y": 350,
+    "extruder_count": 1,
+    "max_print_height": 400,
+    "printer_model": "Folgertech FT-6"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Folgertech 2.4.0.3: Folgertech FT-6 (common)"
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "lulzbot.model.tazprodual",
+  "type": "printer_model",
+  "name": "Lulzbot Taz Pro Dual",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Lulzbot",
+    "model": "Lulzbot Taz Pro Dual",
+    "nozzles": [
+      0.5
+    ],
+    "cover": "cover/tazprodual.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Lulzbot 2.4.0.6: Lulzbot Taz Pro Dual"
+}

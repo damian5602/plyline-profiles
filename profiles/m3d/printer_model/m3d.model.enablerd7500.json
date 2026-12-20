@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "m3d.model.enablerd7500",
+  "type": "printer_model",
+  "name": "M3D Enabler D7500",
+  "origin": "system",
+  "metadata": {
+    "vendor": "M3D",
+    "model": "M3D Enabler D7500",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/enablerd7500.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile M3D 2.4.0.6: M3D Enabler D7500"
+}

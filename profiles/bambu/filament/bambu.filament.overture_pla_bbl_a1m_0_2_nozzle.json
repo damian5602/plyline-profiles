@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.overture_pla_bbl_a1m_0_2_nozzle",
+  "type": "filament",
+  "name": "Overture PLA @BBL A1M 0.2 nozzle",
+  "inherits": "bambu.filament.overture_pla_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.a1mini') && has_tag('nozzle:0.2')",
+  "settings": {
+    "bed_temperature": 60,
+    "bed_temperature_initial_layer": 60,
+    "fan_cooling_layer_time": 80,
+    "fan_max_speed": 80,
+    "fan_min_speed": 60,
+    "filament_max_volumetric_speed": 1.6,
+    "slow_down_layer_time": 8,
+    "textured_plate_temp": 65,
+    "textured_plate_temp_initial_layer": 65
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Overture PLA @BBL A1M 0.2 nozzle"
+}

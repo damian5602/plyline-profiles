@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "creality.process.0_28mm_superdraft_creality_ender5pro_2019_1_0",
+  "type": "process",
+  "name": "0.28mm SuperDraft",
+  "inherits": "creality.process.fdm_process_creality_common_1_0",
+  "origin": "system",
+  "compatible": "has_tag('model:creality.ender_5pro2019') && has_tag('nozzle:1.0')",
+  "settings": {
+    "layer_height": 0.28,
+    "top_shell_layers": 4,
+    "travel_acceleration": 500
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: 0.28mm SuperDraft @Creality Ender5Pro (2019) 1.0"
+}

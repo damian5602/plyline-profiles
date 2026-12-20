@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "bambu.h2c.0.8",
+  "type": "printer",
+  "name": "Bambu Lab H2C 0.8 nozzle",
+  "inherits": "bambu.printer.h2c_common",
+  "origin": "system",
+  "tags": [
+    "vendor:bambu",
+    "model:bambu.h2c",
+    "nozzle:0.8"
+  ],
+  "printer_model": "bambu.model.h2c",
+  "settings": {
+    "max_layer_height": 0.56,
+    "min_layer_height": 0.16,
+    "nozzle_diameter": 0.8,
+    "retraction_length": 3
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu Lab H2C 0.8 nozzle"
+}

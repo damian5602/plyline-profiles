@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "creality.process.0_44mm_superextrachunky_creality_cr_6_0_6",
+  "type": "process",
+  "name": "0.44mm SuperExtraChunky",
+  "inherits": "creality.process.fdm_process_creality_common",
+  "origin": "system",
+  "compatible": "(has_tag('model:creality.cr_6max') || has_tag('model:creality.cr_6se')) && has_tag('nozzle:0.6')",
+  "settings": {
+    "infill_line_width": 0.6,
+    "initial_layer_height": 0.3,
+    "initial_layer_line_width": 0.6,
+    "inner_wall_line_width": 0.6,
+    "internal_solid_infill_line_width": 0.6,
+    "layer_height": 0.44,
+    "line_width": 0.6,
+    "outer_wall_line_width": 0.6,
+    "support_line_width": 0.6,
+    "top_shell_layers": 4,
+    "top_surface_line_width": 0.6,
+    "travel_acceleration": 500
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: 0.44mm SuperExtraChunky @Creality CR-6 0.6"
+}

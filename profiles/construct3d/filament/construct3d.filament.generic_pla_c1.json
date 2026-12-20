@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "construct3d.filament.generic_pla_c1",
+  "type": "filament",
+  "name": "Generic PLA @C1",
+  "inherits": "construct3d.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "has_tag('vendor:construct3d')",
+  "settings": {
+    "bed_temperature": 62,
+    "bed_temperature_initial_layer": 68,
+    "filament_flow_ratio": 0.98,
+    "filament_max_volumetric_speed": 30,
+    "slow_down_layer_time": 4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile CONSTRUCT3D 2.4.0.4: Generic PLA @C1"
+}

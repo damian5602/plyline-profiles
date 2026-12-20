@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "rolohaundesign.rookmk1ldo.0.4",
+  "type": "printer",
+  "name": "Rook MK1 LDO 0.4 nozzle",
+  "inherits": "rolohaundesign.printer.rookmk1ldo_common",
+  "origin": "system",
+  "tags": [
+    "vendor:rolohaundesign",
+    "model:rolohaundesign.rookmk1ldo",
+    "nozzle:0.4"
+  ],
+  "printer_model": "rolohaundesign.model.rookmk1ldo",
+  "settings": {
+    "nozzle_diameter": 0.4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile RolohaunDesign 2.4.0.3: Rook MK1 LDO 0.4 nozzle"
+}

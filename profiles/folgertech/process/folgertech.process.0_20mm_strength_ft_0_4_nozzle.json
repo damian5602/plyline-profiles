@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "folgertech.process.0_20mm_strength_ft_0_4_nozzle",
+  "type": "process",
+  "name": "0.20mm Strength",
+  "inherits": "folgertech.process.fdm_process_folgertech_common",
+  "origin": "system",
+  "compatible": "(has_tag('model:folgertech.ft_5') || has_tag('model:folgertech.ft_6') || has_tag('model:folgertech.i3')) && has_tag('nozzle:0.4')",
+  "settings": {
+    "outer_wall_speed": 30,
+    "sparse_infill_density": 25,
+    "wall_loops": 6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Folgertech 2.4.0.3: 0.20mm Strength @FT 0.4 nozzle"
+}

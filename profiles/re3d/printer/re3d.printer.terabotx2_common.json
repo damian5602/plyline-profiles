@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "re3d.printer.terabotx2_common",
+  "type": "printer",
+  "name": "re3D TerabotX 2 (common)",
+  "inherits": "re3d.printer.fgf_re3d_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 892,
+    "bed_size_y": 908,
+    "extruder_count": 1,
+    "max_print_height": 870,
+    "printer_model": "re3D TerabotX 2"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile re3D 3.0.0.13: re3D TerabotX 2 (common)"
+}

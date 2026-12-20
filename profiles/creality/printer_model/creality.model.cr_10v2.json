@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "creality.model.cr_10v2",
+  "type": "printer_model",
+  "name": "Creality CR-10 V2",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Creality",
+    "model": "Creality CR-10 V2",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/cr_10v2.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: Creality CR-10 V2"
+}

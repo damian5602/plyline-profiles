@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "tiertime.filament.tiertime_pla",
+  "type": "filament",
+  "name": "Tiertime PLA",
+  "inherits": "tiertime.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "has_tag('model:tiertime.up310pro') || has_tag('model:tiertime.up400pro')",
+  "settings": {
+    "filament_cost": 24.99,
+    "filament_density": 1.26,
+    "filament_flow_ratio": 0.98,
+    "filament_max_volumetric_speed": 21,
+    "filament_vendor": "Tiertime"
+  },
+  "overrides": {
+    "long_retractions_when_cut": true,
+    "retraction_distances_when_cut": 18
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Tiertime 2.4.0.5: Tiertime PLA"
+}

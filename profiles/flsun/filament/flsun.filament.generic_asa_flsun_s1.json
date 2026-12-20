@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "flsun.filament.generic_asa_flsun_s1",
+  "type": "filament",
+  "name": "Generic ASA @FLSun S1",
+  "inherits": "flsun.filament.fdm_filament_asa",
+  "origin": "system",
+  "compatible": "has_tag('model:flsun.s1') || has_tag('model:flsun.t1')",
+  "settings": {
+    "complete_print_exhaust_fan_speed": 0,
+    "dont_slow_down_outer_wall": true,
+    "during_print_exhaust_fan_speed": 0,
+    "fan_max_speed": 50,
+    "fan_min_speed": 35,
+    "filament_cost": 0,
+    "filament_density": 1.05,
+    "filament_flow_ratio": 0.95,
+    "filament_max_volumetric_speed": 25,
+    "full_fan_speed_layer": 3,
+    "nozzle_temperature": 280,
+    "nozzle_temperature_initial_layer": 280,
+    "nozzle_temperature_range_high": 300,
+    "overhang_fan_speed": 35,
+    "slow_down_layer_time": 2,
+    "slow_down_min_speed": 80,
+    "temperature_vitrification": 100
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FLSun 2.4.0.5: Generic ASA @FLSun S1"
+}

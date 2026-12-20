@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.qidi_peba_95a",
+  "type": "filament",
+  "name": "QIDI PEBA 95A",
+  "inherits": "qidi.filament.fdm_filament_tpu",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.q1pro') || has_tag('model:qidi.x_max3') || has_tag('model:qidi.x_plus3') || has_tag('model:qidi.x_plus4') || has_tag('model:qidi.x_smart3')",
+  "settings": {
+    "filament_density": 1.15,
+    "filament_flow_ratio": 1,
+    "filament_max_volumetric_speed": 6,
+    "filament_type": "OTHER",
+    "filament_vendor": "QIDI",
+    "nozzle_temperature": 250,
+    "nozzle_temperature_initial_layer": 250,
+    "nozzle_temperature_range_high": 260,
+    "nozzle_temperature_range_low": 230,
+    "pressure_advance": 0.04,
+    "slow_down_layer_time": 14
+  },
+  "overrides": {
+    "retraction_length": 0.8,
+    "z_hop": 0
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: QIDI PEBA 95A"
+}

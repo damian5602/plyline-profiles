@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "blocks.process.0_30mm_extra_draft_0_4_nozzle_blocks_pro_s100",
+  "type": "process",
+  "name": "0.30mm Extra Draft 0.4 nozzle",
+  "inherits": "blocks.process.fdm_process_blocks_common",
+  "origin": "system",
+  "compatible": "has_tag('model:blocks.pros100') && has_tag('nozzle:0.4')",
+  "settings": {
+    "layer_height": 0.3,
+    "top_shell_layers": 4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Blocks 2.4.0.15: 0.30mm Extra Draft 0.4 nozzle @Blocks_Pro_S100"
+}

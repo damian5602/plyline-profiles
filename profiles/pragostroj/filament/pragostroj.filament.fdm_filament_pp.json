@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "pragostroj.filament.fdm_filament_pp",
+  "type": "filament",
+  "name": "fdm_filament_pp",
+  "inherits": "pragostroj.filament.fdm_filament_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_type": "PP"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Pragostroj 1.0.1.1: fdm_filament_pp"
+}

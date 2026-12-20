@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "colido.filament.colido_pla_colido_sr1",
+  "type": "filament",
+  "name": "CoLiDo PLA",
+  "inherits": "colido.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "has_tag('model:colido.sr1')",
+  "settings": {
+    "additional_cooling_fan_speed": 100,
+    "filament_flow_ratio": 1.05,
+    "filament_max_volumetric_speed": 21,
+    "filament_vendor": "CoLiDo",
+    "nozzle_temperature_range_high": 250,
+    "slow_down_layer_time": 8
+  },
+  "overrides": {
+    "deretraction_speed": 40
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile CoLiDo 2.4.0.7: CoLiDo PLA @CoLiDo SR1"
+}

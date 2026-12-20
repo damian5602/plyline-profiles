@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "elegoo.filament.generic_pet_elegoo_centauri",
+  "type": "filament",
+  "name": "Generic PET",
+  "inherits": "elegoo.filament.generic_pet_base",
+  "origin": "system",
+  "compatible": "has_tag('model:elegoo.centauri') || has_tag('model:elegoo.centauricarbon') || has_tag('model:elegoo.centauricarbon2')",
+  "settings": {
+    "bed_temperature": 90,
+    "bed_temperature_initial_layer": 90,
+    "fan_cooling_layer_time": 8,
+    "fan_max_speed": 60,
+    "fan_min_speed": 20,
+    "filament_flow_ratio": 1,
+    "nozzle_temperature": 270,
+    "nozzle_temperature_initial_layer": 270,
+    "nozzle_temperature_range_high": 280,
+    "nozzle_temperature_range_low": 250,
+    "overhang_fan_threshold": "25%",
+    "slow_down_layer_time": 4,
+    "textured_plate_temp": 90,
+    "textured_plate_temp_initial_layer": 90
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Generic PET @Elegoo Centauri"
+}

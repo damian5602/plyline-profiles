@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.overture_abs_qidi_x_plus_4_0_4_nozzle",
+  "type": "filament",
+  "name": "Overture ABS @Qidi X-Plus 4 0.4 nozzle",
+  "inherits": "qidi.filament.fdm_filament_abs",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.x_plus4')",
+  "settings": {
+    "activate_chamber_temp_control": false,
+    "chamber_temperature": 60,
+    "during_print_exhaust_fan_speed": 0,
+    "fan_cooling_layer_time": 60,
+    "fan_min_speed": 20,
+    "filament_density": 1.05,
+    "filament_flow_ratio": 0.96,
+    "filament_max_volumetric_speed": 17,
+    "filament_vendor": "Overture",
+    "nozzle_temperature": 255,
+    "nozzle_temperature_initial_layer": 250,
+    "pressure_advance": 0.033,
+    "slow_down_layer_time": 6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: Overture ABS @Qidi X-Plus 4 0.4 nozzle"
+}

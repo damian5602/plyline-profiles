@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "elegoo.filament.generic_asa_elegoo",
+  "type": "filament",
+  "name": "Generic ASA @Elegoo",
+  "inherits": "elegoo.filament.generic_asa_base",
+  "origin": "system",
+  "compatible": "has_tag('model:elegoo.neptune') || has_tag('model:elegoo.neptune2') || has_tag('model:elegoo.neptune2d') || has_tag('model:elegoo.neptune2s') || has_tag('model:elegoo.neptune3') || has_tag('model:elegoo.neptune3max') || has_tag('model:elegoo.neptune3plus') || has_tag('model:elegoo.neptune3pro') || has_tag('model:elegoo.neptune4') || has_tag('model:elegoo.neptune4max') || has_tag('model:elegoo.neptune4plus') || has_tag('model:elegoo.neptune4pro') || has_tag('model:elegoo.neptunex')",
+  "settings": {
+    "disable_fan_first_layers": 3,
+    "filament_density": 1.1,
+    "filament_diameter": 1.75,
+    "filament_end_gcode": "; filament end gcode \n",
+    "filament_flow_ratio": 1,
+    "filament_minimal_purge_on_wipe_tower": 15,
+    "filament_soluble": false,
+    "filament_start_gcode": "; Filament gcode\n",
+    "full_fan_speed_layer": 0,
+    "temperature_vitrification": 100
+  },
+  "overrides": {
+    "retract_on_layer_change": true,
+    "wipe": true
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Generic ASA @Elegoo"
+}

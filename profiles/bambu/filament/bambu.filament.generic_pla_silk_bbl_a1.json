@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.generic_pla_silk_bbl_a1",
+  "type": "filament",
+  "name": "Generic PLA Silk",
+  "inherits": "bambu.filament.generic_pla_silk_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.a1')",
+  "settings": {
+    "fan_cooling_layer_time": 80,
+    "fan_max_speed": 80,
+    "fan_min_speed": 60,
+    "filament_max_volumetric_speed": 7.5
+  },
+  "overrides": {
+    "retraction_length": 0.5
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Generic PLA Silk @BBL A1"
+}

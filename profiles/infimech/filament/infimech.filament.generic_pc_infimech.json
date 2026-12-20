@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "infimech.filament.generic_pc_infimech",
+  "type": "filament",
+  "name": "Generic PC",
+  "inherits": "infimech.filament.fdm_filament_pc",
+  "origin": "system",
+  "compatible": "has_tag('model:infimech.tx')",
+  "settings": {
+    "filament_flow_ratio": 0.94,
+    "filament_max_volumetric_speed": 12,
+    "filament_vendor": "Generic",
+    "pressure_advance": 0.058
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile InfiMech 2.4.0.7: Generic PC @InfiMech"
+}

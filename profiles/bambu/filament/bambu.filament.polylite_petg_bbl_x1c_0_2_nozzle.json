@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.polylite_petg_bbl_x1c_0_2_nozzle",
+  "type": "filament",
+  "name": "PolyLite PETG @BBL X1C 0.2 nozzle",
+  "inherits": "bambu.filament.polylite_petg_base",
+  "origin": "system",
+  "compatible": "(has_tag('model:bambu.p1s') || has_tag('model:bambu.x1') || has_tag('model:bambu.x1carbon') || has_tag('model:bambu.x1e')) && has_tag('nozzle:0.2')",
+  "settings": {
+    "filament_adaptive_volumetric_speed": false,
+    "filament_cooling_before_tower": 0,
+    "filament_flush_temp": 0,
+    "filament_flush_volumetric_speed": 0,
+    "filament_max_volumetric_speed": 1,
+    "filament_pre_cooling_temperature": 0,
+    "filament_ramming_travel_time": 0,
+    "filament_ramming_volumetric_speed": -1,
+    "long_retractions_when_ec": false,
+    "nozzle_temperature": 255,
+    "nozzle_temperature_initial_layer": 255,
+    "nozzle_temperature_range_high": 270,
+    "retraction_distances_when_ec": 0,
+    "slow_down_min_speed": 20,
+    "volumetric_speed_coefficients": "0 0 0 0 0 0"
+  },
+  "overrides": {
+    "long_retractions_when_cut": true,
+    "retract_on_layer_change": true,
+    "wipe": true
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: PolyLite PETG @BBL X1C 0.2 nozzle"
+}

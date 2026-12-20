@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "felix_printers.printer.fooddouble_common",
+  "type": "printer",
+  "name": "FELIX Food Double (common)",
+  "inherits": "felix_printers.printer.fdm_felix_food_double_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "extruder_count": 2,
+    "printer_model": "FELIX Food Double"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FELIX Printers 1.0.0.0: FELIX Food Double (common)"
+}

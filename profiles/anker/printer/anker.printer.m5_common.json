@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "anker.printer.m5_common",
+  "type": "printer",
+  "name": "Anker M5 (common)",
+  "inherits": "anker.printer.fdm_marlin_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "auxiliary_fan": false,
+    "bed_exclude_area": "",
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 235,
+    "bed_size_y": 235,
+    "extruder_clearance_height_to_lid": 250,
+    "extruder_clearance_height_to_rod": 30,
+    "extruder_clearance_radius": 45,
+    "kinematics": "cartesian",
+    "nozzle_type": "brass",
+    "printer_model": "Anker M5"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Anker 2.4.0.7: Anker M5 (common)"
+}

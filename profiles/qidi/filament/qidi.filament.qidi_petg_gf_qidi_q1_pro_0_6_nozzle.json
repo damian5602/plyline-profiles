@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.qidi_petg_gf_qidi_q1_pro_0_6_nozzle",
+  "type": "filament",
+  "name": "QIDI PETG-GF @Qidi Q1 Pro 0.6 nozzle",
+  "inherits": "qidi.filament.fdm_filament_pet",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.q1pro') && has_tag('nozzle:0.6')",
+  "settings": {
+    "fan_cooling_layer_time": 30,
+    "fan_max_speed": 50,
+    "fan_min_speed": 20,
+    "filament_density": 1.24,
+    "filament_flow_ratio": 0.95,
+    "filament_max_volumetric_speed": 8,
+    "filament_type": "OTHER",
+    "full_fan_speed_layer": 0,
+    "nozzle_temperature": 255,
+    "nozzle_temperature_initial_layer": 255,
+    "overhang_fan_speed": 100,
+    "overhang_fan_threshold": "10%",
+    "pressure_advance": 0.032,
+    "slow_down_layer_time": 8,
+    "slow_down_min_speed": 20
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: QIDI PETG-GF @Qidi Q1 Pro 0.6 nozzle"
+}

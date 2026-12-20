@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "lh.printer.fdm_lh_mmu_common",
+  "type": "printer",
+  "name": "fdm_lh_mmu_common",
+  "inherits": "lh.printer.fdm_lh_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "cooling_tube_length": 0,
+    "cooling_tube_retraction": 0,
+    "end_gcode": "PRINT_END\n\n_SP_PRINT_END",
+    "extra_loading_move": 0,
+    "machine_tool_change_time": 20,
+    "manual_filament_change": false,
+    "parking_pos_retraction": 0,
+    "start_gcode": " _SP_PRINT_START LANE={initial_tool} TEMP={nozzle_temperature_initial_layer}\n\nPRINT_START_LHS BED={bed_temperature_initial_layer_single} HOTEND={nozzle_temperature_initial_layer} AUTOMESH=1 AUTOPURGE=1 QUIETMODE={if print_preset =~ /.*Quiet.*/ }1{else}0{endif}\n\n",
+    "toolchange_gcode": " _SP_SET_PURGE PURGE={first_flush_volume} "
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile LH 2.4.0.7: fdm_lh_mmu_common"
+}

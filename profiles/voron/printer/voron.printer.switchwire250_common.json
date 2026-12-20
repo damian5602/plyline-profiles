@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "voron.printer.switchwire250_common",
+  "type": "printer",
+  "name": "Voron Switchwire 250 (common)",
+  "inherits": "voron.printer.fdm_klipper_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_size_x": 250,
+    "bed_size_y": 210,
+    "max_print_height": 240,
+    "printer_model": "Voron Switchwire 250"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Voron 2.4.0.3: Voron Switchwire 250 (common)"
+}

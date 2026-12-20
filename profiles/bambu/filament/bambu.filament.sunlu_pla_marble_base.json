@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.sunlu_pla_marble_base",
+  "type": "filament",
+  "name": "SUNLU PLA Marble @base",
+  "inherits": "bambu.filament.fdm_filament_pla",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_cost": 31.99,
+    "filament_density": 1.25,
+    "filament_flow_ratio": 0.98,
+    "filament_vendor": "SUNLU"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: SUNLU PLA Marble @base"
+}

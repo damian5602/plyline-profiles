@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.qidi_asa",
+  "type": "filament",
+  "name": "QIDI ASA",
+  "inherits": "qidi.filament.fdm_filament_asa",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.x_cfpro') || has_tag('model:qidi.x_max') || has_tag('model:qidi.x_max3') || has_tag('model:qidi.x_plus') || has_tag('model:qidi.x_plus3') || has_tag('model:qidi.x_smart3')",
+  "settings": {
+    "chamber_temperature": 55,
+    "fan_cooling_layer_time": 40,
+    "fan_max_speed": 50,
+    "filament_density": 1.07,
+    "filament_flow_ratio": 0.92,
+    "filament_max_volumetric_speed": 16,
+    "nozzle_temperature": 270,
+    "nozzle_temperature_initial_layer": 250,
+    "pressure_advance": 0.021,
+    "slow_down_layer_time": 4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: QIDI ASA"
+}

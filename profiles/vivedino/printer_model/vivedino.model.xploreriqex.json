@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "vivedino.model.xploreriqex",
+  "type": "printer_model",
+  "name": "Xplorer IQEX",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Vivedino",
+    "model": "Xplorer IQEX",
+    "nozzles": [
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/xploreriqex.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Vivedino 2.4.0.13: Xplorer IQEX"
+}

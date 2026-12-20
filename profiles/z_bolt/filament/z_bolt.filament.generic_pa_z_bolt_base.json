@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "z_bolt.filament.generic_pa_z_bolt_base",
+  "type": "filament",
+  "name": "Generic PA @Z-Bolt Base",
+  "inherits": "z_bolt.filament.fdm_filament_pa",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_temperature": 140,
+    "bed_temperature_initial_layer": 140,
+    "chamber_temperature": 80,
+    "fan_cooling_layer_time": 5,
+    "fan_max_speed": 30,
+    "fan_min_speed": 10,
+    "filament_flow_ratio": 0.96,
+    "nozzle_temperature": 270,
+    "nozzle_temperature_initial_layer": 270,
+    "overhang_fan_threshold": "0%",
+    "textured_plate_temp": 130,
+    "textured_plate_temp_initial_layer": 140
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Z-Bolt 2.4.0.4: Generic PA @Z-Bolt Base"
+}

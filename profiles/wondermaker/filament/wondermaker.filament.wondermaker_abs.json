@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "wondermaker.filament.wondermaker_abs",
+  "type": "filament",
+  "name": "WonderMaker ABS",
+  "inherits": "wondermaker.filament.fdm_filament_abs",
+  "origin": "system",
+  "compatible": "has_tag('vendor:wondermaker')",
+  "settings": {
+    "filament_cost": 24.99,
+    "filament_flow_ratio": 0.95,
+    "filament_multitool_ramming": true,
+    "filament_vendor": "WonderMaker"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile WonderMaker 2.4.0.5: WonderMaker ABS"
+}

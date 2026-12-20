@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "blocks.filament.blocks_pva_base",
+  "type": "filament",
+  "name": "Blocks PVA @base",
+  "inherits": "blocks.filament.fdm_filament_pva",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_flow_ratio": 0.98,
+    "filament_max_volumetric_speed": 20,
+    "filament_vendor": "Blocks"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Blocks 2.4.0.15: Blocks PVA @base"
+}

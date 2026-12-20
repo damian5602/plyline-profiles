@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "meltingplot.process.0_56mm_optimal_1_2_nozzle_meltingplot_mbl",
+  "type": "process",
+  "name": "0.56mm Optimal 1.2 nozzle",
+  "inherits": "meltingplot.process.fdm_process_meltingplot_mbl_12_nozzle",
+  "origin": "system",
+  "compatible": "(has_tag('model:meltingplot.mbl133') || has_tag('model:meltingplot.mbl136') || has_tag('model:meltingplot.mbl308') || has_tag('model:meltingplot.mbl480')) && has_tag('nozzle:1.2')",
+  "settings": {
+    "infill_line_width": 1.44,
+    "initial_layer_line_width": 1.44,
+    "inner_wall_line_width": 1.44,
+    "internal_solid_infill_line_width": 1.44,
+    "layer_height": 0.56,
+    "line_width": 1.44,
+    "outer_wall_line_width": 1.32,
+    "support_line_width": 1.2,
+    "top_surface_line_width": 1.32
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Meltingplot 2.4.0.2: 0.56mm Optimal 1.2 nozzle @Meltingplot MBL"
+}

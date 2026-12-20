@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_petg_translucent_bbl_a2l",
+  "type": "filament",
+  "name": "Bambu PETG Translucent @BBL A2L",
+  "inherits": "bambu.filament.bambu_petg_translucent_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.a2l')",
+  "settings": {
+    "filament_flush_temp": 0,
+    "filament_start_gcode": "",
+    "slow_down_layer_time": 8
+  },
+  "overrides": {
+    "long_retractions_when_cut": true,
+    "retraction_distances_when_cut": 18,
+    "retraction_length": 0.3
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu PETG Translucent @BBL A2L"
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "blocks.process.0_50mm_draft_0_8_nozzle_blocks_pro_s100",
+  "type": "process",
+  "name": "0.50mm Draft 0.8 nozzle",
+  "inherits": "blocks.process.fdm_process_common_0_8_nozzle",
+  "origin": "system",
+  "compatible": "has_tag('model:blocks.pros100') && has_tag('nozzle:0.8')",
+  "settings": {
+    "layer_height": 0.5,
+    "top_shell_layers": 4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Blocks 2.4.0.15: 0.50mm Draft 0.8 nozzle @Blocks_Pro_S100"
+}

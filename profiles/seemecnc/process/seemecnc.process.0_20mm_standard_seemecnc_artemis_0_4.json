@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "seemecnc.process.0_20mm_standard_seemecnc_artemis_0_4",
+  "type": "process",
+  "name": "0.20mm Standard",
+  "inherits": "seemecnc.process.seemecnc_process_base_0_4mm",
+  "origin": "system",
+  "compatible": "(has_tag('model:seemecnc.artemis300') || has_tag('model:seemecnc.bossdelta300') || has_tag('model:seemecnc.bossdelta500_0505') || has_tag('model:seemecnc.bossdelta500_0510') || has_tag('model:seemecnc.bossdelta500_0521') || has_tag('model:seemecnc.rostockmaxv3_2') || has_tag('model:seemecnc.rostockmaxv4')) && has_tag('nozzle:0.4')",
+  "settings": {
+    "alternate_extra_wall": false,
+    "counterbore_hole_bridging": "none",
+    "initial_layer_height": 0.2,
+    "layer_height": 0.2,
+    "skirt_distance": 2,
+    "skirt_loops": 0,
+    "spiral_mode": false
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile SeeMeCNC 2.4.0.6: 0.20mm Standard @SeeMeCNC Artemis 0.4"
+}

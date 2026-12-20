@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_breakaway_support_base",
+  "type": "filament",
+  "name": "Snapmaker Breakaway Support @base",
+  "inherits": "snapmaker.filament.snapmaker_j1_pva_base",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_temperature": 65,
+    "bed_temperature_initial_layer": 70,
+    "filament_cost": 100,
+    "filament_density": 1.32,
+    "filament_flow_ratio": 0.98,
+    "filament_max_volumetric_speed": 12,
+    "filament_type": "OTHER",
+    "nozzle_temperature_initial_layer": 230,
+    "nozzle_temperature_range_low": 200
+  },
+  "overrides": {
+    "retraction_length": 1.8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker Breakaway Support @base"
+}

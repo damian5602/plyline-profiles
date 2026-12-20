@@ -1,0 +1,6 @@
+{
+  "vendor": "twotrees",
+  "version": "2.2.0",
+  "name": "TwoTrees",
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"TwoTrees\" 2.4.0.5 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 2 printers (2 models), 2 filaments, 14 processes."
+}

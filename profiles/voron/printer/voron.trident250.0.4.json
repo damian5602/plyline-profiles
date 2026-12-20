@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "voron.trident250.0.4",
+  "type": "printer",
+  "name": "Voron Trident 250 0.4 nozzle",
+  "inherits": "voron.printer.trident250_common",
+  "origin": "system",
+  "tags": [
+    "vendor:voron",
+    "model:voron.trident250",
+    "nozzle:0.4"
+  ],
+  "printer_model": "voron.model.trident250",
+  "settings": {
+    "max_layer_height": 0.32,
+    "min_layer_height": 0.1
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Voron 2.4.0.3: Voron Trident 250 0.4 nozzle"
+}

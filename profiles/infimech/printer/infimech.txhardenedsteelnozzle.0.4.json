@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "infimech.txhardenedsteelnozzle.0.4",
+  "type": "printer",
+  "name": "InfiMech TX HSN 0.4 nozzle",
+  "inherits": "infimech.printer.fdm_klipper_common",
+  "origin": "system",
+  "tags": [
+    "vendor:infimech",
+    "model:infimech.txhardenedsteelnozzle",
+    "nozzle:0.4"
+  ],
+  "printer_model": "infimech.model.txhardenedsteelnozzle",
+  "settings": {
+    "bed_size_x": 220,
+    "bed_size_y": 220,
+    "max_print_height": 250,
+    "printer_model": "InfiMech TX Hardened Steel Nozzle"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile InfiMech 2.4.0.7: InfiMech TX HSN 0.4 nozzle"
+}

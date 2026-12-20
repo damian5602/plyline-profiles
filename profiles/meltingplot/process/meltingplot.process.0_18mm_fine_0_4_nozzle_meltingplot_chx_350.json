@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "meltingplot.process.0_18mm_fine_0_4_nozzle_meltingplot_chx_350",
+  "type": "process",
+  "name": "0.18mm Fine 0.4 nozzle",
+  "inherits": "meltingplot.process.fdm_process_meltingplot_chx_small_nozzle",
+  "origin": "system",
+  "compatible": "has_tag('model:meltingplot.chx350') && has_tag('nozzle:0.4')",
+  "settings": {
+    "layer_height": 0.18
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Meltingplot 2.4.0.2: 0.18mm Fine 0.4 nozzle @Meltingplot CHX 350"
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "vzbot.printer.330awd_common",
+  "type": "printer",
+  "name": "Vzbot 330 AWD (common)",
+  "inherits": "vzbot.printer.fdm_klipper_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_size_x": 330,
+    "bed_size_y": 330,
+    "max_print_height": 400,
+    "printer_model": "Vzbot 330 AWD"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Vzbot 2.4.0.4: Vzbot 330 AWD (common)"
+}

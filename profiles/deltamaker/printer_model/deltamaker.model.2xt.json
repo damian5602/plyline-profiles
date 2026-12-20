@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "deltamaker.model.2xt",
+  "type": "printer_model",
+  "name": "DeltaMaker 2XT",
+  "origin": "system",
+  "metadata": {
+    "vendor": "DeltaMaker",
+    "model": "DeltaMaker 2XT",
+    "nozzles": [
+      0.5
+    ],
+    "cover": "cover/2xt.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile DeltaMaker 2.4.0.4: DeltaMaker 2XT"
+}

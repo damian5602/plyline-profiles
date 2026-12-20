@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "tronxy.printer.fdm_machine_common",
+  "type": "printer",
+  "name": "fdm_machine_common",
+  "inherits": "fdm.printer.common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "auxiliary_fan": false,
+    "bed_exclude_area": "0x0",
+    "emit_machine_limits_to_gcode": false,
+    "gcode_flavor": "klipper",
+    "scan_first_layer": false,
+    "thumbnails": ""
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Tronxy 2.4.0.2: fdm_machine_common"
+}

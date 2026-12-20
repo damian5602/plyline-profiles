@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "tiertime.filament.generic_hips_tiertime",
+  "type": "filament",
+  "name": "Generic HIPS",
+  "inherits": "tiertime.filament.fdm_filament_hips",
+  "origin": "system",
+  "compatible": "has_tag('vendor:tiertime')",
+  "settings": {
+    "filament_is_support": true
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Tiertime 2.4.0.5: Generic HIPS @Tiertime"
+}

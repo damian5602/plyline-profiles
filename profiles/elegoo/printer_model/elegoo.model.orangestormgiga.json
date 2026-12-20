@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "elegoo.model.orangestormgiga",
+  "type": "printer_model",
+  "name": "Elegoo OrangeStorm Giga",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Elegoo",
+    "model": "Elegoo OrangeStorm Giga",
+    "nozzles": [
+      0.4,
+      0.6,
+      0.8,
+      1
+    ],
+    "cover": "cover/orangestormgiga.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo OrangeStorm Giga"
+}

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "prusa.filament.generic_tpu_prusa",
+  "type": "filament",
+  "name": "Generic TPU",
+  "inherits": "prusa.filament.generic_tpu_prusa_base",
+  "origin": "system",
+  "compatible": "has_tag('model:prusa.mini') || has_tag('model:prusa.mk3s')",
+  "settings": {
+    "filament_max_volumetric_speed": 3.2
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Generic TPU @Prusa"
+}

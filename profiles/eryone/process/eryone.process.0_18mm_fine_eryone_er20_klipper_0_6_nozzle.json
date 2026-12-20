@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "eryone.process.0_18mm_fine_eryone_er20_klipper_0_6_nozzle",
+  "type": "process",
+  "name": "0.18mm Fine",
+  "inherits": "eryone.process.fdm_process_er20_klipper_0_18_nozzle_0_6",
+  "origin": "system",
+  "compatible": "has_tag('model:eryone.er20klipper') && has_tag('nozzle:0.6')",
+  "settings": {
+    "infill_combination_max_layer_height": 0.6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Eryone 2.4.0.7: 0.18mm Fine @Eryone ER20 Klipper 0.6 nozzle"
+}

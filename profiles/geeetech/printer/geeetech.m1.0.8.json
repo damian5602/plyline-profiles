@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "geeetech.m1.0.8",
+  "type": "printer",
+  "name": "Geeetech M1 0.8 nozzle",
+  "inherits": "geeetech.printer.m1_common",
+  "origin": "system",
+  "tags": [
+    "vendor:geeetech",
+    "model:geeetech.m1",
+    "nozzle:0.8"
+  ],
+  "printer_model": "geeetech.model.m1",
+  "settings": {
+    "max_layer_height": 0.56,
+    "min_layer_height": 0.16,
+    "nozzle_diameter": 0.8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Geeetech 2.4.0.2: Geeetech M1 0.8 nozzle"
+}

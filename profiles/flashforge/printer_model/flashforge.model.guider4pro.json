@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "flashforge.model.guider4pro",
+  "type": "printer_model",
+  "name": "Flashforge Guider4 Pro",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Flashforge",
+    "model": "Flashforge Guider4 Pro",
+    "nozzles": [
+      0.25,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/guider4pro.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: Flashforge Guider4 Pro"
+}

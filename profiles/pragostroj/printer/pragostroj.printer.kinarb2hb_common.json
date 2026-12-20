@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "pragostroj.printer.kinarb2hb_common",
+  "type": "printer",
+  "name": "KINARB 2HB (common)",
+  "inherits": "pragostroj.printer.kinarb_2hb_machine_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "extruder_count": 2,
+    "printer_model": "KINARB 2HB"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Pragostroj 1.0.1.1: KINARB 2HB (common)"
+}

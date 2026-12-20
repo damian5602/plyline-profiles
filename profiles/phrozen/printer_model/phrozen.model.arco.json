@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "phrozen.model.arco",
+  "type": "printer_model",
+  "name": "Phrozen Arco",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Phrozen",
+    "model": "Phrozen Arco",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/arco.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Phrozen 2.4.0.6: Phrozen Arco"
+}

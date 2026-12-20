@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "afinia.filament.afinia_pla_hs",
+  "type": "filament",
+  "name": "Afinia PLA@HS",
+  "inherits": "afinia.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "has_tag('vendor:afinia')",
+  "settings": {
+    "filament_cost": 24.99,
+    "filament_density": 1.26,
+    "filament_flow_ratio": 0.98,
+    "filament_max_volumetric_speed": 21,
+    "filament_vendor": "Afinia"
+  },
+  "overrides": {
+    "long_retractions_when_cut": true,
+    "retraction_distances_when_cut": 18
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Afinia 2.4.0.6: Afinia PLA@HS"
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "prusa.filament.generic_pla_cf_prusa",
+  "type": "filament",
+  "name": "Generic PLA-CF",
+  "inherits": "prusa.filament.generic_pla_cf_prusa_base",
+  "origin": "system",
+  "compatible": "has_tag('model:prusa.mini') || has_tag('model:prusa.mk3s') || has_tag('model:prusa.mk4') || has_tag('model:prusa.mk4mmu3') || has_tag('model:prusa.mk4mmu3hf')",
+  "settings": {
+    "filament_flow_ratio": 0.95,
+    "filament_max_volumetric_speed": 12,
+    "filament_ramming_parameters": "250 100 40 40 40 40 40 | 0.05 40 0.45 40 0.95 40 1.45 40 1.95 40 2.45 40 2.95 40 3.45 40 3.95 40 4.45 40 4.95 40",
+    "slow_down_layer_time": 7
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Generic PLA-CF @Prusa"
+}

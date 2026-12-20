@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "z_bolt.filament.generic_pla_z_bolt_base",
+  "type": "filament",
+  "name": "Generic PLA @Z-Bolt Base",
+  "inherits": "z_bolt.filament.fdm_filament_pla",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_temperature": 60,
+    "bed_temperature_initial_layer": 60,
+    "fan_min_speed": 100,
+    "filament_max_volumetric_speed": 20,
+    "full_fan_speed_layer": 4,
+    "nozzle_temperature": 225,
+    "nozzle_temperature_initial_layer": 225,
+    "textured_plate_temp": 60,
+    "textured_plate_temp_initial_layer": 60
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Z-Bolt 2.4.0.4: Generic PLA @Z-Bolt Base"
+}

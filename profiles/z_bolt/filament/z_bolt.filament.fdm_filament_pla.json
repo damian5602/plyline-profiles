@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "z_bolt.filament.fdm_filament_pla",
+  "type": "filament",
+  "name": "fdm_filament_pla",
+  "inherits": "z_bolt.filament.fdm_filament_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_type": "PLA"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Z-Bolt 2.4.0.4: fdm_filament_pla"
+}

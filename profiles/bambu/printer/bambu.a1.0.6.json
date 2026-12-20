@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bambu.a1.0.6",
+  "type": "printer",
+  "name": "Bambu Lab A1 0.6 nozzle",
+  "inherits": "bambu.printer.a1_common",
+  "origin": "system",
+  "tags": [
+    "vendor:bambu",
+    "model:bambu.a1",
+    "nozzle:0.6"
+  ],
+  "printer_model": "bambu.model.a1",
+  "settings": {
+    "max_layer_height": 0.42,
+    "min_layer_height": 0.12,
+    "nozzle_diameter": 0.6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu Lab A1 0.6 nozzle"
+}

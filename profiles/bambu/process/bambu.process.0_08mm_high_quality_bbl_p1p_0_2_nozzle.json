@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "bambu.process.0_08mm_high_quality_bbl_p1p_0_2_nozzle",
+  "type": "process",
+  "name": "0.08mm High Quality @BBL P1P 0.2 nozzle",
+  "inherits": "bambu.process.fdm_process_single_0_08_nozzle_0_2",
+  "origin": "system",
+  "compatible": "(has_tag('model:bambu.p1p') || has_tag('model:bambu.p1s') || has_tag('model:bambu.x1') || has_tag('model:bambu.x1carbon') || has_tag('model:bambu.x1e')) && has_tag('nozzle:0.2')",
+  "settings": {
+    "default_acceleration": 4000,
+    "elephant_foot_compensation": 0.15,
+    "initial_layer_travel_acceleration": 6000,
+    "outer_wall_acceleration": 2000,
+    "outer_wall_speed": 60,
+    "small_perimeter_speed": 30,
+    "sparse_infill_acceleration": 4000,
+    "sparse_infill_pattern": "gyroid",
+    "support_interface_speed": 80,
+    "top_solid_infill_flow_ratio": 1,
+    "travel_acceleration": 10000
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: 0.08mm High Quality @BBL P1P 0.2 nozzle"
+}

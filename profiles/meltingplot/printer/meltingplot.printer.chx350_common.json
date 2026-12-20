@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "meltingplot.printer.chx350_common",
+  "type": "printer",
+  "name": "Meltingplot CHX 350 (common)",
+  "inherits": "meltingplot.printer.fdm_machine_meltingplot_chx",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 880,
+    "bed_size_y": 422,
+    "extruder_count": 1,
+    "printer_model": "Meltingplot CHX 350"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Meltingplot 2.4.0.2: Meltingplot CHX 350 (common)"
+}

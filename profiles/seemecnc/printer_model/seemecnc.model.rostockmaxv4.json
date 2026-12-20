@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "seemecnc.model.rostockmaxv4",
+  "type": "printer_model",
+  "name": "SeeMeCNC RostockMAX v4",
+  "origin": "system",
+  "metadata": {
+    "vendor": "SeeMeCNC",
+    "model": "SeeMeCNC RostockMAX v4",
+    "nozzles": [
+      0.4,
+      0.5,
+      0.7,
+      1
+    ],
+    "cover": "cover/rostockmaxv4.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile SeeMeCNC 2.4.0.6: SeeMeCNC RostockMAX v4"
+}

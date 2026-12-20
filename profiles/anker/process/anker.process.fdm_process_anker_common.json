@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "anker.process.fdm_process_anker_common",
+  "type": "process",
+  "name": "fdm_process_anker_common",
+  "inherits": "anker.process.fdm_process_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "infill_line_width": 0.48,
+    "initial_layer_line_width": 0.45,
+    "inner_wall_line_width": 0.45,
+    "internal_solid_infill_line_width": 0.45,
+    "line_width": 0.45,
+    "outer_wall_line_width": 0.42,
+    "support_line_width": 0.36
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Anker 2.4.0.7: fdm_process_anker_common"
+}

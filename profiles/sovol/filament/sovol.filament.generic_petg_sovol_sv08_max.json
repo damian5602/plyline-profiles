@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "sovol.filament.generic_petg_sovol_sv08_max",
+  "type": "filament",
+  "name": "Generic PETG @Sovol SV08 MAX",
+  "inherits": "sovol.filament.fdm_filament_pet",
+  "origin": "system",
+  "compatible": "has_tag('model:sovol.sv08max')",
+  "settings": {
+    "activate_air_filtration": false,
+    "bed_temperature": 80,
+    "bed_temperature_initial_layer": 80,
+    "complete_print_exhaust_fan_speed": 50,
+    "disable_fan_first_layers": 1,
+    "during_print_exhaust_fan_speed": 50,
+    "fan_cooling_layer_time": 30,
+    "fan_max_speed": 50,
+    "fan_min_speed": 30,
+    "filament_flow_ratio": 0.98,
+    "filament_max_volumetric_speed": 15,
+    "full_fan_speed_layer": 3,
+    "nozzle_temperature": 255,
+    "nozzle_temperature_initial_layer": 265,
+    "nozzle_temperature_range_high": 280,
+    "nozzle_temperature_range_low": 230,
+    "overhang_fan_speed": 100,
+    "overhang_fan_threshold": "10%",
+    "pressure_advance": 0.048,
+    "slow_down_layer_time": 8,
+    "slow_down_min_speed": 10,
+    "temperature_vitrification": 60
+  },
+  "overrides": {
+    "retraction_length": 0.5,
+    "z_hop": 0.4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Sovol 2.4.0.10: Generic PETG @Sovol SV08 MAX"
+}

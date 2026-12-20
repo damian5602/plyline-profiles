@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "flashforge.filament.sunlu_pla_plus_2_0_ff_ad5m_0_25_nozzle",
+  "type": "filament",
+  "name": "SUNLU PLA+ 2.0",
+  "inherits": "flashforge.filament.sunlu_pla_plus_2_0_base",
+  "origin": "system",
+  "compatible": "(has_tag('model:flashforge.ad5x') || has_tag('model:flashforge.adventurer5m') || has_tag('model:flashforge.adventurer5mpro') || has_tag('model:flashforge.adventurera5')) && has_tag('nozzle:0.25') || has_tag('printer:flashforge.guider4.0.25') || has_tag('printer:flashforge.guider4pro.0.25')",
+  "settings": {
+    "filament_max_volumetric_speed": 1.8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: SUNLU PLA+ 2.0 @FF AD5M 0.25 Nozzle"
+}

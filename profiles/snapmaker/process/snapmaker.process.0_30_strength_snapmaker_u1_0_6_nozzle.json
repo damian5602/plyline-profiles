@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "snapmaker.process.0_30_strength_snapmaker_u1_0_6_nozzle",
+  "type": "process",
+  "name": "0.30 Strength",
+  "inherits": "snapmaker.process.fdm_process_u1_0_30_nozzle_0_6",
+  "origin": "system",
+  "compatible": "has_tag('printer:snapmaker.u1.0.6')",
+  "settings": {
+    "elephant_foot_compensation": 0.15,
+    "filter_out_gap_fill": 1,
+    "gap_fill": true,
+    "ooze_prevention": true,
+    "precise_outer_wall": true,
+    "prime_tower_brim_width": 5,
+    "prime_tower_width": 30,
+    "prime_volume": 68,
+    "seam_gap": "15%",
+    "slowdown_for_curled_perimeters": false,
+    "sparse_infill_density": 25,
+    "standby_temperature_delta": -150,
+    "top_color_penetration_layers": 4,
+    "wall_loops": 4,
+    "wipe_tower_extra_spacing": 120,
+    "wipe_tower_wall_type": "rib"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: 0.30 Strength @Snapmaker U1 (0.6 nozzle)"
+}

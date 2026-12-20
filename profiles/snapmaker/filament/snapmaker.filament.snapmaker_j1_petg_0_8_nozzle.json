@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_j1_petg_0_8_nozzle",
+  "type": "filament",
+  "name": "Snapmaker J1 PETG",
+  "inherits": "snapmaker.filament.snapmaker_j1_petg_base",
+  "origin": "system",
+  "compatible": "has_tag('model:snapmaker.j1') && has_tag('nozzle:0.8')",
+  "settings": {
+    "fan_max_speed": 60,
+    "fan_min_speed": 20
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker J1 PETG @0.8 nozzle"
+}

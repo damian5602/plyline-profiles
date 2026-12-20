@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "infimech.filament.infimech_tpu_basic_ex",
+  "type": "filament",
+  "name": "InfiMech TPU Basic",
+  "inherits": "infimech.filament.fdm_filament_tpu_ex",
+  "origin": "system",
+  "compatible": "has_tag('model:infimech.ex')",
+  "settings": {
+    "filament_max_volumetric_speed": 3,
+    "pressure_advance": 0.034
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile InfiMech 2.4.0.7: InfiMech TPU Basic @EX"
+}

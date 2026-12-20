@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.generic_tpu_95a_qidi",
+  "type": "filament",
+  "name": "Generic TPU 95A @Qidi",
+  "inherits": "qidi.filament.fdm_filament_tpu",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.q1pro') || has_tag('model:qidi.x_cfpro') || has_tag('model:qidi.x_max') || has_tag('model:qidi.x_max3') || has_tag('model:qidi.x_plus') || has_tag('model:qidi.x_plus3') || has_tag('model:qidi.x_plus4') || has_tag('model:qidi.x_smart3')",
+  "settings": {
+    "filament_density": 1.21,
+    "filament_flow_ratio": 1,
+    "filament_max_volumetric_speed": 4,
+    "filament_vendor": "Generic",
+    "nozzle_temperature": 230,
+    "nozzle_temperature_initial_layer": 230,
+    "pressure_advance": 0.1
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: Generic TPU 95A @Qidi"
+}

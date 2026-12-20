@@ -1,0 +1,6 @@
+{
+  "vendor": "sovol",
+  "version": "2.2.0",
+  "name": "Sovol",
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"Sovol\" 2.4.0.10 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 33 printers (13 models), 28 filaments, 41 processes."
+}

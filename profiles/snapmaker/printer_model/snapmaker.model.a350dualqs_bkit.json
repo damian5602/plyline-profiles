@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "snapmaker.model.a350dualqs_bkit",
+  "type": "printer_model",
+  "name": "Snapmaker A350 Dual QS+B Kit",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Snapmaker",
+    "model": "Snapmaker A350 Dual QS+B Kit",
+    "nozzles": [
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/a350dualqs_bkit.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker A350 Dual QS+B Kit"
+}

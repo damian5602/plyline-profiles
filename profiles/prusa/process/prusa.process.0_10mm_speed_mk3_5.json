@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "prusa.process.0_10mm_speed_mk3_5",
+  "type": "process",
+  "name": "0.10mm Speed",
+  "inherits": "prusa.process.process_speed_mk3_5",
+  "origin": "system",
+  "compatible": "has_tag('model:prusa.mk3_5')",
+  "settings": {
+    "bottom_shell_layers": 5,
+    "infill_line_width": 0.45,
+    "initial_layer_line_width": 0.5,
+    "inner_wall_acceleration": 2000,
+    "inner_wall_line_width": 0.45,
+    "internal_solid_infill_line_width": 0.45,
+    "layer_height": 0.1,
+    "line_width": 0.45,
+    "outer_wall_acceleration": 1500,
+    "outer_wall_line_width": 0.45,
+    "sparse_infill_acceleration": 3000,
+    "support_bottom_z_distance": 0.17,
+    "support_line_width": 0.36,
+    "support_top_z_distance": 0.17,
+    "top_shell_layers": 7
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: 0.10mm Speed @MK3.5"
+}

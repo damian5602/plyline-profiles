@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "felix_printers.process.fdm_process_felix_food_common",
+  "type": "process",
+  "name": "fdm_process_felix_food_common",
+  "inherits": "felix_printers.process.fdm_process_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "enable_prime_tower": false,
+    "is_infill_first": true,
+    "skirt_loops": 0,
+    "sparse_infill_density": 20,
+    "travel_speed": 120,
+    "wall_loops": 2
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FELIX Printers 1.0.0.0: fdm_process_felix_food_common"
+}

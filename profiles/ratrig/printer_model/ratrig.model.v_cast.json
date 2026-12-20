@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "ratrig.model.v_cast",
+  "type": "printer_model",
+  "name": "RatRig V-Cast",
+  "origin": "system",
+  "metadata": {
+    "vendor": "RatRig",
+    "model": "RatRig V-Cast",
+    "nozzles": [
+      0.4,
+      0.6
+    ],
+    "cover": "cover/v_cast.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Ratrig 2.4.0.7: RatRig V-Cast"
+}

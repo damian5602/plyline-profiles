@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "flashforge.model.guider3ultra",
+  "type": "printer_model",
+  "name": "Flashforge Guider 3 Ultra",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Flashforge",
+    "model": "Flashforge Guider 3 Ultra",
+    "nozzles": [
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/guider3ultra.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: Flashforge Guider 3 Ultra"
+}

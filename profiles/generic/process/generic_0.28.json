@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "generic.process.0.28.0.4",
+  "type": "process",
+  "name": "0.28mm Draft @0.4",
+  "inherits": "fdm.process.common",
+  "origin": "system",
+  "compatible": "nozzle_diameter[0] == 0.4",
+  "settings": {
+    "layer_height": 0.28,
+    "initial_layer_height": 0.2,
+    "top_shell_layers": 4,
+    "bottom_shell_layers": 3,
+    "sparse_infill_speed": 150
+  },
+  "source": "Wartości orientacyjne (faza 0), do zastąpienia importem z profili producenta w fazie 2"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "iq.tiq2.0.25",
+  "type": "printer",
+  "name": "iQ TiQ2 0.25 Nozzle",
+  "inherits": "iq.printer.tiq2_common",
+  "origin": "system",
+  "tags": [
+    "vendor:iq",
+    "model:iq.tiq2",
+    "nozzle:0.25"
+  ],
+  "printer_model": "iq.model.tiq2",
+  "settings": {
+    "max_layer_height": 0.2,
+    "nozzle_diameter": 0.25,
+    "printer_notes": "Machine file version 1.0 20251106",
+    "z_hop": 0.25
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile iQ 2.4.0.5: iQ TiQ2 0.25 Nozzle"
+}

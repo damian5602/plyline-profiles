@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "vivedino.troodon2_0rrf.0.4",
+  "type": "printer",
+  "name": "Troodon 2.0 RRF 0.4 nozzle",
+  "inherits": "vivedino.printer.fdm_rrf_common",
+  "origin": "system",
+  "tags": [
+    "vendor:vivedino",
+    "model:vivedino.troodon2_0rrf",
+    "nozzle:0.4"
+  ],
+  "printer_model": "vivedino.model.troodon2_0rrf",
+  "settings": {
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 350,
+    "bed_size_y": 350,
+    "extruder_count": 1,
+    "nozzle_diameter": 0.4,
+    "printer_model": "Troodon 2.0 - RRF"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Vivedino 2.4.0.13: Troodon 2.0 RRF 0.4 nozzle"
+}

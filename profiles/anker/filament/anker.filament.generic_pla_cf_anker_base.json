@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "anker.filament.generic_pla_cf_anker_base",
+  "type": "filament",
+  "name": "Generic PLA-CF @Anker base",
+  "inherits": "anker.filament.fdm_filament_pla",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_temperature": 65,
+    "bed_temperature_initial_layer": 65,
+    "filament_abrasive": true,
+    "filament_cost": 25,
+    "filament_max_volumetric_speed": 12,
+    "filament_type": "PLA-CF",
+    "nozzle_temperature": 220,
+    "nozzle_temperature_initial_layer": 225,
+    "required_nozzle_HRC": 40,
+    "slow_down_layer_time": 7,
+    "temperature_vitrification": 70
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Anker 2.4.0.7: Generic PLA-CF @Anker base"
+}

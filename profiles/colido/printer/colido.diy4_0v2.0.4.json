@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "colido.diy4_0v2.0.4",
+  "type": "printer",
+  "name": "CoLiDo DIY 4.0 V2 0.4 nozzle",
+  "inherits": "colido.printer.fdm_klipper_common",
+  "origin": "system",
+  "tags": [
+    "vendor:colido",
+    "model:colido.diy4_0v2",
+    "nozzle:0.4"
+  ],
+  "printer_model": "colido.model.diy4_0v2",
+  "settings": {
+    "bed_size_x": 230,
+    "bed_size_y": 230,
+    "deretraction_speed": 50,
+    "max_print_height": 255,
+    "printer_model": "CoLiDo DIY 4.0 V2",
+    "retraction_length": 0.4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile CoLiDo 2.4.0.7: CoLiDo DIY 4.0 V2 0.4 nozzle"
+}

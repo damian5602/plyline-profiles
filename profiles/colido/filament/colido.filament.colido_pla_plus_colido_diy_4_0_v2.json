@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "colido.filament.colido_pla_plus_colido_diy_4_0_v2",
+  "type": "filament",
+  "name": "CoLiDo PLA+",
+  "inherits": "colido.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "has_tag('model:colido.diy4_0v2')",
+  "settings": {
+    "additional_cooling_fan_speed": 100,
+    "filament_flow_ratio": 0.967,
+    "filament_max_volumetric_speed": 18,
+    "filament_vendor": "CoLiDo",
+    "nozzle_temperature": 200,
+    "nozzle_temperature_initial_layer": 200,
+    "nozzle_temperature_range_high": 250,
+    "pressure_advance": 0.024
+  },
+  "overrides": {
+    "deretraction_speed": 40,
+    "retraction_length": 0.6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile CoLiDo 2.4.0.7: CoLiDo PLA+ @CoLiDo DIY 4.0 V2"
+}

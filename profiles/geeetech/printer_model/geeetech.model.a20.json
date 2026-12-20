@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "geeetech.model.a20",
+  "type": "printer_model",
+  "name": "Geeetech A20",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Geeetech",
+    "model": "Geeetech A20",
+    "nozzles": [
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/a20.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Geeetech 2.4.0.2: Geeetech A20"
+}

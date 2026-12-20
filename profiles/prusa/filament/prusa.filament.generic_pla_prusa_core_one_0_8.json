@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "prusa.filament.generic_pla_prusa_core_one_0_8",
+  "type": "filament",
+  "name": "Generic PLA @Prusa CORE One 0.8",
+  "inherits": "prusa.filament.generic_pla_prusa_base",
+  "origin": "system",
+  "compatible": "has_tag('model:prusa.coreone') && has_tag('nozzle:0.8')",
+  "settings": {
+    "chamber_temperature": 20,
+    "fan_cooling_layer_time": 40,
+    "fan_min_speed": 85,
+    "filament_cooling_final_speed": 3.5,
+    "filament_cooling_initial_speed": 10,
+    "filament_cooling_moves": 2,
+    "filament_cost": 25.4,
+    "filament_end_gcode": "; Filament-specific end gcode",
+    "filament_loading_speed": 10,
+    "filament_loading_speed_start": 50,
+    "filament_max_volumetric_speed": 19,
+    "filament_ramming_parameters": "250 100 40.1613 40.3548 40.4516 40.3548 40.2581| 0.05 40.1483 0.45 40.3419 0.95 40.3419 1.45 40.3419 1.95 40.3419 2.45 40.3419 2.95 40.3419 3.45 40.3419 3.95 40.3419 4.45 40.3419 4.95 40.3419",
+    "filament_stamping_distance": 45,
+    "filament_stamping_loading_speed": 29,
+    "filament_start_gcode": "M900 K{if nozzle_diameter[filament_extruder_id]==0.4}0.05{elsif nozzle_diameter[filament_extruder_id]==0.25}0.14{elsif nozzle_diameter[filament_extruder_id]==0.3}0.07{elsif nozzle_diameter[filament_extruder_id]==0.35}0.06{elsif nozzle_diameter[filament_extruder_id]==0.6}0.03{elsif nozzle_diameter[filament_extruder_id]==0.5}0.035{elsif nozzle_diameter[filament_extruder_id]==0.8}0.015{else}0{endif} ; Filament gcode\n\n{if printer_notes=~/.*(MK4IS|XLIS|MK4S|MK3.9S|COREONE).*/}\nM572 S{if nozzle_diameter[filament_extruder_id]==0.4}0.036{elsif nozzle_diameter[filament_extruder_id]==0.5}0.025{elsif nozzle_diameter[filament_extruder_id]==0.6}0.022{elsif nozzle_diameter[filament_extruder_id]==0.8}0.014{elsif nozzle_diameter[filament_extruder_id]==0.25}0.12{elsif nozzle_diameter[filament_extruder_id]==0.3}0.08{else}0{endif} ; Filament gcode\n{endif}\n\nM142 S36 ; set heatbreak target temp",
+    "filament_unloading_speed": 40,
+    "filament_unloading_speed_start": 30,
+    "full_fan_speed_layer": 3,
+    "idle_temperature": 170,
+    "nozzle_temperature": 225,
+    "nozzle_temperature_initial_layer": 230,
+    "slow_down_layer_time": 17,
+    "slow_down_min_speed": 20
+  },
+  "overrides": {
+    "z_hop": 0.6,
+    "z_hop_types": "slope"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Generic PLA @Prusa CORE One 0.8"
+}

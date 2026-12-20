@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "z_bolt.process.0_42mm_standard_z_bolt_0_6_nozzle",
+  "type": "process",
+  "name": "0.42mm Standard",
+  "inherits": "z_bolt.process.fdm_process_zbolt_0_42_nozzle_0_6",
+  "origin": "system",
+  "compatible": "(has_tag('model:z_bolt.s1000') || has_tag('model:z_bolt.s1000dual') || has_tag('model:z_bolt.s300') || has_tag('model:z_bolt.s300dual') || has_tag('model:z_bolt.s400') || has_tag('model:z_bolt.s400dual') || has_tag('model:z_bolt.s600') || has_tag('model:z_bolt.s600dual') || has_tag('model:z_bolt.s800dual')) && has_tag('nozzle:0.6')",
+  "settings": {
+    "elephant_foot_compensation": 0.15
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Z-Bolt 2.4.0.4: 0.42mm Standard @Z-Bolt 0.6 nozzle"
+}

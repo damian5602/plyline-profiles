@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "z_bolt.model.s600",
+  "type": "printer_model",
+  "name": "Z-Bolt S600",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Z-Bolt",
+    "model": "Z-Bolt S600",
+    "nozzles": [
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/s600.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Z-Bolt 2.4.0.4: Z-Bolt S600"
+}

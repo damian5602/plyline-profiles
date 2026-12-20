@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "creality.printer.ender_3s1plus_common",
+  "type": "printer",
+  "name": "Creality Ender-3 S1 Plus (common)",
+  "inherits": "creality.printer.fdm_creality_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 300,
+    "bed_size_y": 300,
+    "deretraction_speed": 45,
+    "end_gcode": "{if max_layer_z < printable_height}G1 Z{z_offset+min(max_layer_z+2, printable_height)} F600 ; Move print head up{endif}\nG1 X5 Y{print_bed_max[1]*0.8} F{travel_speed*60} ; present print\n{if max_layer_z < printable_height-10}G1 Z{z_offset+min(max_layer_z+70, printable_height-10)} F600 ; Move print head further up{endif}\n{if max_layer_z < max_print_height*0.6}G1 Z{printable_height*0.6} F600 ; Move print head further up{endif}\nM140 S0 ; turn off heatbed\nM104 S0 ; turn off temperature\nM107 ; turn off fan\nM84 X Y E ; disable motors",
+    "extruder_count": 1,
+    "kinematics": "cartesian",
+    "machine_max_acceleration_travel": 5000,
+    "machine_max_acceleration_z": 100,
+    "machine_max_junction_deviation": 0.013,
+    "max_print_height": 300,
+    "pause_gcode": "M25",
+    "printer_model": "Creality Ender-3 S1 Plus",
+    "retract_before_travel": 1,
+    "retract_before_wipe": 0,
+    "retract_length_toolchange": 1,
+    "retraction_length": 0.4,
+    "retraction_speed": 45,
+    "toolchange_gcode": "M600"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: Creality Ender-3 S1 Plus (common)"
+}

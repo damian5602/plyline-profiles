@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.qidi_asa_qidi_x_plus_4_0_2_nozzle",
+  "type": "filament",
+  "name": "QIDI ASA @Qidi X-Plus 4 0.2 nozzle",
+  "inherits": "qidi.filament.fdm_filament_asa",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.x_plus4') && has_tag('nozzle:0.2')",
+  "settings": {
+    "activate_chamber_temp_control": false,
+    "chamber_temperature": 0,
+    "during_print_exhaust_fan_speed": 0,
+    "fan_cooling_layer_time": 40,
+    "fan_max_speed": 50,
+    "filament_density": 1.07,
+    "filament_flow_ratio": 0.92,
+    "filament_max_volumetric_speed": 2,
+    "nozzle_temperature": 255,
+    "nozzle_temperature_initial_layer": 250,
+    "pressure_advance": 0.03,
+    "slow_down_layer_time": 4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: QIDI ASA @Qidi X-Plus 4 0.2 nozzle"
+}

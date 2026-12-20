@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "elegoo.filament.elegoo_rapid_pla_plus_0_2_nozzle",
+  "type": "filament",
+  "name": "Elegoo Rapid PLA+ @0.2 nozzle",
+  "inherits": "elegoo.filament.elegoo_rapid_pla_plus_base",
+  "origin": "system",
+  "compatible": "(has_tag('model:elegoo.neptune3max') || has_tag('model:elegoo.neptune3plus') || has_tag('model:elegoo.neptune3pro') || has_tag('model:elegoo.neptune4') || has_tag('model:elegoo.neptune4max') || has_tag('model:elegoo.neptune4plus') || has_tag('model:elegoo.neptune4pro')) && has_tag('nozzle:0.2')",
+  "settings": {
+    "filament_max_volumetric_speed": 3.2
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo Rapid PLA+ @0.2 nozzle"
+}

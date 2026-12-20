@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "flashforge.model.adventurer4series",
+  "type": "printer_model",
+  "name": "Flashforge Adventurer 4 Series",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Flashforge",
+    "model": "Flashforge Adventurer 4 Series",
+    "nozzles": [
+      0.3,
+      0.4,
+      0.6
+    ],
+    "cover": "cover/adventurer4series.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: Flashforge Adventurer 4 Series"
+}

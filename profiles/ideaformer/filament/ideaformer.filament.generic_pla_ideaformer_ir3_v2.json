@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "ideaformer.filament.generic_pla_ideaformer_ir3_v2",
+  "type": "filament",
+  "name": "Generic PLA @IdeaFormer IR3 V2",
+  "inherits": "ideaformer.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "has_tag('vendor:ideaformer')",
+  "settings": {
+    "bed_temperature": 75,
+    "bed_temperature_initial_layer": 75,
+    "cool_plate_temp": 75,
+    "cool_plate_temp_initial_layer": 75,
+    "disable_fan_first_layers": 3,
+    "filament_max_volumetric_speed": 12,
+    "filament_start_gcode": "; Generic PLA @IdeaFormer IR3 V2 — belt PLA, bed 75C",
+    "filament_vendor": "Generic",
+    "full_fan_speed_layer": 8,
+    "nozzle_temperature": 215,
+    "slow_down_min_speed": 20,
+    "textured_plate_temp": 75,
+    "textured_plate_temp_initial_layer": 75
+  },
+  "overrides": {
+    "deretraction_speed": 30,
+    "retraction_length": 1.5,
+    "retraction_speed": 35
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile IdeaFormer 2.0.0.6: Generic PLA @IdeaFormer IR3 V2"
+}

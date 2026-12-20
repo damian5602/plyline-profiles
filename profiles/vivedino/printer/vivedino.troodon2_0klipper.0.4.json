@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "vivedino.troodon2_0klipper.0.4",
+  "type": "printer",
+  "name": "Troodon 2.0 Klipper 0.4 nozzle",
+  "inherits": "vivedino.printer.fdm_klipper_common",
+  "origin": "system",
+  "tags": [
+    "vendor:vivedino",
+    "model:vivedino.troodon2_0klipper",
+    "nozzle:0.4"
+  ],
+  "printer_model": "vivedino.model.troodon2_0klipper",
+  "settings": {
+    "bed_size_x": 350,
+    "bed_size_y": 350,
+    "max_print_height": 330,
+    "printer_model": "Troodon 2.0 - Klipper"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Vivedino 2.4.0.13: Troodon 2.0 Klipper 0.4 nozzle"
+}

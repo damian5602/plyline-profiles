@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_j1_pla_metal_base",
+  "type": "filament",
+  "name": "Snapmaker J1 PLA Metal @base",
+  "inherits": "snapmaker.filament.fdm_filament_pla",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_cost": 90,
+    "filament_density": 1.25,
+    "filament_max_volumetric_speed": 16,
+    "nozzle_temperature": 220
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker J1 PLA Metal @base"
+}

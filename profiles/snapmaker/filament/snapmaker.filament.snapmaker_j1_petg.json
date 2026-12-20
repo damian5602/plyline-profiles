@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_j1_petg",
+  "type": "filament",
+  "name": "Snapmaker J1 PETG",
+  "inherits": "snapmaker.filament.snapmaker_j1_petg_base",
+  "origin": "system",
+  "compatible": "has_tag('model:snapmaker.j1') && (has_tag('nozzle:0.4') || has_tag('nozzle:0.6'))",
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker J1 PETG"
+}

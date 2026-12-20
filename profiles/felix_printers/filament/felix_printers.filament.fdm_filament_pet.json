@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "felix_printers.filament.fdm_filament_pet",
+  "type": "filament",
+  "name": "fdm_filament_pet",
+  "inherits": "felix_printers.filament.fdm_filament_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_type": "PETG"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FELIX Printers 1.0.0.0: fdm_filament_pet"
+}

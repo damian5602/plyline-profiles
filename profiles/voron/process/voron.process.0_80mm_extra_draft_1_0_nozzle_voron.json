@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "voron.process.0_80mm_extra_draft_1_0_nozzle_voron",
+  "type": "process",
+  "name": "0.80mm Extra Draft 1.0 nozzle",
+  "inherits": "voron.process.fdm_process_voron_common_1_0",
+  "origin": "system",
+  "compatible": "(has_tag('model:voron.0_1') || has_tag('model:voron.2_4_250') || has_tag('model:voron.2_4_300') || has_tag('model:voron.2_4_350') || has_tag('model:voron.switchwire250') || has_tag('model:voron.trident250') || has_tag('model:voron.trident300') || has_tag('model:voron.trident350')) && has_tag('nozzle:1.0')",
+  "settings": {
+    "bottom_shell_layers": 2,
+    "layer_height": 0.8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Voron 2.4.0.3: 0.80mm Extra Draft 1.0 nozzle @Voron"
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "flashforge.process.0_42mm_draft_flashforge_ad5m_pro_0_6_nozzle",
+  "type": "process",
+  "name": "0.42mm Draft @Flashforge AD5M Pro 0.6 Nozzle",
+  "inherits": "flashforge.process.fdm_process_flashforge_0_30",
+  "origin": "system",
+  "compatible": "(has_tag('model:flashforge.ad5x') || has_tag('model:flashforge.adventurer5mpro') || has_tag('model:flashforge.adventurera5')) && has_tag('nozzle:0.6')",
+  "settings": {
+    "bridge_flow": 0.96,
+    "exclude_object_tolerance": 0.2,
+    "infill_wall_overlap": 40,
+    "initial_layer_height": 0.45,
+    "initial_layer_line_width": 0.7,
+    "layer_height": 0.42,
+    "only_one_wall_top": false,
+    "outer_wall_line_width": 0.6,
+    "post_process": "",
+    "seam_gap": "6%",
+    "skirt_loops": 0,
+    "support_bottom_interface_spacing": 0.35,
+    "support_bottom_z_distance": 0.2,
+    "support_interface_bottom_layers": 0,
+    "support_interface_spacing": 0.35,
+    "support_interface_speed": 40,
+    "support_line_width": 0.6,
+    "support_object_xy_distance": 0.4,
+    "support_speed": 100,
+    "support_top_z_distance": 0.22,
+    "top_surface_line_width": 0.6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: 0.42mm Draft @Flashforge AD5M Pro 0.6 Nozzle"
+}

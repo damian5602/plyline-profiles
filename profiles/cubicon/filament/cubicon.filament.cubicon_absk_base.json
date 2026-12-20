@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "cubicon.filament.cubicon_absk_base",
+  "type": "filament",
+  "name": "Cubicon ABSk @base",
+  "inherits": "cubicon.filament.cubicon_abs_base",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "nozzle_temperature": 240,
+    "nozzle_temperature_range_high": 240
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Cubicon 2.4.0.8: Cubicon ABSk @base"
+}

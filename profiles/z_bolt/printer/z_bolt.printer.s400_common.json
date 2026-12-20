@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "z_bolt.printer.s400_common",
+  "type": "printer",
+  "name": "Z-Bolt S400 (common)",
+  "inherits": "z_bolt.printer.fdm_zbolt_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 400,
+    "bed_size_y": 400,
+    "end_gcode": "END_PRINT T_BED={bed_temperature} T_CHAMBER={chamber_temperature} COOLDOWN_TIME=120",
+    "extruder_clearance_height_to_lid": 200,
+    "extruder_clearance_height_to_rod": 70,
+    "extruder_clearance_radius": 65,
+    "kinematics": "corexy",
+    "machine_max_acceleration_z": 50,
+    "manual_filament_change": false,
+    "max_print_height": 700,
+    "printer_model": "Z-Bolt S400",
+    "single_extruder_multi_material": false,
+    "start_gcode": "START_PRINT T_BED={bed_temperature_initial_layer} T_EXTRUDER={nozzle_temperature_initial_layer} T_CHAMBER={chamber_temperature}",
+    "support_chamber_temp_control": true
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Z-Bolt 2.4.0.4: Z-Bolt S400 (common)"
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "mellow.m1.0.4",
+  "type": "printer",
+  "name": "M1 0.4 nozzle",
+  "inherits": "mellow.printer.m1_common",
+  "origin": "system",
+  "tags": [
+    "vendor:mellow",
+    "model:mellow.m1",
+    "nozzle:0.4"
+  ],
+  "printer_model": "mellow.model.m1",
+  "settings": {
+    "nozzle_diameter": 0.4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Mellow 2.4.0.2: M1 0.4 nozzle"
+}

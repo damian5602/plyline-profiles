@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "flashforge.process.fdm_process_flashforge_0_40",
+  "type": "process",
+  "name": "fdm_process_flashforge_0.40",
+  "inherits": "flashforge.process.fdm_process_flashforge_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "accel_to_decel_enable": false,
+    "filter_out_gap_fill": 0.5,
+    "gap_fill_speed": 150,
+    "infill_line_width": 0.62,
+    "initial_layer_height": 0.3,
+    "initial_layer_line_width": 0.62,
+    "initial_layer_speed": 45,
+    "inner_wall_line_width": 0.62,
+    "inner_wall_speed": 150,
+    "internal_bridge_speed": 50,
+    "internal_solid_infill_acceleration": 7000,
+    "internal_solid_infill_line_width": 0.62,
+    "layer_height": 0.4,
+    "line_width": 0.62,
+    "outer_wall_line_width": 0.62,
+    "slow_down_layers": 1,
+    "support_line_width": 0.62,
+    "top_surface_line_width": 0.62,
+    "top_surface_speed": 120
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: fdm_process_flashforge_0.40"
+}

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.polyterra_j1_pla_0_2_nozzle",
+  "type": "filament",
+  "name": "PolyTerra J1 PLA",
+  "inherits": "snapmaker.filament.polyterra_pla_base",
+  "origin": "system",
+  "compatible": "has_tag('model:snapmaker.j1') && has_tag('nozzle:0.2')",
+  "settings": {
+    "filament_max_volumetric_speed": 1.4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: PolyTerra J1 PLA @0.2 nozzle"
+}

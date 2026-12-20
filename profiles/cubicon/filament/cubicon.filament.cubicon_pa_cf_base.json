@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "cubicon.filament.cubicon_pa_cf_base",
+  "type": "filament",
+  "name": "Cubicon PA-CF @base",
+  "inherits": "cubicon.filament.fdm_filament_pa",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "additional_cooling_fan_speed": 0,
+    "disable_fan_first_layers": 3,
+    "fan_cooling_layer_time": 5,
+    "fan_max_speed": 50,
+    "fan_min_speed": 50,
+    "filament_density": 1.24,
+    "filament_flow_ratio": 0.99,
+    "filament_max_volumetric_speed": 7,
+    "filament_vendor": "Cubicon",
+    "nozzle_temperature": 270,
+    "nozzle_temperature_initial_layer": 265,
+    "nozzle_temperature_range_high": 280
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Cubicon 2.4.0.8: Cubicon PA-CF @base"
+}

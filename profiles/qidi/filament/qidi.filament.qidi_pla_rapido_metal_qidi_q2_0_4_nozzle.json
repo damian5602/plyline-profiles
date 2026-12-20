@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.qidi_pla_rapido_metal_qidi_q2_0_4_nozzle",
+  "type": "filament",
+  "name": "QIDI PLA Rapido Metal @Qidi Q2 0.4 nozzle",
+  "inherits": "qidi.filament.qidi_pla_rapido_metal_q2_series",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.q2')",
+  "settings": {
+    "pressure_advance": 0.038
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: QIDI PLA Rapido Metal @Qidi Q2 0.4 nozzle"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "bambu.process.0_12mm_balanced_quality_bbl_x2d_0_2_nozzle",
+  "type": "process",
+  "name": "0.12mm Balanced Quality",
+  "inherits": "bambu.process.fdm_process_dual_0_12_nozzle_0_2",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.x2d') && has_tag('nozzle:0.2')",
+  "settings": {
+    "default_acceleration": 4000,
+    "enable_tower_interface_features": true,
+    "initial_layer_speed": 40,
+    "outer_wall_acceleration": 2000,
+    "outer_wall_speed": 100,
+    "overhang_1_4_speed": 60,
+    "overhang_2_4_speed": 30,
+    "overhang_3_4_speed": 10,
+    "small_perimeter_speed": 50,
+    "sparse_infill_acceleration": 4000,
+    "travel_speed": 1000
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: 0.12mm Balanced Quality @BBL X2D 0.2 nozzle"
+}

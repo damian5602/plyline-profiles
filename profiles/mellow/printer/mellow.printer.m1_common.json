@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "mellow.printer.m1_common",
+  "type": "printer",
+  "name": "M1 (common)",
+  "inherits": "mellow.printer.fdm_common_m1",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 106,
+    "bed_size_y": 106,
+    "extruder_count": 1,
+    "max_print_height": 100,
+    "printer_model": "M1"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Mellow 2.4.0.2: M1 (common)"
+}

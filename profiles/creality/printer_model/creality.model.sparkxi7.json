@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "creality.model.sparkxi7",
+  "type": "printer_model",
+  "name": "Creality SPARKX i7",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Creality",
+    "model": "Creality SPARKX i7",
+    "nozzles": [
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/sparkxi7.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: Creality SPARKX i7"
+}

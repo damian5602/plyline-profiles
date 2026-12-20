@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_asa_bbl_h2s",
+  "type": "filament",
+  "name": "Bambu ASA @BBL H2S",
+  "inherits": "bambu.filament.bambu_asa_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.h2s')",
+  "settings": {
+    "chamber_temperature": 60,
+    "filament_adaptive_volumetric_speed": false,
+    "filament_change_length": 4,
+    "filament_cooling_before_tower": 10,
+    "filament_end_gcode": "; filament end gcode \n",
+    "filament_flush_temp": 0,
+    "filament_flush_volumetric_speed": 0,
+    "filament_max_volumetric_speed": 20,
+    "filament_pre_cooling_temperature": 0,
+    "filament_prime_volume": 30,
+    "filament_ramming_travel_time": 0,
+    "filament_ramming_volumetric_speed": -1,
+    "filament_start_gcode": "; filament start gcode\n",
+    "long_retractions_when_ec": false,
+    "overhang_fan_speed": 100,
+    "retraction_distances_when_ec": 0,
+    "volumetric_speed_coefficients": "0 0 0 0 0 0"
+  },
+  "overrides": {
+    "long_retractions_when_cut": true,
+    "retract_on_layer_change": true,
+    "retraction_length": 0.4,
+    "wipe": true,
+    "wipe_distance": 1,
+    "z_hop_types": "spiral"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu ASA @BBL H2S"
+}

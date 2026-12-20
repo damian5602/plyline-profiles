@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.qidi_pc_abs_fr",
+  "type": "filament",
+  "name": "Qidi PC-ABS-FR",
+  "inherits": "qidi.filament.fdm_filament_abs",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.x_cfpro') || has_tag('model:qidi.x_max') || has_tag('model:qidi.x_max3') || has_tag('model:qidi.x_plus') || has_tag('model:qidi.x_plus3') || has_tag('model:qidi.x_smart3')",
+  "settings": {
+    "chamber_temperature": 55,
+    "fan_max_speed": 40,
+    "filament_density": 1.19,
+    "filament_flow_ratio": 0.92,
+    "filament_max_volumetric_speed": 8,
+    "filament_type": "OTHER",
+    "overhang_fan_speed": 90,
+    "overhang_fan_threshold": "75%",
+    "pressure_advance": 0.04,
+    "slow_down_layer_time": 4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: Qidi PC-ABS-FR"
+}

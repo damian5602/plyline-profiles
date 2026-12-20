@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_support_for_pla_petg_bbl_a1_0_2_nozzle",
+  "type": "filament",
+  "name": "Bambu Support For PLA/PETG @BBL A1 0.2 nozzle",
+  "inherits": "bambu.filament.bambu_support_for_pla_petg_base",
+  "origin": "system",
+  "compatible": "(has_tag('model:bambu.a1') || has_tag('model:bambu.a1mini')) && has_tag('nozzle:0.2')",
+  "settings": {
+    "bed_temperature": 65,
+    "bed_temperature_initial_layer": 65,
+    "eng_plate_temp": 65,
+    "eng_plate_temp_initial_layer": 65,
+    "filament_max_volumetric_speed": 0.5,
+    "textured_plate_temp": 65,
+    "textured_plate_temp_initial_layer": 65
+  },
+  "overrides": {
+    "long_retractions_when_cut": true,
+    "retraction_distances_when_cut": 18
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu Support For PLA/PETG @BBL A1 0.2 nozzle"
+}

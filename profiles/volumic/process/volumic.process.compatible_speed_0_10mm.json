@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "volumic.process.compatible_speed_0_10mm",
+  "type": "process",
+  "name": "Compatible speed - 0.10mm",
+  "inherits": "volumic.process.fdm_process_volumic_common",
+  "origin": "system",
+  "compatible": "has_tag('model:volumic.exo42') || has_tag('model:volumic.exo42idre') || has_tag('model:volumic.exo42performance') || has_tag('model:volumic.exo42stage2') || has_tag('model:volumic.exo65') || has_tag('model:volumic.exo65idre') || has_tag('model:volumic.exo65performance') || has_tag('model:volumic.exo65stage2') || has_tag('model:volumic.sh65') || has_tag('model:volumic.sh65idre') || has_tag('model:volumic.sh65performance') || has_tag('model:volumic.sh65stage2') || has_tag('model:volumic.vs20mk2') || has_tag('model:volumic.vs30mk2') || has_tag('model:volumic.vs30mk3') || has_tag('model:volumic.vs30mk3stage2') || has_tag('model:volumic.vs30sc') || has_tag('model:volumic.vs30sc2') || has_tag('model:volumic.vs30sc2stage2') || has_tag('model:volumic.vs30ultra')",
+  "settings": {
+    "bottom_shell_layers": 10,
+    "gap_fill_speed": 60,
+    "initial_layer_height": 0.1,
+    "initial_layer_infill_speed": 50,
+    "initial_layer_speed": 50,
+    "inner_wall_speed": 60,
+    "layer_height": 0.1,
+    "outer_wall_speed": 40,
+    "skirt_speed": 60,
+    "solid_infill_speed": 60,
+    "sparse_infill_speed": 60,
+    "support_interface_speed": 60,
+    "support_speed": 60,
+    "top_shell_layers": 10,
+    "top_surface_speed": 60,
+    "travel_speed": 60
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Volumic 2.4.0.5: Compatible speed - 0.10mm"
+}

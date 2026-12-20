@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "prusa.coreone.0.6",
+  "type": "printer",
+  "name": "Prusa CORE One 0.6 nozzle",
+  "inherits": "prusa.printer.coreone_common",
+  "origin": "system",
+  "tags": [
+    "vendor:prusa",
+    "model:prusa.coreone",
+    "nozzle:0.6"
+  ],
+  "printer_model": "prusa.model.coreone",
+  "settings": {
+    "deretraction_speed": 25,
+    "machine_max_jerk_x": 10,
+    "machine_max_jerk_y": 10,
+    "max_layer_height": 0.4,
+    "min_layer_height": 0.15,
+    "nozzle_diameter": 0.6,
+    "retract_before_wipe": 80,
+    "retraction_length": 0.7,
+    "retraction_speed": 45,
+    "wipe": true,
+    "z_hop": 0.2
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Prusa CORE One 0.6 nozzle"
+}

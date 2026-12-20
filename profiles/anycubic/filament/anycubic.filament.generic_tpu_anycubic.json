@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "anycubic.filament.generic_tpu_anycubic",
+  "type": "filament",
+  "name": "Generic TPU",
+  "inherits": "anycubic.filament.fdm_filament_tpu",
+  "origin": "system",
+  "compatible": "has_tag('model:anycubic.4maxpro') || has_tag('model:anycubic.4maxpro2') || has_tag('model:anycubic.chiron') || has_tag('model:anycubic.kobra') || has_tag('model:anycubic.kobra2') || has_tag('model:anycubic.kobramax') || has_tag('model:anycubic.kobraplus') || has_tag('model:anycubic.vyper') || has_tag('model:anycubic.i3megas') || has_tag('model:anycubic.kobra3max') && has_tag('nozzle:0.4')",
+  "settings": {
+    "filament_max_volumetric_speed": 3.2
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Anycubic 2.4.0.10: Generic TPU @Anycubic"
+}

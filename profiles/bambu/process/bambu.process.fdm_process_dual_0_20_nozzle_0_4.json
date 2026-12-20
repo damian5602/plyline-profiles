@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "bambu.process.fdm_process_dual_0_20_nozzle_0_4",
+  "type": "process",
+  "name": "fdm_process_dual_0.20_nozzle_0.4",
+  "inherits": "bambu.process.fdm_process_dual_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bridge_flow": 1,
+    "elephant_foot_compensation": 0.15,
+    "gap_fill_speed": 250,
+    "initial_layer_infill_speed": 105,
+    "initial_layer_speed": 20,
+    "inner_wall_speed": 300,
+    "solid_infill_speed": 250,
+    "sparse_infill_speed": 270,
+    "top_color_penetration_layers": 5,
+    "top_shell_layers": 5,
+    "top_shell_thickness": 1
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: fdm_process_dual_0.20_nozzle_0.4"
+}

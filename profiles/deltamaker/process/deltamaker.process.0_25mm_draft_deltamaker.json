@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "deltamaker.process.0_25mm_draft_deltamaker",
+  "type": "process",
+  "name": "0.25mm Draft",
+  "inherits": "deltamaker.process.fdm_process_common",
+  "origin": "system",
+  "compatible": "has_tag('vendor:deltamaker')",
+  "settings": {
+    "bottom_shell_layers": 3,
+    "bridge_speed": 60,
+    "detect_thin_wall": true,
+    "infill_wall_overlap": 35,
+    "ironing_flow": 15,
+    "layer_height": 0.25,
+    "overhang_2_4_speed": 20,
+    "overhang_3_4_speed": 15,
+    "standby_temperature_delta": -5,
+    "top_shell_layers": 4,
+    "wall_loops": 2,
+    "wall_sequence": "inner_outer"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile DeltaMaker 2.4.0.4: 0.25mm Draft @DeltaMaker"
+}

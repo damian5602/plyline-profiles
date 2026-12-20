@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "prusa.filament.prusament_pla_mk4",
+  "type": "filament",
+  "name": "Prusament PLA @MK4",
+  "inherits": "prusa.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "has_tag('model:prusa.mk4') || has_tag('model:prusa.mk4mmu3') || has_tag('model:prusa.mk4mmu3hf')",
+  "settings": {
+    "filament_cost": 27.99,
+    "filament_density": 1.24,
+    "filament_flow_ratio": 0.98,
+    "filament_max_volumetric_speed": 12,
+    "filament_ramming_parameters": "250 100 40 40 40 40 40 | 0.05 40 0.45 40 0.95 40 1.45 40 1.95 40 2.45 40 2.95 40 3.45 40 3.95 40 4.45 40 4.95 40",
+    "filament_start_gcode": "; filament start gcode\nM900 K{if nozzle_diameter[0]==0.4}0.026{elsif nozzle_diameter[0]==0.25}0.14{elsif nozzle_diameter[0]==0.3}0.07{elsif nozzle_diameter[0]==0.35}0.06{elsif nozzle_diameter[0]==0.6}0.03{elsif nozzle_diameter[0]==0.5}0.035{elsif nozzle_diameter[0]==0.8}0.015{else}0{endif} ; Filament gcode\n\n{if printer_notes=~/.*PRINTER_MODEL_MK4IS.*/}\nM572 S{if nozzle_diameter[0]==0.4}0.026{elsif nozzle_diameter[0]==0.5}0.025{elsif nozzle_diameter[0]==0.6}0.02{elsif nozzle_diameter[0]==0.8}0.014{elsif nozzle_diameter[0]==0.25}0.12{elsif nozzle_diameter[0]==0.3}0.08{else}0{endif} ; Filament gcode\n{endif}\n\nM142 S36 ; set heatbreak target temp",
+    "filament_vendor": "Prusa Polymers",
+    "slow_down_layer_time": 8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Prusament PLA @MK4"
+}

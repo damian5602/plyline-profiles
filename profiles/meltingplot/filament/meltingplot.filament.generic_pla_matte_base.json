@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "meltingplot.filament.generic_pla_matte_base",
+  "type": "filament",
+  "name": "Generic PLA Matte @base",
+  "inherits": "meltingplot.filament.fdm_filament_pla",
+  "instantiable": false,
+  "origin": "system",
+  "source": "OrcaSlicer 2.5.0 vendor profile Meltingplot 2.4.0.2: Generic PLA Matte @base"
+}

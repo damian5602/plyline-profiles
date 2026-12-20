@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "volumic.filament.volumic_abs_ultra_performance",
+  "type": "filament",
+  "name": "Volumic ABS Ultra (Performance)",
+  "inherits": "volumic.filament.fdm_filament_abs",
+  "origin": "system",
+  "compatible": "has_tag('model:volumic.exo42idre') || has_tag('model:volumic.exo42performance') || has_tag('model:volumic.exo65idre') || has_tag('model:volumic.exo65performance') || has_tag('model:volumic.sh65idre') || has_tag('model:volumic.sh65performance') || has_tag('model:volumic.vs30sc2performance')",
+  "settings": {
+    "bed_temperature": 75,
+    "fan_max_speed": 40,
+    "fan_min_speed": 30,
+    "filament_flow_ratio": 1,
+    "filament_max_volumetric_speed": 36,
+    "nozzle_temperature": 240,
+    "nozzle_temperature_initial_layer": 240
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Volumic 2.4.0.5: Volumic ABS Ultra (Performance)"
+}

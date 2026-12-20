@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "z_bolt.filament.generic_petg_z_bolt_base",
+  "type": "filament",
+  "name": "Generic PETG @Z-Bolt Base",
+  "inherits": "z_bolt.filament.fdm_filament_pet",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_temperature": 75,
+    "bed_temperature_initial_layer": 75,
+    "fan_cooling_layer_time": 30,
+    "fan_max_speed": 90,
+    "fan_min_speed": 45,
+    "filament_flow_ratio": 0.95,
+    "filament_max_volumetric_speed": 12,
+    "full_fan_speed_layer": 3,
+    "nozzle_temperature": 250,
+    "nozzle_temperature_initial_layer": 250,
+    "overhang_fan_speed": 90,
+    "overhang_fan_threshold": "10%",
+    "slow_down_layer_time": 12,
+    "slow_down_min_speed": 20,
+    "textured_plate_temp": 75,
+    "textured_plate_temp_initial_layer": 75
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Z-Bolt 2.4.0.4: Generic PETG @Z-Bolt Base"
+}

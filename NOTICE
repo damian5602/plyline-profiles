@@ -1,0 +1,23 @@
+Plyline Slicer – printer presets
+Copyright (C) 2026 Damian Owczarek <dowczarek@proton.me>
+
+This repository holds the vendor preset packages used by Plyline Slicer
+(https://github.com/damian5602/plyline). It is distributed under the GNU Affero
+General Public License version 3 (see LICENSE).
+
+The vendor preset packages in profiles/ (every folder except profiles/generic)
+are generated from the vendor profiles distributed with OrcaSlicer 2.5.0
+(https://github.com/SoftFever/OrcaSlicer, resources/profiles), licensed under
+the GNU Affero General Public License v3.0; the printer model pictures in
+profiles/<vendor>/cover/ are downscaled copies of OrcaSlicer's
+<model>_cover.png files. OrcaSlicer's profiles are themselves based on Bambu
+Studio (Bambu Lab), PrusaSlicer (Prusa Research) and the printer vendors'
+contributions; copyright remains with their authors. Each generated preset
+names its source file in the `source` field, and each package's _vendor.json
+names the source version and the command used (plyline-cli presets
+build-library).
+
+The printer model pictures may show trademarks of, and be copyrighted by, the
+printer manufacturers; they are shown only to identify the printer models.
+
+profiles/generic was written for Plyline Slicer.

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "vivedino.process.fdm_process_xplorer_common_0_6",
+  "type": "process",
+  "name": "fdm_process_xplorer_common_0_6",
+  "inherits": "vivedino.process.fdm_process_xplorer_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "initial_layer_height": 0.3
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Vivedino 2.4.0.13: fdm_process_xplorer_common_0_6"
+}

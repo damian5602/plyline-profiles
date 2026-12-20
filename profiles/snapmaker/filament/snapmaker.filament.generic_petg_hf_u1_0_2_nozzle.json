@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.generic_petg_hf_u1_0_2_nozzle",
+  "type": "filament",
+  "name": "Generic PETG HF",
+  "inherits": "snapmaker.filament.generic_petg_hf_base",
+  "origin": "system",
+  "compatible": "has_tag('printer:snapmaker.u1.0.2') || has_tag('printer:snapmaker.u1.0.4') || has_tag('printer:snapmaker.u1.0.6') || has_tag('printer:snapmaker.u1.0.8')",
+  "settings": {
+    "fan_max_speed": 40,
+    "fan_min_speed": 0,
+    "filament_max_volumetric_speed": 20,
+    "filament_multitool_ramming_flow": 20
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Generic PETG HF @U1 0.2 nozzle"
+}

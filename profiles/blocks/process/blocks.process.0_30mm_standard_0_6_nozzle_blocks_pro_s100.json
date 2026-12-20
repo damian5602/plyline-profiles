@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "blocks.process.0_30mm_standard_0_6_nozzle_blocks_pro_s100",
+  "type": "process",
+  "name": "0.30mm Standard 0.6 nozzle",
+  "inherits": "blocks.process.fdm_process_common_0_6_nozzle",
+  "origin": "system",
+  "compatible": "has_tag('model:blocks.pros100') && has_tag('nozzle:0.6')",
+  "settings": {
+    "layer_height": 0.3
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Blocks 2.4.0.15: 0.30mm Standard 0.6 nozzle @Blocks_Pro_S100"
+}

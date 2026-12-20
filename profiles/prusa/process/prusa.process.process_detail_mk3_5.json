@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "prusa.process.process_detail_mk3_5",
+  "type": "process",
+  "name": "process_detail_MK3.5",
+  "inherits": "prusa.process.process_common_mk3_5",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bridge_acceleration": 1000,
+    "bridge_speed": 30,
+    "default_acceleration": 1500,
+    "gap_fill_speed": 40,
+    "initial_layer_infill_speed": 35,
+    "initial_layer_speed": 20,
+    "inner_wall_acceleration": 1200,
+    "inner_wall_speed": 60,
+    "internal_solid_infill_acceleration": 2000,
+    "outer_wall_acceleration": 800,
+    "outer_wall_speed": 40,
+    "overhang_1_4_speed": 32,
+    "small_perimeter_speed": 40,
+    "sparse_infill_acceleration": 2500,
+    "sparse_infill_speed": 100,
+    "support_speed": 60,
+    "top_surface_speed": 60,
+    "travel_acceleration": 3000
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: process_detail_MK3.5"
+}

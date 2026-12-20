@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "prusa.printer.xl5t_common",
+  "type": "printer",
+  "name": "Prusa XL 5T (common)",
+  "inherits": "prusa.printer.fdm_machine_common_xl_5t",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "extruder_count": 5
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Prusa XL 5T (common)"
+}

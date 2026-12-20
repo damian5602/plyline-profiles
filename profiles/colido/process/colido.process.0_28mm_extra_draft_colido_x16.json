@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "colido.process.0_28mm_extra_draft_colido_x16",
+  "type": "process",
+  "name": "0.28mm Extra Draft",
+  "inherits": "colido.process.fdm_process_colidox16_common",
+  "origin": "system",
+  "compatible": "has_tag('model:colido.x16')",
+  "settings": {
+    "layer_height": 0.28,
+    "top_shell_layers": 4,
+    "top_surface_line_width": 0.45
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile CoLiDo 2.4.0.7: 0.28mm Extra Draft @CoLiDo X16"
+}

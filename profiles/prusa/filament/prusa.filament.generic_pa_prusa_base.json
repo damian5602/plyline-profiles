@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "prusa.filament.generic_pa_prusa_base",
+  "type": "filament",
+  "name": "Generic PA @Prusa base",
+  "inherits": "prusa.filament.fdm_filament_pa",
+  "instantiable": false,
+  "origin": "system",
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Generic PA @Prusa base"
+}

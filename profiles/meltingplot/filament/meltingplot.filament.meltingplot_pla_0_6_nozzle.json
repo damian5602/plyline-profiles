@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "meltingplot.filament.meltingplot_pla_0_6_nozzle",
+  "type": "filament",
+  "name": "Meltingplot PLA",
+  "inherits": "meltingplot.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "(has_tag('model:meltingplot.chx350') || has_tag('model:meltingplot.mbl133') || has_tag('model:meltingplot.mbl136') || has_tag('model:meltingplot.mbl308') || has_tag('model:meltingplot.mbl480')) && has_tag('nozzle:0.6')",
+  "settings": {
+    "bed_temperature": 60,
+    "bed_temperature_initial_layer": 65,
+    "cool_plate_temp": 60,
+    "cool_plate_temp_initial_layer": 65,
+    "eng_plate_temp": 60,
+    "eng_plate_temp_initial_layer": 65,
+    "filament_colour": "#F8F8F8",
+    "filament_cost": 34.9,
+    "filament_diameter": 2.85,
+    "filament_max_volumetric_speed": 16,
+    "filament_vendor": "Meltingplot",
+    "nozzle_temperature": 210,
+    "nozzle_temperature_initial_layer": 215,
+    "slow_down_layer_time": 17,
+    "slow_down_min_speed": 15,
+    "textured_plate_temp": 60,
+    "textured_plate_temp_initial_layer": 65
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Meltingplot 2.4.0.2: Meltingplot PLA @0.6 nozzle"
+}

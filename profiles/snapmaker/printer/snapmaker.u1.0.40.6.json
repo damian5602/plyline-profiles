@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "snapmaker.u1.0.40.6",
+  "type": "printer",
+  "name": "Snapmaker U1 (0.4+0.6 nozzle)",
+  "inherits": "snapmaker.printer.u1_common",
+  "origin": "system",
+  "tags": [
+    "vendor:snapmaker",
+    "model:snapmaker.u1",
+    "nozzle:0.4",
+    "printer:snapmaker.u1.0.40.6"
+  ],
+  "printer_model": "snapmaker.model.u1",
+  "settings": {
+    "nozzle_type": "stainless_steel"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker U1 (0.4+0.6 nozzle)"
+}

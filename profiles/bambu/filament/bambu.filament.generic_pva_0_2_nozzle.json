@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.generic_pva_0_2_nozzle",
+  "type": "filament",
+  "name": "Generic PVA @0.2 nozzle",
+  "inherits": "bambu.filament.generic_pva_base",
+  "origin": "system",
+  "compatible": "(has_tag('model:bambu.p1s') || has_tag('model:bambu.x1') || has_tag('model:bambu.x1carbon') || has_tag('model:bambu.x1e')) && has_tag('nozzle:0.2')",
+  "settings": {
+    "filament_max_volumetric_speed": 0.5
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Generic PVA @0.2 nozzle"
+}

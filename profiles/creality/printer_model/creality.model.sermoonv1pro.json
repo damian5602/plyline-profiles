@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "creality.model.sermoonv1pro",
+  "type": "printer_model",
+  "name": "Creality Sermoon V1 Pro",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Creality",
+    "model": "Creality Sermoon V1 Pro",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/sermoonv1pro.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: Creality Sermoon V1 Pro"
+}

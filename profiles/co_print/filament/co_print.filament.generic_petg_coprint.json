@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "co_print.filament.generic_petg_coprint",
+  "type": "filament",
+  "name": "Generic PETG @CoPrint",
+  "inherits": "co_print.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "has_tag('vendor:co_print')",
+  "settings": {
+    "bed_temperature": 70,
+    "bed_temperature_initial_layer": 70,
+    "fan_max_speed": 90,
+    "fan_min_speed": 60,
+    "filament_type": "PETG",
+    "filament_vendor": "Generic",
+    "nozzle_temperature": 240,
+    "nozzle_temperature_initial_layer": 240
+  },
+  "overrides": {
+    "deretraction_speed": 50,
+    "retraction_length": 1.2,
+    "retraction_speed": 50
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Co Print 2.4.0.4: Generic PETG @CoPrint"
+}

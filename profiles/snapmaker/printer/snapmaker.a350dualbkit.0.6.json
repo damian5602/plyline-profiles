@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "snapmaker.a350dualbkit.0.6",
+  "type": "printer",
+  "name": "Snapmaker A350 Dual BKit (0.6 nozzle)",
+  "inherits": "snapmaker.printer.a350dualbkit_common",
+  "origin": "system",
+  "tags": [
+    "vendor:snapmaker",
+    "model:snapmaker.a350dualbkit",
+    "nozzle:0.6"
+  ],
+  "printer_model": "snapmaker.model.a350dualbkit",
+  "settings": {
+    "max_layer_height": 0.42,
+    "min_layer_height": 0.18,
+    "nozzle_diameter": 0.6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker A350 Dual BKit (0.6 nozzle)"
+}

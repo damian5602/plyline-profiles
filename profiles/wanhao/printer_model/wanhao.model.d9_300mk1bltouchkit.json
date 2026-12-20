@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "wanhao.model.d9_300mk1bltouchkit",
+  "type": "printer_model",
+  "name": "Wanhao D9-300 MK1 BLTouch kit",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Wanhao",
+    "model": "Wanhao D9-300 MK1 BLTouch kit",
+    "nozzles": [
+      0.4
+    ]
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Wanhao 2.4.0.4: Wanhao D9-300 MK1 BLTouch kit"
+}

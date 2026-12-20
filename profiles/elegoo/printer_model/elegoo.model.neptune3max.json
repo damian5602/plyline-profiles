@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "elegoo.model.neptune3max",
+  "type": "printer_model",
+  "name": "Elegoo Neptune 3 Max",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Elegoo",
+    "model": "Elegoo Neptune 3 Max",
+    "nozzles": [
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      1
+    ],
+    "cover": "cover/neptune3max.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo Neptune 3 Max"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "eryone.filament.eryone_asa_hs_thinker_x400_0_4_nozzle",
+  "type": "filament",
+  "name": "Eryone ASA-HS",
+  "inherits": "eryone.filament.eryone_standard_pla",
+  "origin": "system",
+  "compatible": "has_tag('model:eryone.thinkerx400')",
+  "settings": {
+    "bed_temperature": 90,
+    "bed_temperature_initial_layer": 90,
+    "fan_max_speed": 20,
+    "fan_min_speed": 0,
+    "filament_end_gcode": "; filament end gcode \nSET_FAN_SPEED FAN=filter_fan SPEED=0",
+    "filament_flow_ratio": 1,
+    "filament_max_volumetric_speed": 20,
+    "filament_start_gcode": "; filament start gcode\nSET_FAN_SPEED FAN=filter_fan SPEED=1",
+    "filament_type": "ASA",
+    "nozzle_temperature": 260,
+    "nozzle_temperature_initial_layer": 260,
+    "slow_down_layer_time": 4,
+    "slow_down_min_speed": 15
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Eryone 2.4.0.7: Eryone ASA-HS @Thinker X400 0.4 nozzle"
+}

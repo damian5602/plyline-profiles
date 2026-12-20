@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "qidi.process.fdm_process_qidi_0_32_nozzle_0_8",
+  "type": "process",
+  "name": "fdm_process_QIDI_0.32_nozzle_0.8",
+  "inherits": "qidi.process.fdm_process_qidi_x3_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bridge_flow": 1,
+    "bridge_speed": 30,
+    "infill_line_width": 0.82,
+    "initial_layer_height": 0.3,
+    "initial_layer_infill_speed": 55,
+    "initial_layer_line_width": 0.82,
+    "initial_layer_speed": 35,
+    "inner_wall_line_width": 0.82,
+    "internal_solid_infill_line_width": 0.82,
+    "layer_height": 0.32,
+    "line_width": 0.82,
+    "outer_wall_line_width": 0.82,
+    "overhang_3_4_speed": 25,
+    "overhang_4_4_speed": 5,
+    "sparse_infill_speed": 100,
+    "support_line_width": 0.82,
+    "top_surface_line_width": 0.82,
+    "top_surface_speed": 150
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: fdm_process_QIDI_0.32_nozzle_0.8"
+}

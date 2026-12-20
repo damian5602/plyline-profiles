@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "felix_printers.printer.prol3_0_common",
+  "type": "printer",
+  "name": "FELIX Pro L 3.0 (common)",
+  "inherits": "felix_printers.printer.fdm_felix_pro_l_3_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "end_gcode": "; FELIX FELIX Pro L 3.0 - OrcaSlicer End G-code - V1.00\nG92 E0\nG1 E-8 F{retraction_speed[0]*60}\nG92 E0\nG91\nG1 Z20 F{travel_speed*60}\nG90\nG1 X5 Y5 F6000\nM104 S0 T0\nM104 S0 T1\nM140 S0\nM107\nM84\n",
+    "extruder_count": 2,
+    "printer_model": "FELIX Pro L 3.0",
+    "single_extruder_multi_material": false,
+    "start_gcode": "; FELIX FELIX Pro L 3.0 - OrcaSlicer Start G-code - V1.00\nM107\nM190 S{bed_temperature_initial_layer_single}\n{if is_extruder_used[0]}M104 T0 S{nozzle_temperature_initial_layer[0]}\n{endif}{if is_extruder_used[1]}M104 T1 S{nozzle_temperature_initial_layer[1]}\n{endif}{if is_extruder_used[0]}M109 T0 S{nozzle_temperature_initial_layer[0]}\n{endif}{if is_extruder_used[1]}M109 T1 S{nozzle_temperature_initial_layer[1]}\n{endif}G28\nG90\nT{initial_tool}\n"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FELIX Printers 1.0.0.0: FELIX Pro L 3.0 (common)"
+}

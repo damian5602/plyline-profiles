@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "anker.filament.generic_pa_anker_0_25_nozzle",
+  "type": "filament",
+  "name": "Generic PA",
+  "inherits": "anker.filament.generic_pa_anker_base",
+  "origin": "system",
+  "compatible": "(has_tag('model:anker.m5all_metalhotend') || has_tag('model:anker.m5c')) && has_tag('nozzle:0.25')",
+  "settings": {
+    "filament_max_volumetric_speed": 3
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Anker 2.4.0.7: Generic PA @Anker 0.25 nozzle"
+}

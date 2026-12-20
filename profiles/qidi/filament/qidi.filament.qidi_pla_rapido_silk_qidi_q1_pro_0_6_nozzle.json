@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.qidi_pla_rapido_silk_qidi_q1_pro_0_6_nozzle",
+  "type": "filament",
+  "name": "QIDI PLA Rapido Silk @Qidi Q1 Pro 0.6 nozzle",
+  "inherits": "qidi.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.q1pro') && has_tag('nozzle:0.6')",
+  "settings": {
+    "activate_air_filtration": true,
+    "bed_temperature": 55,
+    "bed_temperature_initial_layer": 55,
+    "disable_fan_first_layers": 1,
+    "during_print_exhaust_fan_speed": 100,
+    "eng_plate_temp": 55,
+    "eng_plate_temp_initial_layer": 55,
+    "filament_flow_ratio": 0.98,
+    "filament_max_volumetric_speed": 7.5,
+    "full_fan_speed_layer": 3,
+    "nozzle_temperature": 210,
+    "nozzle_temperature_initial_layer": 210,
+    "pressure_advance": 0.024,
+    "slow_down_layer_time": 8,
+    "slow_down_min_speed": 20,
+    "textured_plate_temp": 55,
+    "textured_plate_temp_initial_layer": 55
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: QIDI PLA Rapido Silk @Qidi Q1 Pro 0.6 nozzle"
+}

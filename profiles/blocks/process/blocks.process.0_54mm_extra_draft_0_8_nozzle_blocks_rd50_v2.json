@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "blocks.process.0_54mm_extra_draft_0_8_nozzle_blocks_rd50_v2",
+  "type": "process",
+  "name": "0.54mm Extra Draft 0.8 nozzle",
+  "inherits": "blocks.process.fdm_process_common_0_8_nozzle",
+  "origin": "system",
+  "compatible": "has_tag('model:blocks.rd50v2') && has_tag('nozzle:0.8')",
+  "settings": {
+    "layer_height": 0.54,
+    "top_shell_layers": 4,
+    "top_solid_infill_flow_ratio": 0.96
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Blocks 2.4.0.15: 0.54mm Extra Draft 0.8 nozzle @Blocks_RD50_V2"
+}

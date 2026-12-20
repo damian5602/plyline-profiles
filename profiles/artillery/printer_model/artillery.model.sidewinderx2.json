@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "artillery.model.sidewinderx2",
+  "type": "printer_model",
+  "name": "Artillery Sidewinder X2",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Artillery",
+    "model": "Artillery Sidewinder X2",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/sidewinderx2.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Artillery 2.4.0.6: Artillery Sidewinder X2"
+}

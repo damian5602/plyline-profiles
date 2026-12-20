@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "elegoo.filament.elegoo_pc_fr_ec2",
+  "type": "filament",
+  "name": "Elegoo PC-FR",
+  "inherits": "elegoo.filament.elegoo_pc_fr_base",
+  "origin": "system",
+  "compatible": "has_tag('model:elegoo.centauri2') || has_tag('model:elegoo.centauricarbon2')",
+  "settings": {
+    "fan_max_speed": 40,
+    "filament_density": 1.1,
+    "filament_max_volumetric_speed": 18,
+    "nozzle_temperature": 280,
+    "nozzle_temperature_initial_layer": 280,
+    "nozzle_temperature_range_high": 290,
+    "nozzle_temperature_range_low": 260,
+    "pressure_advance": 0.05,
+    "slow_down_layer_time": 10
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo PC-FR @EC2"
+}

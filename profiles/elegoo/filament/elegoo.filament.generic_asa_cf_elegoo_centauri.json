@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "elegoo.filament.generic_asa_cf_elegoo_centauri",
+  "type": "filament",
+  "name": "Generic ASA-CF",
+  "inherits": "elegoo.filament.generic_asa_base",
+  "origin": "system",
+  "compatible": "has_tag('model:elegoo.centauri') || has_tag('model:elegoo.centauricarbon') || has_tag('model:elegoo.centauricarbon2')",
+  "settings": {
+    "fan_cooling_layer_time": 25,
+    "fan_max_speed": 60,
+    "filament_type": "OTHER",
+    "slow_down_layer_time": 4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Generic ASA-CF @Elegoo Centauri"
+}

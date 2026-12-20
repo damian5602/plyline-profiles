@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "anycubic.filament.anycubic_abs_anycubic_kobra_s1_max_0_25_nozzle",
+  "type": "filament",
+  "name": "Anycubic ABS",
+  "inherits": "anycubic.filament.fdm_filament_abs",
+  "origin": "system",
+  "compatible": "has_tag('model:anycubic.kobras1max') && has_tag('nozzle:0.25')",
+  "settings": {
+    "activate_chamber_temp_control": true,
+    "additional_cooling_fan_speed": 0,
+    "bed_temperature": 100,
+    "bed_temperature_initial_layer": 100,
+    "chamber_temperature": 60,
+    "disable_fan_first_layers": 3,
+    "filament_vendor": "Anycubic",
+    "pressure_advance": 0.032,
+    "temperature_vitrification": 100,
+    "textured_plate_temp": 100,
+    "textured_plate_temp_initial_layer": 100
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Anycubic 2.4.0.10: Anycubic ABS @Anycubic Kobra S1 Max 0.25 nozzle"
+}

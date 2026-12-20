@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "pragostroj.kinarb1hb.0.5",
+  "type": "printer",
+  "name": "KINARB 1HB 0.5 nozzle",
+  "inherits": "pragostroj.printer.kinarb1hb_common",
+  "origin": "system",
+  "tags": [
+    "vendor:pragostroj",
+    "model:pragostroj.kinarb1hb",
+    "nozzle:0.5"
+  ],
+  "printer_model": "pragostroj.model.kinarb1hb",
+  "settings": {
+    "nozzle_diameter": 0.5
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Pragostroj 1.0.1.1: KINARB 1HB 0.5 nozzle"
+}

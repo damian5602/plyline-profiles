@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "elegoo.filament.generic_pa_elegoo",
+  "type": "filament",
+  "name": "Generic PA",
+  "inherits": "elegoo.filament.generic_pa_base",
+  "origin": "system",
+  "compatible": "has_tag('model:elegoo.centauri') || has_tag('model:elegoo.centauricarbon') || has_tag('model:elegoo.centauricarbon2') || has_tag('model:elegoo.neptune4') || has_tag('model:elegoo.neptune4max') || has_tag('model:elegoo.neptune4plus') || has_tag('model:elegoo.neptune4pro') || has_tag('model:elegoo.orangestormgiga')",
+  "settings": {
+    "activate_air_filtration": false,
+    "disable_fan_first_layers": 5,
+    "fan_cooling_layer_time": 60,
+    "fan_max_speed": 100,
+    "fan_min_speed": 80,
+    "filament_flow_ratio": 0.98,
+    "nozzle_temperature": 250,
+    "nozzle_temperature_initial_layer": 250,
+    "nozzle_temperature_range_high": 290,
+    "overhang_fan_speed": 100,
+    "overhang_fan_threshold": "0%",
+    "reduce_fan_stop_start_freq": true,
+    "slow_down_layer_time": 12
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Generic PA @Elegoo"
+}

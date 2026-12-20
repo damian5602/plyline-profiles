@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "qidi.printer.x_plus3_common",
+  "type": "printer",
+  "name": "Qidi X-Plus 3 (common)",
+  "inherits": "qidi.printer.fdm_qidi_x3_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 280,
+    "bed_size_y": 280,
+    "deretraction_speed": 0,
+    "extruder_count": 1,
+    "max_print_height": 270,
+    "nozzle_type": "hardened_steel",
+    "pause_gcode": "PAUSE",
+    "printer_model": "Qidi X-Plus 3",
+    "single_extruder_multi_material": true
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: Qidi X-Plus 3 (common)"
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.polyterra_pla_base",
+  "type": "filament",
+  "name": "PolyTerra PLA @base",
+  "inherits": "bambu.filament.fdm_filament_pla",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_cost": 25.4,
+    "filament_density": 1.31,
+    "filament_flow_ratio": 0.98,
+    "filament_vendor": "Polymaker"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: PolyTerra PLA @base"
+}

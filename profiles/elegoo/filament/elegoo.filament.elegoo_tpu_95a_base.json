@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "elegoo.filament.elegoo_tpu_95a_base",
+  "type": "filament",
+  "name": "Elegoo TPU 95A @base",
+  "inherits": "elegoo.filament.fdm_filament_tpu",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "additional_cooling_fan_speed": 0,
+    "filament_density": 1.21,
+    "filament_end_gcode": "; filament end gcode \n",
+    "filament_flow_ratio": 0.96,
+    "filament_max_volumetric_speed": 3.6,
+    "filament_start_gcode": "; filament start gcode\n",
+    "filament_vendor": "Elegoo",
+    "nozzle_temperature": 225,
+    "nozzle_temperature_initial_layer": 225
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo TPU 95A @base"
+}

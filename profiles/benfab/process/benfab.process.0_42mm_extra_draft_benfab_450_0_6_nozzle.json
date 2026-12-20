@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "benfab.process.0_42mm_extra_draft_benfab_450_0_6_nozzle",
+  "type": "process",
+  "name": "0.42mm Extra Draft",
+  "inherits": "benfab.process.fdm_process_benfab_06030",
+  "origin": "system",
+  "compatible": "has_tag('model:benfab.450') && has_tag('nozzle:0.6')",
+  "settings": {
+    "default_acceleration": 3000,
+    "filename_format": "BenFab450_{nozzle_diameter[0]}_{input_filename_base}_{filament_name}_{layer_height}_{print_time}.gcode",
+    "layer_height": 0.42,
+    "min_width_top_surface": 0.3,
+    "outer_wall_acceleration": 1500
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BenFab 1.0.0.0: 0.42mm Extra Draft @BenFab 450 0.6 nozzle"
+}

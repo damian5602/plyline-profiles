@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "positron3d.model.thepositron",
+  "type": "printer_model",
+  "name": "The Positron",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Positron 3D",
+    "model": "The Positron",
+    "nozzles": [
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/thepositron.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Positron3D 2.4.0.2: The Positron"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "creality.model.ender_3",
+  "type": "printer_model",
+  "name": "Creality Ender-3",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Creality",
+    "model": "Creality Ender-3",
+    "nozzles": [
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/ender_3.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: Creality Ender-3"
+}

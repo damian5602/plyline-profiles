@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.generic_petg_qidi_x_smart_5_0_4_nozzle",
+  "type": "filament",
+  "name": "Generic PETG @Qidi X-Smart 5 0.4 nozzle",
+  "inherits": "qidi.filament.generic_petg_x_smart_5_series",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.x_smart5')",
+  "settings": {
+    "filament_max_volumetric_speed": 8,
+    "pressure_advance": 0.048
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: Generic PETG @Qidi X-Smart 5 0.4 nozzle"
+}

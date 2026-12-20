@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "volumic.sh65stage2.0.4",
+  "type": "printer",
+  "name": "SH65 Stage 2 (0.4 nozzle)",
+  "inherits": "volumic.printer.fdm_volumic_common",
+  "origin": "system",
+  "tags": [
+    "vendor:volumic",
+    "model:volumic.sh65stage2",
+    "nozzle:0.4"
+  ],
+  "printer_model": "volumic.model.sh65stage2",
+  "settings": {
+    "auxiliary_fan": false,
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 650,
+    "bed_size_y": 300,
+    "deretraction_speed": 30,
+    "end_gcode": "END_PRINT",
+    "extruder_count": 1,
+    "gcode_flavor": "klipper",
+    "layer_change_gcode": "TIMELAPSE_TAKE_FRAME",
+    "machine_max_acceleration_x": 4500,
+    "machine_max_acceleration_y": 4500,
+    "machine_max_acceleration_z": 50,
+    "max_layer_height": 0.3,
+    "max_print_height": 300,
+    "min_layer_height": 0.025,
+    "nozzle_diameter": 0.4,
+    "printer_model": "SH65 Stage 2",
+    "start_gcode": "START_PRINT BED={first_layer_bed_temperature} EXTRUDER={first_layer_temperature}"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Volumic 2.4.0.5: SH65 Stage 2 (0.4 nozzle)"
+}

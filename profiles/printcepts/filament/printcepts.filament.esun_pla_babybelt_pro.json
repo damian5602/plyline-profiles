@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "printcepts.filament.esun_pla_babybelt_pro",
+  "type": "filament",
+  "name": "eSUN PLA",
+  "inherits": "printcepts.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "has_tag('vendor:printcepts')",
+  "settings": {
+    "bed_temperature": 75,
+    "bed_temperature_initial_layer": 75,
+    "cool_plate_temp": 75,
+    "cool_plate_temp_initial_layer": 75,
+    "disable_fan_first_layers": 3,
+    "filament_max_volumetric_speed": 20,
+    "filament_start_gcode": "; Generic PLA @BabyBelt Pro — belt PLA, bed 75C",
+    "filament_vendor": "eSUN",
+    "full_fan_speed_layer": 8,
+    "nozzle_temperature": 200,
+    "nozzle_temperature_initial_layer": 200,
+    "pressure_advance": 0.12,
+    "slow_down_min_speed": 20,
+    "textured_plate_temp": 75,
+    "textured_plate_temp_initial_layer": 75
+  },
+  "overrides": {
+    "deretraction_speed": 30,
+    "retraction_length": 1.5,
+    "retraction_speed": 35
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Printcepts 1.0.0.4: eSUN PLA @BabyBelt Pro"
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_pla_sparkle_base",
+  "type": "filament",
+  "name": "Bambu PLA Sparkle @base",
+  "inherits": "bambu.filament.fdm_filament_pla",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_cost": 21.99,
+    "filament_density": 1.26,
+    "filament_flow_ratio": 0.98,
+    "filament_vendor": "Bambu Lab"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu PLA Sparkle @base"
+}

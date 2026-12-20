@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "flashforge.adventurer5m.0.4",
+  "type": "printer",
+  "name": "Flashforge Adventurer 5M 0.4 Nozzle",
+  "inherits": "flashforge.printer.adventurer5m_common",
+  "origin": "system",
+  "tags": [
+    "vendor:flashforge",
+    "model:flashforge.adventurer5m",
+    "nozzle:0.4"
+  ],
+  "printer_model": "flashforge.model.adventurer5m",
+  "settings": {
+    "max_layer_height": 0.28,
+    "nozzle_diameter": 0.4,
+    "nozzle_type": "stainless_steel",
+    "retraction_length": 0.8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: Flashforge Adventurer 5M 0.4 Nozzle"
+}

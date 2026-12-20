@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "eryone.filament.eryone_pla_0_2_nozzle",
+  "type": "filament",
+  "name": "Eryone PLA @0.2 nozzle",
+  "inherits": "eryone.filament.eryone_standard_pla",
+  "origin": "system",
+  "compatible": "has_tag('model:eryone.thinkerx400') && has_tag('nozzle:0.2')",
+  "settings": {
+    "bed_temperature_initial_layer": 60,
+    "fan_min_speed": 90,
+    "filament_end_gcode": "; filament end gcode \nSET_FAN_SPEED FAN=filter_fan SPEED=0",
+    "filament_max_volumetric_speed": 2,
+    "filament_start_gcode": "; filament start gcode\nSET_FAN_SPEED FAN=filter_fan SPEED=1",
+    "slow_down_layer_time": 4,
+    "slow_down_min_speed": 15
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Eryone 2.4.0.7: Eryone PLA @0.2 nozzle"
+}

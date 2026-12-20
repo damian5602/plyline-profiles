@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "re3d.printer.terabot4_common",
+  "type": "printer",
+  "name": "re3D Terabot 4 (common)",
+  "inherits": "re3d.printer.fdm_re3d_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 915,
+    "bed_size_y": 915,
+    "extruder_count": 2,
+    "max_print_height": 1000,
+    "min_layer_height": 0.2,
+    "printer_model": "re3D Terabot 4"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile re3D 3.0.0.13: re3D Terabot 4 (common)"
+}

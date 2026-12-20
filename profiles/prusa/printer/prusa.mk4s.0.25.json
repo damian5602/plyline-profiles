@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "prusa.mk4s.0.25",
+  "type": "printer",
+  "name": "Prusa MK4S 0.25 nozzle",
+  "inherits": "prusa.printer.fdm_machine_common_mk4s",
+  "origin": "system",
+  "tags": [
+    "vendor:prusa",
+    "model:prusa.mk4s",
+    "nozzle:0.25"
+  ],
+  "printer_model": "prusa.model.mk4s",
+  "settings": {
+    "machine_max_acceleration_travel": 2500,
+    "max_layer_height": 0.15,
+    "min_layer_height": 0.05,
+    "nozzle_diameter": 0.25,
+    "retraction_length": 0.8,
+    "z_hop": 0.15
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Prusa MK4S 0.25 nozzle"
+}

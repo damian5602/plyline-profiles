@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "snapmaker.process.fdm_process_u1_0_28",
+  "type": "process",
+  "name": "fdm_process_U1_0.28",
+  "inherits": "snapmaker.process.fdm_process_u1_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bridge_flow": 1,
+    "elephant_foot_compensation": 0.15,
+    "gap_fill_speed": 200,
+    "initial_layer_infill_speed": 105,
+    "initial_layer_speed": 50,
+    "inner_wall_speed": 200,
+    "layer_height": 0.28,
+    "outer_wall_speed": 200,
+    "solid_infill_speed": 200,
+    "sparse_infill_speed": 200,
+    "support_threshold_angle": 40,
+    "top_color_penetration_layers": 4,
+    "top_shell_layers": 4,
+    "top_shell_thickness": 1,
+    "top_surface_line_width": 0.45
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: fdm_process_U1_0.28"
+}

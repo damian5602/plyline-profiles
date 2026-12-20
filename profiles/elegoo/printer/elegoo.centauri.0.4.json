@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "elegoo.centauri.0.4",
+  "type": "printer",
+  "name": "Elegoo Centauri 0.4 nozzle",
+  "inherits": "elegoo.printer.centauri_common",
+  "origin": "system",
+  "tags": [
+    "vendor:elegoo",
+    "model:elegoo.centauri",
+    "nozzle:0.4"
+  ],
+  "printer_model": "elegoo.model.centauri",
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo Centauri 0.4 nozzle"
+}

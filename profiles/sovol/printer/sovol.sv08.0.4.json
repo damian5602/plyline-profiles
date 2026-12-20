@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "sovol.sv08.0.4",
+  "type": "printer",
+  "name": "Sovol SV08 0.4 nozzle",
+  "inherits": "sovol.printer.sv08_common",
+  "origin": "system",
+  "tags": [
+    "vendor:sovol",
+    "model:sovol.sv08",
+    "nozzle:0.4"
+  ],
+  "printer_model": "sovol.model.sv08",
+  "settings": {
+    "nozzle_diameter": 0.4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Sovol 2.4.0.10: Sovol SV08 0.4 nozzle"
+}

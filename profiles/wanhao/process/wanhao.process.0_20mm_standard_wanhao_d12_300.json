@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "wanhao.process.0_20mm_standard_wanhao_d12_300",
+  "type": "process",
+  "name": "0.20mm Standard",
+  "inherits": "wanhao.process.fdm_process_wanhao_common",
+  "origin": "system",
+  "compatible": "has_tag('model:wanhao.d12_300')",
+  "settings": {
+    "top_shell_layers": 4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Wanhao 2.4.0.4: 0.20mm Standard @Wanhao D12-300"
+}

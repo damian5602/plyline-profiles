@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_pla_cf_base",
+  "type": "filament",
+  "name": "Snapmaker PLA-CF @base",
+  "inherits": "snapmaker.filament.fdm_filament_pla",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "additional_cooling_fan_speed": 0,
+    "filament_abrasive": true,
+    "filament_flow_ratio": 0.95,
+    "filament_max_volumetric_speed": 12,
+    "filament_type": "PLA-CF",
+    "required_nozzle_HRC": 40,
+    "slow_down_layer_time": 7,
+    "temperature_vitrification": 150
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker PLA-CF @base"
+}

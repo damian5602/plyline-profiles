@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "longer.model.lk10plus",
+  "type": "printer_model",
+  "name": "LONGER LK10 Plus",
+  "origin": "system",
+  "metadata": {
+    "vendor": "LONGER",
+    "model": "LONGER LK10 Plus",
+    "nozzles": [
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/lk10plus.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile LONGER 2.4.0.5: LONGER LK10 Plus"
+}

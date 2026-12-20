@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "qidi.q2.0.4",
+  "type": "printer",
+  "name": "Qidi Q2 0.4 nozzle",
+  "inherits": "qidi.printer.q2_common",
+  "origin": "system",
+  "tags": [
+    "vendor:qidi",
+    "model:qidi.q2",
+    "nozzle:0.4"
+  ],
+  "printer_model": "qidi.model.q2",
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: Qidi Q2 0.4 nozzle"
+}

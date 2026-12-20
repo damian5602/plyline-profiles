@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "openeye.process.0_24mm_standard_openeye_peacock_v2",
+  "type": "process",
+  "name": "0.24mm Standard",
+  "inherits": "openeye.process.fdm_process_openeye_0_24_nozzle_0_4",
+  "origin": "system",
+  "compatible": "has_tag('vendor:openeye')",
+  "settings": {
+    "default_acceleration": 8000,
+    "initial_layer_speed": 50,
+    "outer_wall_speed": 200,
+    "prime_tower_brim_width": 3,
+    "small_perimeter_speed": 100,
+    "sparse_infill_acceleration": 8000,
+    "sparse_infill_speed": 350
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile OpenEYE 2.4.0.4: 0.24mm Standard @OpenEYE Peacock V2"
+}

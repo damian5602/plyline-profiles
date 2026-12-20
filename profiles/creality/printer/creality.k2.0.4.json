@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "creality.k2.0.4",
+  "type": "printer",
+  "name": "Creality K2 0.4 nozzle",
+  "inherits": "creality.printer.k2_common",
+  "origin": "system",
+  "tags": [
+    "vendor:creality",
+    "model:creality.k2",
+    "nozzle:0.4"
+  ],
+  "printer_model": "creality.model.k2",
+  "settings": {
+    "bed_mesh_max": "99999x99999",
+    "bed_mesh_min": "-99999x-99999",
+    "bed_mesh_probe_distance": "50x50",
+    "best_object_pos": "0.5x0.5",
+    "disable_m73": false,
+    "end_gcode": "{if print_sequence == \"by object\"}\nG91\nG1 X2 Y2 Z1 F24000\nG90\nG1 Z{max_layer_z+2} F600\n{endif}\nEND_PRINT",
+    "long_retractions_when_cut": true,
+    "machine_load_filament_time": 86,
+    "nozzle_diameter": 0.4,
+    "nozzle_hrc": 0,
+    "retract_before_travel": 1,
+    "retract_lift_enforce": "all",
+    "retraction_length": 0.8,
+    "retraction_speed": 40,
+    "support_chamber_temp_control": false,
+    "thumbnails": "96x96/PNG, 300x300/PNG",
+    "time_cost": 0,
+    "toolchange_gcode": "G2 Z{z_after_toolchange + 0.4} I0.86 J0.86 P1 F10000 ; spiral lift a little from second lift\n{if print_sequence == \"by object\"}\nG0 Z{max_layer_z + 0.8} F900\n{endif}\nG1 X0 Y140 F30000\nG1 Z{z_after_toolchange} F600",
+    "z_hop_types": "auto"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: Creality K2 0.4 nozzle"
+}

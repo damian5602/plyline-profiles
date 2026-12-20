@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "elegoo.centauricarbon.0.4",
+  "type": "printer",
+  "name": "Elegoo Centauri Carbon 0.4 nozzle",
+  "inherits": "elegoo.printer.centauricarbon_common",
+  "origin": "system",
+  "tags": [
+    "vendor:elegoo",
+    "model:elegoo.centauricarbon",
+    "nozzle:0.4"
+  ],
+  "printer_model": "elegoo.model.centauricarbon",
+  "settings": {
+    "retract_length_toolchange": 0
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo Centauri Carbon 0.4 nozzle"
+}

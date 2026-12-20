@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "voron.process.0_32mm_optimal_0_8_nozzle_voron",
+  "type": "process",
+  "name": "0.32mm Optimal 0.8 nozzle",
+  "inherits": "voron.process.fdm_process_voron_common_0_8",
+  "origin": "system",
+  "compatible": "(has_tag('model:voron.0_1') || has_tag('model:voron.2_4_250') || has_tag('model:voron.2_4_300') || has_tag('model:voron.2_4_350') || has_tag('model:voron.switchwire250') || has_tag('model:voron.trident250') || has_tag('model:voron.trident300') || has_tag('model:voron.trident350')) && has_tag('nozzle:0.8')",
+  "settings": {
+    "layer_height": 0.32
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Voron 2.4.0.3: 0.32mm Optimal 0.8 nozzle @Voron"
+}

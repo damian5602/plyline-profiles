@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "creality.model.k1c",
+  "type": "printer_model",
+  "name": "Creality K1C",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Creality",
+    "model": "Creality K1C",
+    "nozzles": [
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/k1c.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: Creality K1C"
+}

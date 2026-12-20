@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_pla_translucent_u1_base",
+  "type": "filament",
+  "name": "Snapmaker PLA Translucent @U1 base",
+  "inherits": "snapmaker.filament.fdm_filament_pla",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_cooling_final_speed": 60,
+    "filament_cooling_initial_speed": 35,
+    "filament_cooling_moves": 2,
+    "filament_end_gcode": "",
+    "filament_loading_speed": 35,
+    "filament_loading_speed_start": 35,
+    "filament_unloading_speed": 35,
+    "filament_unloading_speed_start": 35,
+    "nozzle_temperature": 220
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker PLA Translucent @U1 base"
+}

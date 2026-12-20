@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bambu.process.0_08mm_high_quality_bbl_h2c_0_2_nozzle",
+  "type": "process",
+  "name": "0.08mm High Quality @BBL H2C 0.2 nozzle",
+  "inherits": "bambu.process.fdm_process_dual_0_08_nozzle_0_2",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.h2c') && has_tag('nozzle:0.2')",
+  "settings": {
+    "default_acceleration": 8000,
+    "enable_tower_interface_features": true,
+    "initial_layer_speed": 40,
+    "outer_wall_speed": 100,
+    "overhang_1_4_speed": 60,
+    "small_perimeter_speed": 50,
+    "sparse_infill_acceleration": 8000,
+    "travel_speed": 1000
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: 0.08mm High Quality @BBL H2C 0.2 nozzle"
+}

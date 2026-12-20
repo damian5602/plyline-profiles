@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "flashforge.filament.sunlu_pla_plus_base",
+  "type": "filament",
+  "name": "SUNLU PLA+ @base",
+  "inherits": "flashforge.filament.fdm_filament_pla",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_cost": 18.99,
+    "filament_density": 1.23,
+    "filament_flow_ratio": 1,
+    "filament_max_volumetric_speed": 12,
+    "filament_vendor": "SUNLU",
+    "temperature_vitrification": 54
+  },
+  "overrides": {
+    "long_retractions_when_cut": true,
+    "retraction_distances_when_cut": 18
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: SUNLU PLA+ @base"
+}

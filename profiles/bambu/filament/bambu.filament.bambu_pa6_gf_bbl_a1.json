@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_pa6_gf_bbl_a1",
+  "type": "filament",
+  "name": "Bambu PA6-GF",
+  "inherits": "bambu.filament.bambu_pa6_gf_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.a1')",
+  "settings": {
+    "filament_max_volumetric_speed": 10.5,
+    "nozzle_temperature": 265,
+    "nozzle_temperature_initial_layer": 265
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu PA6-GF @BBL A1"
+}

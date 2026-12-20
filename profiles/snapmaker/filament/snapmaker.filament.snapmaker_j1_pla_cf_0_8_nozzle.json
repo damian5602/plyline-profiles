@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_j1_pla_cf_0_8_nozzle",
+  "type": "filament",
+  "name": "Snapmaker J1 PLA-CF",
+  "inherits": "snapmaker.filament.snapmaker_j1_pla_cf_base",
+  "origin": "system",
+  "compatible": "has_tag('model:snapmaker.j1') && has_tag('nozzle:0.8')",
+  "settings": {
+    "filament_max_volumetric_speed": 12.8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker J1 PLA-CF @0.8 nozzle"
+}

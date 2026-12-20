@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "creality.model.k2pro",
+  "type": "printer_model",
+  "name": "Creality K2 Pro",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Creality",
+    "model": "Creality K2 Pro",
+    "nozzles": [
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/k2pro.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: Creality K2 Pro"
+}

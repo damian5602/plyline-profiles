@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "elegoo.process.0_24mm_draft_elegoo_c2_0_4_nozzle",
+  "type": "process",
+  "name": "0.24mm Draft",
+  "inherits": "elegoo.process.fdm_process_elegoo_04020",
+  "origin": "system",
+  "compatible": "has_tag('model:elegoo.centauri2')",
+  "settings": {
+    "bottom_shell_layers": 3,
+    "bottom_shell_thickness": 0.6,
+    "filename_format": "EC2_{nozzle_diameter[0]}_{input_filename_base}_{filament_name}_{layer_height}_{print_time}.gcode",
+    "layer_height": 0.24,
+    "min_width_top_surface": 0.2,
+    "skirt_height": 4,
+    "sparse_infill_pattern": "rectilinear",
+    "support_base_pattern_spacing": 1,
+    "support_type": "tree",
+    "top_solid_infill_flow_ratio": 1.09,
+    "tree_support_branch_distance_organic": 2,
+    "tree_support_tip_diameter": 0.8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: 0.24mm Draft @Elegoo C2 0.4 nozzle"
+}

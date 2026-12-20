@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "volumic.printer.exo65idre_common",
+  "type": "printer",
+  "name": "EXO65 IDRE (common)",
+  "inherits": "volumic.printer.fdm_volumic_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "auxiliary_fan": false,
+    "bed_exclude_area": "-11x0",
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_y": 650,
+    "deretraction_speed": 30,
+    "end_gcode": "END_PRINT",
+    "extruder_count": 2,
+    "gcode_flavor": "klipper",
+    "layer_change_gcode": "TIMELAPSE_TAKE_FRAME",
+    "machine_max_acceleration_x": 4500,
+    "machine_max_acceleration_y": 4500,
+    "machine_max_acceleration_z": 50,
+    "max_layer_height": 0.3,
+    "max_print_height": 630,
+    "min_layer_height": 0.025,
+    "nozzle_diameter": 0.4,
+    "printer_model": "EXO65 IDRE"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Volumic 2.4.0.5: EXO65 IDRE (common)"
+}

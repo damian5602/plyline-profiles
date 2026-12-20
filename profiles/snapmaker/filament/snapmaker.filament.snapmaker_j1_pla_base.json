@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_j1_pla_base",
+  "type": "filament",
+  "name": "Snapmaker J1 PLA @base",
+  "inherits": "snapmaker.filament.fdm_filament_pla",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "nozzle_temperature": 220
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker J1 PLA @base"
+}

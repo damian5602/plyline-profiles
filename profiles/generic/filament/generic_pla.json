@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "generic.filament.pla",
+  "type": "filament",
+  "name": "Generic PLA",
+  "inherits": "fdm.filament.common",
+  "origin": "system",
+  "settings": {
+    "filament_type": "PLA",
+    "filament_density": 1.24,
+    "nozzle_temperature": 215,
+    "bed_temperature": 60,
+    "fan_min_speed": 100,
+    "fan_max_speed": 100,
+    "additional_cooling_fan_speed": 70,
+    "filament_max_volumetric_speed": 15
+  },
+  "source": "Wartości orientacyjne (faza 0), do zastąpienia importem z profili producenta w fazie 2"
+}

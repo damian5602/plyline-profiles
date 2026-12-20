@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "elegoo.neptunex.0.4",
+  "type": "printer",
+  "name": "Elegoo Neptune X 0.4 nozzle",
+  "inherits": "elegoo.printer.neptunex_common",
+  "origin": "system",
+  "tags": [
+    "vendor:elegoo",
+    "model:elegoo.neptunex",
+    "nozzle:0.4"
+  ],
+  "printer_model": "elegoo.model.neptunex",
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo Neptune X 0.4 nozzle"
+}

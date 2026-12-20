@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_petg_base",
+  "type": "filament",
+  "name": "Snapmaker PETG @base",
+  "inherits": "snapmaker.filament.fdm_filament_petg",
+  "instantiable": false,
+  "origin": "system",
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker PETG @base"
+}

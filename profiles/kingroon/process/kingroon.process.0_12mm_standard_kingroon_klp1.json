@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "kingroon.process.0_12mm_standard_kingroon_klp1",
+  "type": "process",
+  "name": "0.12mm Standard",
+  "inherits": "kingroon.process.fdm_process_common",
+  "origin": "system",
+  "compatible": "has_tag('model:kingroon.klp1') || has_tag('model:kingroon.kp3spros1')",
+  "settings": {
+    "layer_height": 0.12
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Kingroon 2.4.0.4: 0.12mm Standard @Kingroon KLP1"
+}

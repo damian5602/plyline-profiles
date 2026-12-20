@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "prusa.mk3_5.0.25",
+  "type": "printer",
+  "name": "Prusa MK3.5 0.25 nozzle",
+  "inherits": "prusa.printer.mk3_5_common",
+  "origin": "system",
+  "tags": [
+    "vendor:prusa",
+    "model:prusa.mk3_5",
+    "nozzle:0.25"
+  ],
+  "printer_model": "prusa.model.mk3_5",
+  "settings": {
+    "deretraction_speed": 0,
+    "max_layer_height": 0.15,
+    "min_layer_height": 0.05,
+    "nozzle_diameter": 0.25,
+    "retraction_length": 0.8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Prusa MK3.5 0.25 nozzle"
+}

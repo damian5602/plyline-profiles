@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "blocks.printer.pros100_common",
+  "type": "printer",
+  "name": "BLOCKS Pro S100 (common)",
+  "inherits": "blocks.printer.fdm_klipper_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_size_x": 1000,
+    "bed_size_y": 1000,
+    "max_print_height": 900,
+    "printer_model": "BLOCKS Pro S100"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Blocks 2.4.0.15: BLOCKS Pro S100 (common)"
+}

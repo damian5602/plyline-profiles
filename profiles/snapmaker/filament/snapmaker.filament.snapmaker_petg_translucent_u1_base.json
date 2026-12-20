@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_petg_translucent_u1_base",
+  "type": "filament",
+  "name": "Snapmaker PETG Translucent @U1 base",
+  "inherits": "snapmaker.filament.fdm_filament_petg",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "temperature_vitrification": 70
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker PETG Translucent @U1 base"
+}

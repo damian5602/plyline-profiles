@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "lh.stingermmu.0.4",
+  "type": "printer",
+  "name": "LH Stinger MMU 0.4 nozzle",
+  "inherits": "lh.printer.fdm_lh_mmu_common",
+  "origin": "system",
+  "tags": [
+    "vendor:lh",
+    "model:lh.stingermmu",
+    "nozzle:0.4"
+  ],
+  "printer_model": "lh.model.stingermmu",
+  "settings": {
+    "extruder_count": 1,
+    "nozzle_diameter": 0.4,
+    "printer_model": "LH Stinger MMU"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile LH 2.4.0.7: LH Stinger MMU 0.4 nozzle"
+}

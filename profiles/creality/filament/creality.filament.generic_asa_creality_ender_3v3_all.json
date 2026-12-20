@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "creality.filament.generic_asa_creality_ender_3v3_all",
+  "type": "filament",
+  "name": "Generic ASA @Creality Ender-3V3-all",
+  "inherits": "creality.filament.fdm_filament_asa",
+  "origin": "system",
+  "compatible": "has_tag('model:creality.ender_3v3se') || has_tag('model:creality.ender_3v3ke') && has_tag('nozzle:0.4') || has_tag('model:creality.ender_3v3') && (has_tag('nozzle:0.4') || has_tag('nozzle:0.6'))",
+  "settings": {
+    "filament_flow_ratio": 0.926,
+    "filament_max_volumetric_speed": 9,
+    "slow_down_layer_time": 5
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: Generic ASA @Creality Ender-3V3-all"
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "creality.sermoonm300.0.8",
+  "type": "printer",
+  "name": "Creality Sermoon M300 0.8 nozzle",
+  "inherits": "creality.printer.sermoonm300_common",
+  "origin": "system",
+  "tags": [
+    "vendor:creality",
+    "model:creality.sermoonm300",
+    "nozzle:0.8"
+  ],
+  "printer_model": "creality.model.sermoonm300",
+  "settings": {
+    "adaptive_bed_mesh_margin": 0,
+    "deretraction_speed": 30,
+    "long_retractions_when_cut": false,
+    "machine_tool_change_time": 0,
+    "max_layer_height": 0.56,
+    "min_layer_height": 0.16,
+    "nozzle_diameter": 0.8,
+    "nozzle_height": 4,
+    "pellet_modded_printer": false,
+    "retract_before_wipe": 90,
+    "retraction_distances_when_cut": 18,
+    "retraction_length": 2,
+    "retraction_speed": 30,
+    "travel_slope": 3,
+    "z_hop_types": "slope"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: Creality Sermoon M300 0.8 nozzle"
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "chuanying.process.0_30mm_standard_chuanying_x1_0_6_nozzle",
+  "type": "process",
+  "name": "0.30mm Standard",
+  "inherits": "chuanying.process.fdm_process_chuanying_0_30",
+  "origin": "system",
+  "compatible": "has_tag('model:chuanying.x1') && has_tag('nozzle:0.6')",
+  "settings": {
+    "infill_wall_overlap": 50,
+    "only_one_wall_top": false
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Chuanying 2.4.0.6: 0.30mm Standard @Chuanying X1 0.6 Nozzle"
+}

@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.generic_pe_cf_base",
+  "type": "filament",
+  "name": "Generic PE-CF @base",
+  "inherits": "bambu.filament.fdm_filament_pe",
+  "instantiable": false,
+  "origin": "system",
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Generic PE-CF @base"
+}

@@ -1,0 +1,6 @@
+{
+  "vendor": "benfab",
+  "version": "2.2.0",
+  "name": "BenFab",
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"BenFab\" 1.0.0.0 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 4 printers (1 models), 0 filaments, 18 processes."
+}

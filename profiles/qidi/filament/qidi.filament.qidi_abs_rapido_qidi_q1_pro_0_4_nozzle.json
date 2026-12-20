@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.qidi_abs_rapido_qidi_q1_pro_0_4_nozzle",
+  "type": "filament",
+  "name": "QIDI ABS Rapido @Qidi Q1 Pro 0.4 nozzle",
+  "inherits": "qidi.filament.fdm_filament_abs",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.q1pro')",
+  "settings": {
+    "activate_air_filtration": false,
+    "activate_chamber_temp_control": false,
+    "chamber_temperature": 55,
+    "during_print_exhaust_fan_speed": 0,
+    "fan_cooling_layer_time": 60,
+    "fan_min_speed": 20,
+    "filament_density": 1.05,
+    "filament_flow_ratio": 0.95,
+    "filament_max_volumetric_speed": 24.5,
+    "nozzle_temperature": 260,
+    "pressure_advance": 0.035
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: QIDI ABS Rapido @Qidi Q1 Pro 0.4 nozzle"
+}

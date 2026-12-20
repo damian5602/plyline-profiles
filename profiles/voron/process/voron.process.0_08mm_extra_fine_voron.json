@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "voron.process.0_08mm_extra_fine_voron",
+  "type": "process",
+  "name": "0.08mm Extra Fine",
+  "inherits": "voron.process.fdm_process_voron_common",
+  "origin": "system",
+  "compatible": "(has_tag('model:voron.0_1') || has_tag('model:voron.2_4_250') || has_tag('model:voron.2_4_300') || has_tag('model:voron.2_4_350') || has_tag('model:voron.switchwire250') || has_tag('model:voron.trident250') || has_tag('model:voron.trident300') || has_tag('model:voron.trident350')) && has_tag('nozzle:0.4')",
+  "settings": {
+    "bottom_shell_layers": 7,
+    "layer_height": 0.08,
+    "top_shell_layers": 9
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Voron 2.4.0.3: 0.08mm Extra Fine @Voron"
+}

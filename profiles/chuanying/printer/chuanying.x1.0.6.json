@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "chuanying.x1.0.6",
+  "type": "printer",
+  "name": "Chuanying X1 0.6 Nozzle",
+  "inherits": "chuanying.printer.x1_common",
+  "origin": "system",
+  "tags": [
+    "vendor:chuanying",
+    "model:chuanying.x1",
+    "nozzle:0.6"
+  ],
+  "printer_model": "chuanying.model.x1",
+  "settings": {
+    "max_layer_height": 0.4,
+    "min_layer_height": 0.15,
+    "nozzle_diameter": 0.6,
+    "nozzle_type": "hardened_steel",
+    "retraction_length": 1.2
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Chuanying 2.4.0.6: Chuanying X1 0.6 Nozzle"
+}

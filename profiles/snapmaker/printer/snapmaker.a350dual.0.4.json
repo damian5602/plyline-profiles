@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "snapmaker.a350dual.0.4",
+  "type": "printer",
+  "name": "Snapmaker A350 Dual (0.4 nozzle)",
+  "inherits": "snapmaker.printer.a350dual_common",
+  "origin": "system",
+  "tags": [
+    "vendor:snapmaker",
+    "model:snapmaker.a350dual",
+    "nozzle:0.4"
+  ],
+  "printer_model": "snapmaker.model.a350dual",
+  "settings": {
+    "max_layer_height": 0.28,
+    "min_layer_height": 0.08,
+    "nozzle_diameter": 0.4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker A350 Dual (0.4 nozzle)"
+}

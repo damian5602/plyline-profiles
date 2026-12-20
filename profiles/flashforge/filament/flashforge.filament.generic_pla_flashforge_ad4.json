@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "flashforge.filament.generic_pla_flashforge_ad4",
+  "type": "filament",
+  "name": "Generic PLA @Flashforge AD4",
+  "inherits": "flashforge.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "has_tag('printer:flashforge.adventurer4series.0.3') || has_tag('printer:flashforge.adventurer4series.0.4') || has_tag('printer:flashforge.adventurer4series.0.6')",
+  "settings": {
+    "additional_cooling_fan_speed": 100,
+    "bed_temperature": 60,
+    "bed_temperature_initial_layer": 60,
+    "disable_fan_first_layers": 2,
+    "fan_max_speed": 60,
+    "fan_min_speed": 30,
+    "filament_diameter": 1.75,
+    "filament_end_gcode": "; filament end gcode\n",
+    "filament_flow_ratio": 1.07,
+    "filament_max_volumetric_speed": 20,
+    "filament_start_gcode": "; filament start gcode\n;right_extruder_material: PLA\n",
+    "filament_vendor": "Generic",
+    "nozzle_temperature": 210,
+    "nozzle_temperature_initial_layer": 210,
+    "nozzle_temperature_range_high": 230,
+    "nozzle_temperature_range_low": 190,
+    "pressure_advance": 0.8,
+    "slow_down_layer_time": 10,
+    "slow_down_min_speed": 20,
+    "support_material_interface_fan_speed": 100
+  },
+  "overrides": {
+    "retract_on_layer_change": false,
+    "retraction_length": 5,
+    "wipe": false
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: Generic PLA @Flashforge AD4"
+}

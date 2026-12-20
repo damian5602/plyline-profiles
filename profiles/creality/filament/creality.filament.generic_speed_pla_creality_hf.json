@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "creality.filament.generic_speed_pla_creality_hf",
+  "type": "filament",
+  "name": "Generic Speed PLA",
+  "inherits": "creality.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "has_tag('model:creality.cr_10se') || has_tag('model:creality.k1') || has_tag('model:creality.k1max')",
+  "settings": {
+    "filament_flow_ratio": 0.98,
+    "filament_max_volumetric_speed": 23,
+    "slow_down_layer_time": 5,
+    "slow_down_min_speed": 20
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: Generic Speed PLA @Creality HF"
+}

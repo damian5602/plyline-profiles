@@ -1,0 +1,6 @@
+{
+  "vendor": "seckit",
+  "version": "2.2.0",
+  "name": "SecKit",
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"SecKit\" 2.4.0.4 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 2 printers (2 models), 10 filaments, 7 processes."
+}

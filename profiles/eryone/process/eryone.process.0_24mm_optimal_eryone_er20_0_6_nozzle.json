@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "eryone.process.0_24mm_optimal_eryone_er20_0_6_nozzle",
+  "type": "process",
+  "name": "0.24mm Optimal",
+  "inherits": "eryone.process.fdm_process_er20_0_24_nozzle_0_6",
+  "origin": "system",
+  "compatible": "has_tag('model:eryone.er20') && has_tag('nozzle:0.6')",
+  "settings": {
+    "infill_combination_max_layer_height": 0.6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Eryone 2.4.0.7: 0.24mm Optimal @Eryone ER20 0.6 nozzle"
+}

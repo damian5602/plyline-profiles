@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "infimech.filament.infimech_pa_cf_hsn",
+  "type": "filament",
+  "name": "InfiMech PA-CF",
+  "inherits": "infimech.filament.fdm_filament_pa_hsn",
+  "origin": "system",
+  "compatible": "has_tag('model:infimech.txhardenedsteelnozzle')",
+  "settings": {
+    "filament_flow_ratio": 0.96,
+    "filament_type": "PA-CF"
+  },
+  "overrides": {
+    "retract_before_wipe": 0,
+    "retraction_length": 0.8,
+    "wipe_distance": 2
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile InfiMech 2.4.0.7: InfiMech PA-CF @HSN"
+}

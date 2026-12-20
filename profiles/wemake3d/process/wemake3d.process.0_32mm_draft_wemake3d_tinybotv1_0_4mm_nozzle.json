@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "wemake3d.process.0_32mm_draft_wemake3d_tinybotv1_0_4mm_nozzle",
+  "type": "process",
+  "name": "0.32mm Draft",
+  "inherits": "wemake3d.process.fdm_process_tinybotv1_common",
+  "origin": "system",
+  "compatible": "has_tag('model:wemake3d.tinybotv1') && has_tag('nozzle:0.4')",
+  "settings": {
+    "infill_line_width": 0.5,
+    "initial_layer_height": 0.32,
+    "initial_layer_line_width": 0.5,
+    "inner_wall_line_width": 0.5,
+    "internal_solid_infill_line_width": 0.5,
+    "layer_height": 0.32,
+    "line_width": 0.42,
+    "outer_wall_line_width": 0.42,
+    "support_line_width": 0.5,
+    "thick_bridges": true,
+    "top_surface_line_width": 0.42,
+    "wall_sequence": "inner_outer_inner"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile WEMAKE3D 2.4.0.3: 0.32mm Draft @WEMAKE3D TinyBotV1 0.4mm nozzle"
+}

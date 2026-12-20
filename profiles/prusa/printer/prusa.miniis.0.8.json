@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "prusa.miniis.0.8",
+  "type": "printer",
+  "name": "Prusa MINIIS 0.8 nozzle",
+  "inherits": "prusa.printer.miniis_common",
+  "origin": "system",
+  "tags": [
+    "vendor:prusa",
+    "model:prusa.miniis",
+    "nozzle:0.8"
+  ],
+  "printer_model": "prusa.model.miniis",
+  "settings": {
+    "deretraction_speed": 20,
+    "max_layer_height": 0.55,
+    "min_layer_height": 0.2,
+    "nozzle_diameter": 0.8,
+    "retract_before_travel": 1.5,
+    "retraction_length": 2.8,
+    "retraction_speed": 45
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Prusa MINIIS 0.8 nozzle"
+}

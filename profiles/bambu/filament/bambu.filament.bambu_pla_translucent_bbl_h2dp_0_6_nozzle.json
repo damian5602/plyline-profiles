@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_pla_translucent_bbl_h2dp_0_6_nozzle",
+  "type": "filament",
+  "name": "Bambu PLA Translucent @BBL H2DP 0.6 nozzle",
+  "inherits": "bambu.filament.bambu_pla_translucent_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.h2dpro') && has_tag('nozzle:0.6')",
+  "settings": {
+    "eng_plate_temp": 55,
+    "eng_plate_temp_initial_layer": 55,
+    "filament_adaptive_volumetric_speed": false,
+    "filament_change_length": 4,
+    "filament_cooling_before_tower": 10,
+    "filament_end_gcode": "; filament end gcode \n",
+    "filament_flush_temp": 0,
+    "filament_flush_volumetric_speed": 0,
+    "filament_max_volumetric_speed": 12,
+    "filament_pre_cooling_temperature": 0,
+    "filament_prime_volume": 30,
+    "filament_ramming_travel_time": 0,
+    "filament_ramming_volumetric_speed": -1,
+    "filament_start_gcode": "; filament start gcode\nM145 P0 ; set airduct mode to cooling mode\nM142 P1 R35 S40 U0.3 V0.5 ; set chamber autocooling",
+    "long_retractions_when_ec": true,
+    "nozzle_temperature": 220,
+    "nozzle_temperature_initial_layer": 220,
+    "nozzle_temperature_range_low": 200,
+    "retraction_distances_when_ec": 10,
+    "slow_down_min_speed": 20,
+    "supertack_plate_temp": 40,
+    "supertack_plate_temp_initial_layer": 40,
+    "volumetric_speed_coefficients": "0 0 0 0 0 0"
+  },
+  "overrides": {
+    "long_retractions_when_cut": true,
+    "retract_on_layer_change": true,
+    "retraction_length": 0.4,
+    "wipe": true,
+    "wipe_distance": 1,
+    "z_hop_types": "spiral"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu PLA Translucent @BBL H2DP 0.6 nozzle"
+}

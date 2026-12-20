@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "rolohaundesign.model.rookmk1ldo",
+  "type": "printer_model",
+  "name": "Rook MK1 LDO",
+  "origin": "system",
+  "metadata": {
+    "vendor": "RolohaunDesign",
+    "model": "Rook MK1 LDO",
+    "nozzles": [
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/rookmk1ldo.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile RolohaunDesign 2.4.0.3: Rook MK1 LDO"
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "volumic.model.exo42performance",
+  "type": "printer_model",
+  "name": "EXO42 Performance",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Volumic",
+    "model": "EXO42 Performance",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/exo42performance.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Volumic 2.4.0.5: EXO42 Performance"
+}

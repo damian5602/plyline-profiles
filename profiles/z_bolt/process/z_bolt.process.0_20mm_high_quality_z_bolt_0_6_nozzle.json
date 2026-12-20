@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "z_bolt.process.0_20mm_high_quality_z_bolt_0_6_nozzle",
+  "type": "process",
+  "name": "0.20mm High Quality",
+  "inherits": "z_bolt.process.fdm_process_zbolt_0_20_nozzle_0_6",
+  "origin": "system",
+  "compatible": "(has_tag('model:z_bolt.s1000') || has_tag('model:z_bolt.s1000dual') || has_tag('model:z_bolt.s300') || has_tag('model:z_bolt.s300dual') || has_tag('model:z_bolt.s400') || has_tag('model:z_bolt.s400dual') || has_tag('model:z_bolt.s600') || has_tag('model:z_bolt.s600dual') || has_tag('model:z_bolt.s800dual')) && has_tag('nozzle:0.6')",
+  "settings": {
+    "default_acceleration": 5000,
+    "elephant_foot_compensation": 0.15,
+    "inner_wall_speed": 100,
+    "outer_wall_acceleration": 2500,
+    "outer_wall_speed": 40,
+    "solid_infill_speed": 100,
+    "top_surface_speed": 100
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Z-Bolt 2.4.0.4: 0.20mm High Quality @Z-Bolt 0.6 nozzle"
+}

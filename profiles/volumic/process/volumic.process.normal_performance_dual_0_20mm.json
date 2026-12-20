@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "volumic.process.normal_performance_dual_0_20mm",
+  "type": "process",
+  "name": "Normal performance DUAL - 0.20mm",
+  "inherits": "volumic.process.fdm_process_volumic_common",
+  "origin": "system",
+  "compatible": "has_tag('printer:volumic.exo42idre.0.4') || has_tag('printer:volumic.exo65idre.0.4') || has_tag('printer:volumic.sh65idre.0.4')",
+  "settings": {
+    "gap_fill_speed": 220,
+    "initial_layer_height": 0.2,
+    "initial_layer_infill_speed": 130,
+    "initial_layer_speed": 130,
+    "initial_layer_travel_speed": 600,
+    "inner_wall_speed": 180,
+    "outer_wall_speed": 130,
+    "prime_tower_brim_width": 4,
+    "prime_tower_width": 20,
+    "prime_volume": 20,
+    "skirt_speed": 130,
+    "solid_infill_speed": 220,
+    "sparse_infill_speed": 220,
+    "support_interface_speed": 220,
+    "support_speed": 220,
+    "top_surface_speed": 120,
+    "travel_speed": 600,
+    "wipe_tower_max_purge_speed": 200
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Volumic 2.4.0.5: Normal performance DUAL - 0.20mm"
+}

@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_support_for_pa_pet_bbl_a1",
+  "type": "filament",
+  "name": "Bambu Support For PA/PET",
+  "inherits": "bambu.filament.bambu_support_for_pa_pet_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.a1')",
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu Support For PA/PET @BBL A1"
+}

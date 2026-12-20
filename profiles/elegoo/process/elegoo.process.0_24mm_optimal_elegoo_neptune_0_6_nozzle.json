@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "elegoo.process.0_24mm_optimal_elegoo_neptune_0_6_nozzle",
+  "type": "process",
+  "name": "0.24mm Optimal",
+  "inherits": "elegoo.process.fdm_process_elegoo_06030",
+  "origin": "system",
+  "compatible": "(has_tag('model:elegoo.neptune') || has_tag('model:elegoo.neptune2') || has_tag('model:elegoo.neptune2d') || has_tag('model:elegoo.neptune2s') || has_tag('model:elegoo.neptune3') || has_tag('model:elegoo.neptunex')) && has_tag('nozzle:0.6')",
+  "settings": {
+    "default_acceleration": 1000,
+    "filename_format": "{nozzle_diameter[0]}{input_filename_base}_{filament_name}_{layer_height}_{print_time}.gcode",
+    "gap_fill_speed": 30,
+    "initial_layer_infill_speed": 50,
+    "initial_layer_speed": 30,
+    "inner_wall_speed": 60,
+    "layer_height": 0.24,
+    "only_one_wall_top": false,
+    "outer_wall_acceleration": 500,
+    "outer_wall_speed": 30,
+    "overhang_2_4_speed": 20,
+    "overhang_3_4_speed": 10,
+    "skirt_speed": 30,
+    "solid_infill_speed": 60,
+    "sparse_infill_speed": 60,
+    "support_interface_speed": 30,
+    "support_speed": 60,
+    "top_surface_acceleration": 1000,
+    "top_surface_speed": 30,
+    "travel_speed": 200
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: 0.24mm Optimal @Elegoo Neptune 0.6 nozzle"
+}

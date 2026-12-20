@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "wondermaker.zrultra.0.4",
+  "type": "printer",
+  "name": "WonderMaker ZR Ultra 0.4 nozzle",
+  "inherits": "wondermaker.printer.zrultra_common",
+  "origin": "system",
+  "tags": [
+    "vendor:wondermaker",
+    "model:wondermaker.zrultra",
+    "nozzle:0.4"
+  ],
+  "printer_model": "wondermaker.model.zrultra",
+  "source": "OrcaSlicer 2.5.0 vendor profile WonderMaker 2.4.0.5: WonderMaker ZR Ultra 0.4 nozzle"
+}

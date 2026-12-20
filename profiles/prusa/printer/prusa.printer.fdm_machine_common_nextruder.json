@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "prusa.printer.fdm_machine_common_nextruder",
+  "type": "printer",
+  "name": "fdm_machine_common_nextruder",
+  "inherits": "prusa.printer.fdm_machine_common",
+  "instantiable": false,
+  "origin": "system",
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: fdm_machine_common_nextruder"
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "generic.process.0.20.0.4",
+  "type": "process",
+  "name": "0.20mm Standard @0.4",
+  "inherits": "fdm.process.common",
+  "origin": "system",
+  "compatible": "nozzle_diameter[0] == 0.4",
+  "settings": {
+    "layer_height": 0.2,
+    "initial_layer_height": 0.2,
+    "top_shell_layers": 5,
+    "bottom_shell_layers": 3
+  },
+  "source": "Wartości orientacyjne (faza 0), do zastąpienia importem z profili producenta w fazie 2"
+}

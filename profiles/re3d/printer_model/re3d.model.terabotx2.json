@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "re3d.model.terabotx2",
+  "type": "printer_model",
+  "name": "re3D TerabotX 2",
+  "origin": "system",
+  "metadata": {
+    "vendor": "re3D",
+    "model": "re3D TerabotX 2",
+    "nozzles": [
+      0.8,
+      1.75
+    ],
+    "cover": "cover/terabotx2.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile re3D 3.0.0.13: re3D TerabotX 2"
+}

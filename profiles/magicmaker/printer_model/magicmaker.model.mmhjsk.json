@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "magicmaker.model.mmhjsk",
+  "type": "printer_model",
+  "name": "MM hj SK",
+  "origin": "system",
+  "metadata": {
+    "vendor": "MagicMaker",
+    "model": "MM hj SK",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/mmhjsk.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile MagicMaker 2.4.0.6: MM hj SK"
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "felix_printers.filament.formfutura_appolox_asa_hardened_steel_0_25mm",
+  "type": "filament",
+  "name": "FORMFUTURA AppoloX ASA Hardened Steel",
+  "inherits": "felix_printers.filament.fdm_filament_asa",
+  "origin": "system",
+  "compatible": "(has_tag('model:felix_printers.pro3') || has_tag('model:felix_printers.prol3_0') || has_tag('model:felix_printers.proxl3_0') || has_tag('model:felix_printers.tec4')) && (has_tag('nozzle:0.25') || has_tag('nozzle:0.35') || has_tag('nozzle:0.5'))",
+  "settings": {
+    "chamber_temperature": 28,
+    "cool_plate_temp": 90,
+    "cool_plate_temp_initial_layer": 90,
+    "fan_max_speed": 40,
+    "fan_min_speed": 40,
+    "filament_density": 1.07,
+    "filament_flow_ratio": 0.96,
+    "filament_max_volumetric_speed": 12,
+    "filament_vendor": "FORMFUTURA",
+    "idle_temperature": 140,
+    "nozzle_temperature": 245,
+    "nozzle_temperature_initial_layer": 245
+  },
+  "overrides": {
+    "retract_restart_extra": 0,
+    "retraction_speed": 50
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FELIX Printers 1.0.0.0: FORMFUTURA AppoloX ASA Hardened Steel @ 0.25mm"
+}

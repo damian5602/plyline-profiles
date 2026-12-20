@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "cubicon.filament.cubicon_plai21_base",
+  "type": "filament",
+  "name": "Cubicon PLAi21 @base",
+  "inherits": "cubicon.filament.cubicon_pla_base",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "temperature_vitrification": 45
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Cubicon 2.4.0.8: Cubicon PLAi21 @base"
+}

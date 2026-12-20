@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.polylite_pla_base",
+  "type": "filament",
+  "name": "PolyLite PLA @base",
+  "inherits": "bambu.filament.fdm_filament_pla",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_cost": 90,
+    "filament_flow_ratio": 0.95,
+    "filament_max_volumetric_speed": 15,
+    "filament_vendor": "Polymaker"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: PolyLite PLA @base"
+}

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "flashforge.filament.sunlu_petg_ff_ad5m",
+  "type": "filament",
+  "name": "SUNLU PETG",
+  "inherits": "flashforge.filament.sunlu_petg_base",
+  "origin": "system",
+  "compatible": "has_tag('model:flashforge.creator5') || has_tag('model:flashforge.creator5pro') || (has_tag('model:flashforge.ad5x') || has_tag('model:flashforge.adventurer5m') || has_tag('model:flashforge.adventurer5mpro') || has_tag('model:flashforge.adventurera5')) && has_tag('nozzle:0.4') || has_tag('printer:flashforge.guider4.0.4') || has_tag('printer:flashforge.guider4pro.0.4')",
+  "settings": {
+    "filament_max_volumetric_speed": 24
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: SUNLU PETG @FF AD5M"
+}

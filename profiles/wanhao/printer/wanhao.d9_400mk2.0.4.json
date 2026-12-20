@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wanhao.d9_400mk2.0.4",
+  "type": "printer",
+  "name": "Wanhao D9-400 MK2 0.4 nozzle",
+  "inherits": "wanhao.printer.fdm_wanhao_d9_common",
+  "origin": "system",
+  "tags": [
+    "vendor:wanhao",
+    "model:wanhao.d9_400mk2",
+    "nozzle:0.4"
+  ],
+  "printer_model": "wanhao.model.d9_400mk2",
+  "settings": {
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 400,
+    "bed_size_y": 400,
+    "max_print_height": 400,
+    "printer_model": "Wanhao D9-400 MK2"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Wanhao 2.4.0.4: Wanhao D9-400 MK2 0.4 nozzle"
+}

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "anycubic.filament.fdm_filament_pla",
+  "type": "filament",
+  "name": "fdm_filament_pla",
+  "inherits": "anycubic.filament.fdm_filament_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_type": "PLA"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Anycubic 2.4.0.10: fdm_filament_pla"
+}

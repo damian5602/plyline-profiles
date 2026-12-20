@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "flyingbear.model.reborn3",
+  "type": "printer_model",
+  "name": "FlyingBear Reborn3",
+  "origin": "system",
+  "metadata": {
+    "vendor": "FlyingBear",
+    "model": "FlyingBear Reborn3",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/reborn3.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FlyingBear 2.4.0.6: FlyingBear Reborn3"
+}

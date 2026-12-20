@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "prusa.model.coreonemmu3",
+  "type": "printer_model",
+  "name": "Prusa CORE One MMU3",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Prusa Research",
+    "model": "Prusa CORE One MMU3",
+    "nozzles": [
+      0.25,
+      0.3,
+      0.4,
+      0.6
+    ],
+    "cover": "cover/coreonemmu3.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Prusa CORE One MMU3"
+}

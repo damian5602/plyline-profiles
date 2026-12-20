@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "volumic.exo65performance.0.8",
+  "type": "printer",
+  "name": "EXO65 Performance (0.8 nozzle)",
+  "inherits": "volumic.printer.exo65performance_common",
+  "origin": "system",
+  "tags": [
+    "vendor:volumic",
+    "model:volumic.exo65performance",
+    "nozzle:0.8"
+  ],
+  "printer_model": "volumic.model.exo65performance",
+  "settings": {
+    "max_layer_height": 0.7,
+    "nozzle_diameter": 0.8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Volumic 2.4.0.5: EXO65 Performance (0.8 nozzle)"
+}

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.generic_pla_plus_qidi_x_plus_5_0_4_nozzle",
+  "type": "filament",
+  "name": "Generic PLA+ @Qidi X-Plus 5 0.4 nozzle",
+  "inherits": "qidi.filament.generic_pla_plus_x_plus_5_series",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.x_plus5')",
+  "settings": {
+    "pressure_advance": 0.034
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: Generic PLA+ @Qidi X-Plus 5 0.4 nozzle"
+}

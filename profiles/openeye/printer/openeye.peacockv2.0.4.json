@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "openeye.peacockv2.0.4",
+  "type": "printer",
+  "name": "OpenEYE Peacock V2 0.4 nozzle",
+  "inherits": "openeye.printer.peacockv2_common",
+  "origin": "system",
+  "tags": [
+    "vendor:openeye",
+    "model:openeye.peacockv2",
+    "nozzle:0.4"
+  ],
+  "printer_model": "openeye.model.peacockv2",
+  "source": "OrcaSlicer 2.5.0 vendor profile OpenEYE 2.4.0.4: OpenEYE Peacock V2 0.4 nozzle"
+}

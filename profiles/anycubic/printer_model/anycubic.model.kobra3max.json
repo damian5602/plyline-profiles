@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "anycubic.model.kobra3max",
+  "type": "printer_model",
+  "name": "Anycubic Kobra 3 Max",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Anycubic",
+    "model": "Anycubic Kobra 3 Max",
+    "nozzles": [
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/kobra3max.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Anycubic 2.4.0.10: Anycubic Kobra 3 Max"
+}

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "prusa.process.0_15mm_speed_core_one_l_0_4",
+  "type": "process",
+  "name": "0.15mm SPEED",
+  "inherits": "prusa.process.process_common_mk4s",
+  "origin": "system",
+  "compatible": "has_tag('model:prusa.coreonel') && has_tag('nozzle:0.4')",
+  "settings": {
+    "bridge_speed": 45,
+    "default_acceleration": 3000,
+    "initial_layer_infill_speed": 100,
+    "initial_layer_speed": 45,
+    "inner_wall_acceleration": 6000,
+    "internal_solid_infill_acceleration": 6000,
+    "layer_height": 0.15,
+    "outer_wall_acceleration": 3000,
+    "overhang_2_4_speed": 50,
+    "sparse_infill_acceleration": 7000,
+    "support_interface_layers": 3,
+    "support_interface_speed": 50,
+    "support_top_z_distance": 0.17,
+    "top_shell_layers": 6,
+    "top_surface_acceleration": 2000,
+    "travel_acceleration": 6000,
+    "travel_speed": 500
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: 0.15mm SPEED @CORE One L 0.4"
+}

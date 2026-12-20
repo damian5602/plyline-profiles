@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "voxelab.model.aquilax2",
+  "type": "printer_model",
+  "name": "Voxelab Aquila X2",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Voxelab",
+    "model": "Voxelab Aquila X2",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/aquilax2.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Voxelab 2.4.0.2: Voxelab Aquila X2"
+}

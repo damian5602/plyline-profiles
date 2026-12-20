@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "anker.filament.generic_pa_cf_anker_base",
+  "type": "filament",
+  "name": "Generic PA-CF @Anker base",
+  "inherits": "anker.filament.fdm_filament_pa",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_cost": 55,
+    "filament_max_volumetric_speed": 6,
+    "filament_type": "PA-CF"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Anker 2.4.0.7: Generic PA-CF @Anker base"
+}

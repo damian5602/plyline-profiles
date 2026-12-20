@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "ratrig.v_minion.0.4",
+  "type": "printer",
+  "name": "RatRig V-Minion 0.4 nozzle",
+  "inherits": "ratrig.printer.fdm_klipper_common",
+  "origin": "system",
+  "tags": [
+    "vendor:ratrig",
+    "model:ratrig.v_minion",
+    "nozzle:0.4"
+  ],
+  "printer_model": "ratrig.model.v_minion",
+  "settings": {
+    "bed_size_x": 180,
+    "bed_size_y": 180,
+    "max_print_height": 180,
+    "printer_model": "RatRig V-Minion"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Ratrig 2.4.0.7: RatRig V-Minion 0.4 nozzle"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "blocks.rf50.0.6",
+  "type": "printer",
+  "name": "BLOCKS RF50 0.6 nozzle",
+  "inherits": "blocks.printer.rf50_common",
+  "origin": "system",
+  "tags": [
+    "vendor:blocks",
+    "model:blocks.rf50",
+    "nozzle:0.6"
+  ],
+  "printer_model": "blocks.model.rf50",
+  "settings": {
+    "max_layer_height": 0.4,
+    "min_layer_height": 0.1,
+    "nozzle_diameter": 0.6,
+    "start_gcode": "PRINT_START EXTRUDER={nozzle_temperature_initial_layer} BED={bed_temperature_initial_layer}\nSET_PRESSURE_ADVANCE ADVANCE=0.046\n"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Blocks 2.4.0.15: BLOCKS RF50 0.6 nozzle"
+}

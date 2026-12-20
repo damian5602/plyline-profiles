@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "folgertech.model.ft_6",
+  "type": "printer_model",
+  "name": "Folgertech FT-6",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Folgertech",
+    "model": "Folgertech FT-6",
+    "nozzles": [
+      0.4,
+      0.6
+    ],
+    "cover": "cover/ft_6.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Folgertech 2.4.0.3: Folgertech FT-6"
+}

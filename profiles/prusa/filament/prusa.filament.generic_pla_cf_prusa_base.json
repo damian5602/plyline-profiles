@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "prusa.filament.generic_pla_cf_prusa_base",
+  "type": "filament",
+  "name": "Generic PLA-CF @Prusa base",
+  "inherits": "prusa.filament.fdm_filament_pla",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_type": "PLA-CF"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Generic PLA-CF @Prusa base"
+}

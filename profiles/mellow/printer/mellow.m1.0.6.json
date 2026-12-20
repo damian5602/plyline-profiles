@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "mellow.m1.0.6",
+  "type": "printer",
+  "name": "M1 0.6 nozzle",
+  "inherits": "mellow.printer.m1_common",
+  "origin": "system",
+  "tags": [
+    "vendor:mellow",
+    "model:mellow.m1",
+    "nozzle:0.6"
+  ],
+  "printer_model": "mellow.model.m1",
+  "settings": {
+    "max_layer_height": 0.4,
+    "min_layer_height": 0.12,
+    "nozzle_diameter": 0.6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Mellow 2.4.0.2: M1 0.6 nozzle"
+}

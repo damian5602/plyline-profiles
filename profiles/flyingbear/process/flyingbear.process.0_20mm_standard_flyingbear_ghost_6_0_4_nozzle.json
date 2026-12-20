@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "flyingbear.process.0_20mm_standard_flyingbear_ghost_6_0_4_nozzle",
+  "type": "process",
+  "name": "0.20mm Standard",
+  "inherits": "flyingbear.process.fdm_process_ghost_6",
+  "origin": "system",
+  "compatible": "has_tag('model:flyingbear.ghost6')",
+  "source": "OrcaSlicer 2.5.0 vendor profile FlyingBear 2.4.0.6: 0.20mm Standard @FlyingBear Ghost 6 0.4 nozzle"
+}

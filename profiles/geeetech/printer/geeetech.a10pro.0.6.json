@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "geeetech.a10pro.0.6",
+  "type": "printer",
+  "name": "Geeetech A10 Pro 0.6 nozzle",
+  "inherits": "geeetech.printer.a10pro_common",
+  "origin": "system",
+  "tags": [
+    "vendor:geeetech",
+    "model:geeetech.a10pro",
+    "nozzle:0.6"
+  ],
+  "printer_model": "geeetech.model.a10pro",
+  "settings": {
+    "max_layer_height": 0.42,
+    "min_layer_height": 0.12,
+    "nozzle_diameter": 0.6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Geeetech 2.4.0.2: Geeetech A10 Pro 0.6 nozzle"
+}

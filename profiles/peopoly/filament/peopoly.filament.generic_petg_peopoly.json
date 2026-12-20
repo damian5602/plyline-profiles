@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "peopoly.filament.generic_petg_peopoly",
+  "type": "filament",
+  "name": "Generic PETG @Peopoly",
+  "inherits": "peopoly.filament.fdm_filament_petg",
+  "origin": "system",
+  "compatible": "has_tag('vendor:peopoly')",
+  "settings": {
+    "fan_max_speed": 40,
+    "filament_flow_ratio": 0.92,
+    "filament_max_volumetric_speed": 20,
+    "nozzle_temperature": 235,
+    "nozzle_temperature_initial_layer": 245,
+    "slow_down_layer_time": 8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Peopoly 2.4.0.4: Generic PETG @Peopoly"
+}

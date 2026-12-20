@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.generic_petg_bbl_a1",
+  "type": "filament",
+  "name": "Generic PETG @BBL A1",
+  "inherits": "bambu.filament.generic_petg_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.a1')",
+  "settings": {
+    "bed_temperature": 80,
+    "bed_temperature_initial_layer": 80,
+    "filament_max_volumetric_speed": 8,
+    "textured_plate_temp": 80,
+    "textured_plate_temp_initial_layer": 80
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Generic PETG @BBL A1"
+}

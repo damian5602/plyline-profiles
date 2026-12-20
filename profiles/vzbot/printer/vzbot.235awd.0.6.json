@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "vzbot.235awd.0.6",
+  "type": "printer",
+  "name": "Vzbot 235 AWD 0.6 nozzle",
+  "inherits": "vzbot.printer.235awd_common",
+  "origin": "system",
+  "tags": [
+    "vendor:vzbot",
+    "model:vzbot.235awd",
+    "nozzle:0.6"
+  ],
+  "printer_model": "vzbot.model.235awd",
+  "settings": {
+    "nozzle_diameter": 0.6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Vzbot 2.4.0.4: Vzbot 235 AWD 0.6 nozzle"
+}

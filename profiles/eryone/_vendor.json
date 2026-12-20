@@ -1,0 +1,6 @@
+{
+  "vendor": "eryone",
+  "version": "2.2.0",
+  "name": "Eryone",
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"Eryone\" 2.4.0.7 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 12 printers (3 models), 43 filaments, 53 processes."
+}

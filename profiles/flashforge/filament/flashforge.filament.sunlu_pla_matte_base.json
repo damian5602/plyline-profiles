@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "flashforge.filament.sunlu_pla_matte_base",
+  "type": "filament",
+  "name": "SUNLU PLA Matte @base",
+  "inherits": "flashforge.filament.fdm_filament_pla",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_cost": 25.99,
+    "filament_density": 1.3,
+    "filament_flow_ratio": 0.98,
+    "filament_max_volumetric_speed": 12,
+    "filament_vendor": "SUNLU",
+    "nozzle_temperature_range_high": 245,
+    "nozzle_temperature_range_low": 205,
+    "temperature_vitrification": 54
+  },
+  "overrides": {
+    "long_retractions_when_cut": true,
+    "retraction_distances_when_cut": 18
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: SUNLU PLA Matte @base"
+}

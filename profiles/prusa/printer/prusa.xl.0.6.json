@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "prusa.xl.0.6",
+  "type": "printer",
+  "name": "Prusa XL 0.6 nozzle",
+  "inherits": "prusa.printer.fdm_machine_common_xl",
+  "origin": "system",
+  "tags": [
+    "vendor:prusa",
+    "model:prusa.xl",
+    "nozzle:0.6"
+  ],
+  "printer_model": "prusa.model.xl",
+  "settings": {
+    "max_layer_height": 0.4,
+    "min_layer_height": 0.15,
+    "nozzle_diameter": 0.6,
+    "retraction_length": 0.7
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Prusa XL 0.6 nozzle"
+}

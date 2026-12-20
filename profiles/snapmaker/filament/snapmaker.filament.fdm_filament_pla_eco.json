@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.fdm_filament_pla_eco",
+  "type": "filament",
+  "name": "fdm_filament_pla_eco",
+  "inherits": "snapmaker.filament.fdm_filament_pla",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "nozzle_temperature": 200,
+    "nozzle_temperature_initial_layer": 205
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: fdm_filament_pla_eco"
+}

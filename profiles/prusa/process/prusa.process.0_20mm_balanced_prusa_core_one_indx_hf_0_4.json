@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "prusa.process.0_20mm_balanced_prusa_core_one_indx_hf_0_4",
+  "type": "process",
+  "name": "0.20mm Balanced",
+  "inherits": "prusa.process.fdm_process_coreone_indx",
+  "origin": "system",
+  "compatible": "has_tag('model:prusa.coreoneindx4t') || has_tag('model:prusa.coreoneindx8t')",
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: 0.20mm Balanced @Prusa CORE One INDX HF 0.4"
+}

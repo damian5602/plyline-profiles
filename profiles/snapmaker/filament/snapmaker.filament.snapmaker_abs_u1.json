@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_abs_u1",
+  "type": "filament",
+  "name": "Snapmaker ABS",
+  "inherits": "snapmaker.filament.snapmaker_abs_u1_base",
+  "origin": "system",
+  "compatible": "has_tag('printer:snapmaker.u1.0.4')",
+  "settings": {
+    "additional_cooling_fan_speed": 0,
+    "fan_min_speed": 15,
+    "filament_minimal_purge_on_wipe_tower": 0,
+    "filament_multitool_ramming": false,
+    "filament_multitool_ramming_flow": 10,
+    "filament_multitool_ramming_volume": 0,
+    "nozzle_temperature": 260
+  },
+  "overrides": {
+    "retract_length_toolchange": 5,
+    "retraction_length": 0.6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker ABS @U1"
+}

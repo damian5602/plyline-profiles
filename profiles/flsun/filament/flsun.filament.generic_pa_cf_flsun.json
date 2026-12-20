@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "flsun.filament.generic_pa_cf_flsun",
+  "type": "filament",
+  "name": "Generic PA-CF",
+  "inherits": "flsun.filament.fdm_filament_pa",
+  "origin": "system",
+  "compatible": "has_tag('model:flsun.q5') || has_tag('model:flsun.qq_spro') || has_tag('model:flsun.superracersr') || has_tag('model:flsun.v400')",
+  "settings": {
+    "filament_type": "PA-CF",
+    "nozzle_temperature": 280,
+    "nozzle_temperature_initial_layer": 280
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FLSun 2.4.0.5: Generic PA-CF @FLSun"
+}

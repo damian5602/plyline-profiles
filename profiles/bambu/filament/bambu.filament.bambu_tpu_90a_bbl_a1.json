@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_tpu_90a_bbl_a1",
+  "type": "filament",
+  "name": "Bambu TPU 90A",
+  "inherits": "bambu.filament.bambu_tpu_90a_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.a1')",
+  "settings": {
+    "bed_temperature": 45,
+    "bed_temperature_initial_layer": 45,
+    "filament_density": 1.22,
+    "nozzle_temperature_range_high": 250,
+    "textured_plate_temp": 45,
+    "textured_plate_temp_initial_layer": 45
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu TPU 90A @BBL A1"
+}

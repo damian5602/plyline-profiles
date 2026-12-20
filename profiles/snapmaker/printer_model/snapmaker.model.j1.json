@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "snapmaker.model.j1",
+  "type": "printer_model",
+  "name": "Snapmaker J1",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Snapmaker",
+    "model": "Snapmaker J1",
+    "nozzles": [
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/j1.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker J1"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_pla_aero_bbl_a1",
+  "type": "filament",
+  "name": "Bambu PLA Aero",
+  "inherits": "bambu.filament.bambu_pla_aero_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.a1')",
+  "settings": {
+    "additional_cooling_fan_speed": 0,
+    "bed_temperature": 65,
+    "bed_temperature_initial_layer": 65,
+    "fan_cooling_layer_time": 80,
+    "fan_max_speed": 80,
+    "fan_min_speed": 60,
+    "slow_down_layer_time": 8,
+    "textured_plate_temp": 65,
+    "textured_plate_temp_initial_layer": 65
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu PLA Aero @BBL A1"
+}

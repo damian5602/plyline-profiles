@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.qidi_pla_rapido_silk",
+  "type": "filament",
+  "name": "QIDI PLA Rapido Silk",
+  "inherits": "qidi.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.x_cfpro') || has_tag('model:qidi.x_max') || has_tag('model:qidi.x_max3') || has_tag('model:qidi.x_plus') || has_tag('model:qidi.x_plus3') || has_tag('model:qidi.x_smart3')",
+  "settings": {
+    "bed_temperature": 55,
+    "bed_temperature_initial_layer": 55,
+    "eng_plate_temp": 55,
+    "eng_plate_temp_initial_layer": 55,
+    "filament_flow_ratio": 0.98,
+    "filament_max_volumetric_speed": 7.5,
+    "nozzle_temperature": 220,
+    "nozzle_temperature_initial_layer": 220,
+    "pressure_advance": 0.031,
+    "slow_down_layer_time": 8,
+    "textured_plate_temp": 55,
+    "textured_plate_temp_initial_layer": 55
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: QIDI PLA Rapido Silk"
+}

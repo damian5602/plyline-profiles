@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "generic.filament.abs",
+  "type": "filament",
+  "name": "Generic ABS",
+  "inherits": "fdm.filament.common",
+  "origin": "system",
+  "settings": {
+    "filament_type": "ABS",
+    "filament_density": 1.04,
+    "nozzle_temperature": 255,
+    "bed_temperature": 100,
+    "fan_min_speed": 0,
+    "fan_max_speed": 30,
+    "filament_max_volumetric_speed": 12
+  },
+  "source": "Wartości orientacyjne (faza 0), do zastąpienia importem z profili producenta w fazie 2"
+}

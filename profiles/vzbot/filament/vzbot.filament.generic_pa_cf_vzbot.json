@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "vzbot.filament.generic_pa_cf_vzbot",
+  "type": "filament",
+  "name": "Generic PA-CF",
+  "inherits": "vzbot.filament.fdm_filament_pa",
+  "origin": "system",
+  "compatible": "has_tag('vendor:vzbot')",
+  "settings": {
+    "filament_max_volumetric_speed": 50,
+    "filament_type": "PA-CF",
+    "nozzle_temperature": 280,
+    "nozzle_temperature_initial_layer": 280
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Vzbot 2.4.0.4: Generic PA-CF @Vzbot"
+}

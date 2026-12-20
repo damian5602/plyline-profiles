@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.qidi_asa_cf_qidi_q2c_0_4_nozzle",
+  "type": "filament",
+  "name": "QIDI ASA-CF @Qidi Q2C 0.4 nozzle",
+  "inherits": "qidi.filament.qidi_asa_cf_q2c_series",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.q2c')",
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: QIDI ASA-CF @Qidi Q2C 0.4 nozzle"
+}

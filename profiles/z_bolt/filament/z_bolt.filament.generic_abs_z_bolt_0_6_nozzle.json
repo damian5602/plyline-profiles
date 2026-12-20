@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "z_bolt.filament.generic_abs_z_bolt_0_6_nozzle",
+  "type": "filament",
+  "name": "Generic ABS @Z-Bolt 0.6 nozzle",
+  "inherits": "z_bolt.filament.generic_abs_z_bolt_base",
+  "origin": "system",
+  "compatible": "(has_tag('model:z_bolt.s1000') || has_tag('model:z_bolt.s1000dual') || has_tag('model:z_bolt.s300') || has_tag('model:z_bolt.s300dual') || has_tag('model:z_bolt.s400') || has_tag('model:z_bolt.s400dual') || has_tag('model:z_bolt.s600') || has_tag('model:z_bolt.s600dual') || has_tag('model:z_bolt.s800dual')) && has_tag('nozzle:0.6')",
+  "settings": {
+    "filament_max_volumetric_speed": 18
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Z-Bolt 2.4.0.4: Generic ABS @Z-Bolt 0.6 nozzle"
+}

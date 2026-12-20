@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "bambu.process.0_16mm_standard_bbl_h2d",
+  "type": "process",
+  "name": "0.16mm Standard",
+  "inherits": "bambu.process.fdm_process_dual_0_16_nozzle_0_4",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.h2d')",
+  "settings": {
+    "default_acceleration": 8000,
+    "enable_tower_interface_features": true,
+    "initial_layer_speed": 50,
+    "outer_wall_speed": 200,
+    "overhang_1_4_speed": 60,
+    "small_perimeter_speed": 100,
+    "sparse_infill_acceleration": 8000,
+    "sparse_infill_speed": 350,
+    "travel_speed": 1000
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: 0.16mm Standard @BBL H2D"
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.generic_pla_silk",
+  "type": "filament",
+  "name": "Generic PLA Silk",
+  "inherits": "bambu.filament.generic_pla_silk_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.p1s') || has_tag('model:bambu.x1') || has_tag('model:bambu.x1carbon') || has_tag('model:bambu.x1e')",
+  "settings": {
+    "filament_end_gcode": "; filament end gcode \n\n",
+    "filament_max_volumetric_speed": 7.5,
+    "filament_start_gcode": "; filament start gcode\n{if  (bed_temperature[current_extruder] >55)||(bed_temperature_initial_layer[current_extruder] >55)}M106 P3 S200\n{elsif(bed_temperature[current_extruder] >50)||(bed_temperature_initial_layer[current_extruder] >50)}M106 P3 S150\n{elsif(bed_temperature[current_extruder] >45)||(bed_temperature_initial_layer[current_extruder] >45)}M106 P3 S50\n{endif}\n\n{if activate_air_filtration[current_extruder] && support_air_filtration}\nM106 P3 S{during_print_exhaust_fan_speed_num[current_extruder]} \n{endif}"
+  },
+  "overrides": {
+    "retraction_length": 0.5
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Generic PLA Silk"
+}

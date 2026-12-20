@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "printcepts.model.babybeltpro",
+  "type": "printer_model",
+  "name": "BabyBelt Pro",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Printcepts",
+    "model": "BabyBelt Pro",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/babybeltpro.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Printcepts 1.0.0.4: BabyBelt Pro"
+}

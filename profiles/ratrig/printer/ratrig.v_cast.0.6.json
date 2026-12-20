@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "ratrig.v_cast.0.6",
+  "type": "printer",
+  "name": "RatRig V-Cast 0.6 nozzle",
+  "inherits": "ratrig.printer.v_cast_common",
+  "origin": "system",
+  "tags": [
+    "vendor:ratrig",
+    "model:ratrig.v_cast",
+    "nozzle:0.6"
+  ],
+  "printer_model": "ratrig.model.v_cast",
+  "settings": {
+    "nozzle_diameter": 0.6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Ratrig 2.4.0.7: RatRig V-Cast 0.6 nozzle"
+}

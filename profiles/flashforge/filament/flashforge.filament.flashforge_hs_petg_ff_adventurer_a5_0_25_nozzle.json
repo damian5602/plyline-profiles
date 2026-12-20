@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "flashforge.filament.flashforge_hs_petg_ff_adventurer_a5_0_25_nozzle",
+  "type": "filament",
+  "name": "Flashforge HS PETG @FF Adventurer A5 0.25 nozzle",
+  "inherits": "flashforge.filament.flashforge_petg_ff_ad5m_0_25_nozzle",
+  "origin": "system",
+  "compatible": "has_tag('model:flashforge.adventurera5') && has_tag('nozzle:0.25')",
+  "settings": {
+    "cool_plate_temp": 0,
+    "cool_plate_temp_initial_layer": 0,
+    "eng_plate_temp": 70,
+    "eng_plate_temp_initial_layer": 70,
+    "supertack_plate_temp": 70,
+    "supertack_plate_temp_initial_layer": 70,
+    "textured_cool_plate_temp": 70,
+    "textured_cool_plate_temp_initial_layer": 70,
+    "textured_plate_temp": 70,
+    "textured_plate_temp_initial_layer": 70
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: Flashforge HS PETG @FF Adventurer A5 0.25 nozzle"
+}

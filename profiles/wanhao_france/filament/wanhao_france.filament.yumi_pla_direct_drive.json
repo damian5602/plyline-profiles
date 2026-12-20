@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "wanhao_france.filament.yumi_pla_direct_drive",
+  "type": "filament",
+  "name": "YUMI PLA Direct Drive",
+  "inherits": "wanhao_france.filament.generic_pla_yumi",
+  "origin": "system",
+  "compatible": "has_tag('model:wanhao_france.d12_230prom2direct') || has_tag('model:wanhao_france.d12_230prosmartpaddirect') || has_tag('model:wanhao_france.d12_300prom2direct') || has_tag('model:wanhao_france.d12_300prosmartpaddirect') || has_tag('model:wanhao_france.d12_500prosmartpaddirect')",
+  "settings": {
+    "bed_temperature": 60,
+    "bed_temperature_initial_layer": 60,
+    "cool_plate_temp": 60,
+    "cool_plate_temp_initial_layer": 60,
+    "eng_plate_temp": 60,
+    "eng_plate_temp_initial_layer": 60,
+    "filament_vendor": "Yumi",
+    "pressure_advance": 0.02,
+    "slow_down_min_speed": 20,
+    "textured_plate_temp": 60,
+    "textured_plate_temp_initial_layer": 60
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Wanhao France 2.4.0.7: YUMI PLA Direct Drive"
+}

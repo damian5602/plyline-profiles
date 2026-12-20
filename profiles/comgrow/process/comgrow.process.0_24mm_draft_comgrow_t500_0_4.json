@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "comgrow.process.0_24mm_draft_comgrow_t500_0_4",
+  "type": "process",
+  "name": "0.24mm Draft",
+  "inherits": "comgrow.process.fdm_process_comgrow_common",
+  "origin": "system",
+  "compatible": "has_tag('model:comgrow.t500') && has_tag('nozzle:0.4')",
+  "settings": {
+    "initial_layer_height": 0.28,
+    "layer_height": 0.24,
+    "skirt_loops": 2,
+    "sparse_infill_density": 15,
+    "support_line_width": 0.4,
+    "top_shell_thickness": 0.8,
+    "wall_loops": 2
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Comgrow 2.4.0.6: 0.24mm Draft @Comgrow T500 0.4"
+}

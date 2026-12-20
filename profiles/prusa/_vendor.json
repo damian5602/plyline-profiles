@@ -1,0 +1,6 @@
+{
+  "vendor": "prusa",
+  "version": "2.2.0",
+  "name": "Prusa Research",
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"Prusa\" 2.4.0.18 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 69 printers (18 models), 329 filaments, 336 processes."
+}

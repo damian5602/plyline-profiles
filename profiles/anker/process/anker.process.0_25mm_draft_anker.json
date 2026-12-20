@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "anker.process.0_25mm_draft_anker",
+  "type": "process",
+  "name": "0.25mm Draft",
+  "inherits": "anker.process.fdm_process_anker_common",
+  "origin": "system",
+  "compatible": "(has_tag('model:anker.m5') || has_tag('model:anker.m5all_metalhotend') || has_tag('model:anker.m5c')) && has_tag('nozzle:0.4')",
+  "settings": {
+    "bottom_shell_layers": 3,
+    "initial_layer_height": 0.25,
+    "layer_height": 0.25,
+    "top_shell_layers": 3
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Anker 2.4.0.7: 0.25mm Draft @Anker"
+}

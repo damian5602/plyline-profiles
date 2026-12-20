@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "z_bolt.s600.0.4",
+  "type": "printer",
+  "name": "Z-Bolt S600 0.4 nozzle",
+  "inherits": "z_bolt.printer.s600_common",
+  "origin": "system",
+  "tags": [
+    "vendor:z_bolt",
+    "model:z_bolt.s600",
+    "nozzle:0.4"
+  ],
+  "printer_model": "z_bolt.model.s600",
+  "settings": {
+    "max_layer_height": 0.28,
+    "retraction_length": 0.6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Z-Bolt 2.4.0.4: Z-Bolt S600 0.4 nozzle"
+}

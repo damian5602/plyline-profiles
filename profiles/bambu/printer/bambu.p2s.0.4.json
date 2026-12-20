@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "bambu.p2s.0.4",
+  "type": "printer",
+  "name": "Bambu Lab P2S 0.4 nozzle",
+  "inherits": "bambu.printer.p2s_common",
+  "origin": "system",
+  "tags": [
+    "vendor:bambu",
+    "model:bambu.p2s",
+    "nozzle:0.4"
+  ],
+  "printer_model": "bambu.model.p2s",
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu Lab P2S 0.4 nozzle"
+}

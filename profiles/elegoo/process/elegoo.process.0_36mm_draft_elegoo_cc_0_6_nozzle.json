@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "elegoo.process.0_36mm_draft_elegoo_cc_0_6_nozzle",
+  "type": "process",
+  "name": "0.36mm Draft",
+  "inherits": "elegoo.process.fdm_process_elegoo_06030",
+  "origin": "system",
+  "compatible": "has_tag('model:elegoo.centauricarbon') && has_tag('nozzle:0.6')",
+  "settings": {
+    "filename_format": "ECC_{nozzle_diameter[0]}_{input_filename_base}_{filament_name}_{layer_height}_{print_time}.gcode",
+    "layer_height": 0.36,
+    "min_width_top_surface": 0.3,
+    "sparse_infill_pattern": "rectilinear"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: 0.36mm Draft @Elegoo CC 0.6 nozzle"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "prusa.process.0_20mm_high_flow_mk3_5",
+  "type": "process",
+  "name": "0.20mm High Flow @MK3.5",
+  "inherits": "prusa.process.process_highflow_mk3_5",
+  "origin": "system",
+  "compatible": "has_tag('model:prusa.mk3_5')",
+  "settings": {
+    "bridge_speed": 50,
+    "infill_line_width": 0.45,
+    "initial_layer_line_width": 0.5,
+    "inner_wall_line_width": 0.45,
+    "internal_solid_infill_acceleration": 4000,
+    "internal_solid_infill_line_width": 0.45,
+    "layer_height": 0.2,
+    "line_width": 0.45,
+    "outer_wall_line_width": 0.45,
+    "overhang_1_4_speed": 45,
+    "support_line_width": 0.36,
+    "support_speed": 120,
+    "top_surface_line_width": 0.42
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: 0.20mm High Flow @MK3.5"
+}

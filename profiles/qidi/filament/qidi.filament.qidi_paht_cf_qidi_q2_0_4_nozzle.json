@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.qidi_paht_cf_qidi_q2_0_4_nozzle",
+  "type": "filament",
+  "name": "QIDI PAHT-CF",
+  "inherits": "qidi.filament.qidi_paht_cf_q2_series",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.q2')",
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: QIDI PAHT-CF @Qidi Q2 0.4 nozzle"
+}

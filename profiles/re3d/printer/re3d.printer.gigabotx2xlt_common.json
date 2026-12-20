@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "re3d.printer.gigabotx2xlt_common",
+  "type": "printer",
+  "name": "re3D GigabotX 2 XLT (common)",
+  "inherits": "re3d.printer.fgf_re3d_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 552,
+    "bed_size_y": 740,
+    "extruder_count": 1,
+    "max_print_height": 470,
+    "printer_model": "re3D GigabotX 2 XLT"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile re3D 3.0.0.13: re3D GigabotX 2 XLT (common)"
+}

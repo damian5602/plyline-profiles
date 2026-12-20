@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.generic_hips_bbl_a2l",
+  "type": "filament",
+  "name": "Generic HIPS @BBL A2L",
+  "inherits": "bambu.filament.generic_hips_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.a2l')",
+  "settings": {
+    "bed_temperature": 70,
+    "bed_temperature_initial_layer": 70,
+    "eng_plate_temp": 70,
+    "eng_plate_temp_initial_layer": 70,
+    "filament_start_gcode": "",
+    "textured_plate_temp": 70,
+    "textured_plate_temp_initial_layer": 70
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Generic HIPS @BBL A2L"
+}

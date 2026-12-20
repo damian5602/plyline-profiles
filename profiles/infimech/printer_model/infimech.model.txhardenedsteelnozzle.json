@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "infimech.model.txhardenedsteelnozzle",
+  "type": "printer_model",
+  "name": "InfiMech TX Hardened Steel Nozzle",
+  "origin": "system",
+  "metadata": {
+    "vendor": "InfiMech",
+    "model": "InfiMech TX Hardened Steel Nozzle",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/txhardenedsteelnozzle.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile InfiMech 2.4.0.7: InfiMech TX Hardened Steel Nozzle"
+}

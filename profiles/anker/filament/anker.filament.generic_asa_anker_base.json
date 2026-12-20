@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "anker.filament.generic_asa_anker_base",
+  "type": "filament",
+  "name": "Generic ASA @Anker base",
+  "inherits": "anker.filament.fdm_filament_asa",
+  "instantiable": false,
+  "origin": "system",
+  "source": "OrcaSlicer 2.5.0 vendor profile Anker 2.4.0.7: Generic ASA @Anker base"
+}

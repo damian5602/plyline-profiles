@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "blocks.rd50v2.0.6",
+  "type": "printer",
+  "name": "BLOCKS RD50 V2 0.6 nozzle",
+  "inherits": "blocks.printer.rd50v2_common",
+  "origin": "system",
+  "tags": [
+    "vendor:blocks",
+    "model:blocks.rd50v2",
+    "nozzle:0.6"
+  ],
+  "printer_model": "blocks.model.rd50v2",
+  "settings": {
+    "max_layer_height": 0.4,
+    "min_layer_height": 0.1,
+    "nozzle_diameter": 0.6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Blocks 2.4.0.15: BLOCKS RD50 V2 0.6 nozzle"
+}

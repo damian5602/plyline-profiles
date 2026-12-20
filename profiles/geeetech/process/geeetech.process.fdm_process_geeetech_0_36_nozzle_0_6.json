@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "geeetech.process.fdm_process_geeetech_0_36_nozzle_0_6",
+  "type": "process",
+  "name": "fdm_process_geeetech_0.36_nozzle_0.6",
+  "inherits": "geeetech.process.fdm_process_geeetech_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "infill_line_width": 0.62,
+    "initial_layer_height": 0.3,
+    "initial_layer_line_width": 0.62,
+    "inner_wall_line_width": 0.62,
+    "internal_solid_infill_line_width": 0.62,
+    "layer_height": 0.36,
+    "line_width": 0.62,
+    "outer_wall_line_width": 0.62,
+    "support_line_width": 0.62,
+    "top_surface_line_width": 0.62
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Geeetech 2.4.0.2: fdm_process_geeetech_0.36_nozzle_0.6"
+}

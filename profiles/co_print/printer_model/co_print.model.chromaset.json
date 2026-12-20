@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "co_print.model.chromaset",
+  "type": "printer_model",
+  "name": "Co Print ChromaSet",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Co Print",
+    "model": "Co Print ChromaSet",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/chromaset.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Co Print 2.4.0.4: Co Print ChromaSet"
+}

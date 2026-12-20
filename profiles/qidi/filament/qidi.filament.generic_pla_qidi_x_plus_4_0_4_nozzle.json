@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.generic_pla_qidi_x_plus_4_0_4_nozzle",
+  "type": "filament",
+  "name": "Generic PLA @Qidi X-Plus 4 0.4 nozzle",
+  "inherits": "qidi.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.x_plus4')",
+  "settings": {
+    "filament_flow_ratio": 0.98,
+    "filament_max_volumetric_speed": 14,
+    "filament_vendor": "Generic",
+    "full_fan_speed_layer": 3,
+    "nozzle_temperature": 210,
+    "pressure_advance": 0.034,
+    "slow_down_layer_time": 8,
+    "slow_down_min_speed": 20
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: Generic PLA @Qidi X-Plus 4 0.4 nozzle"
+}

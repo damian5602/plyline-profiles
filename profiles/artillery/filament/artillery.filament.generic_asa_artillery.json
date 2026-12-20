@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "artillery.filament.generic_asa_artillery",
+  "type": "filament",
+  "name": "Generic ASA @Artillery",
+  "inherits": "artillery.filament.fdm_filament_asa",
+  "origin": "system",
+  "compatible": "has_tag('model:artillery.genius') || has_tag('model:artillery.geniuspro') || has_tag('model:artillery.hornet') || has_tag('model:artillery.sidewinderx1') || has_tag('model:artillery.sidewinderx2')",
+  "settings": {
+    "filament_flow_ratio": 0.93,
+    "filament_max_volumetric_speed": 12
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Artillery 2.4.0.6: Generic ASA @Artillery"
+}

@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "volumic.exo65stage2.0.6",
+  "type": "printer",
+  "name": "EXO65 Stage 2 (0.6 nozzle)",
+  "inherits": "volumic.printer.fdm_volumic_common",
+  "origin": "system",
+  "tags": [
+    "vendor:volumic",
+    "model:volumic.exo65stage2",
+    "nozzle:0.6"
+  ],
+  "printer_model": "volumic.model.exo65stage2",
+  "settings": {
+    "auxiliary_fan": false,
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 650,
+    "bed_size_y": 650,
+    "deretraction_speed": 30,
+    "end_gcode": "END_PRINT",
+    "extruder_count": 1,
+    "gcode_flavor": "klipper",
+    "layer_change_gcode": "TIMELAPSE_TAKE_FRAME",
+    "machine_max_acceleration_x": 4500,
+    "machine_max_acceleration_y": 4500,
+    "machine_max_acceleration_z": 50,
+    "max_layer_height": 0.4,
+    "max_print_height": 650,
+    "min_layer_height": 0.05,
+    "nozzle_diameter": 0.6,
+    "printer_model": "EXO65 Stage 2",
+    "start_gcode": "START_PRINT BED={first_layer_bed_temperature} EXTRUDER={first_layer_temperature}"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Volumic 2.4.0.5: EXO65 Stage 2 (0.6 nozzle)"
+}

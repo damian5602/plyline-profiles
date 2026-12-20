@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "creality.ender_3v3ke.0.4",
+  "type": "printer",
+  "name": "Creality Ender-3 V3 KE 0.4 nozzle",
+  "inherits": "creality.printer.ender_3v3ke_common",
+  "origin": "system",
+  "tags": [
+    "vendor:creality",
+    "model:creality.ender_3v3ke",
+    "nozzle:0.4"
+  ],
+  "printer_model": "creality.model.ender_3v3ke",
+  "settings": {
+    "nozzle_diameter": 0.4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: Creality Ender-3 V3 KE 0.4 nozzle"
+}

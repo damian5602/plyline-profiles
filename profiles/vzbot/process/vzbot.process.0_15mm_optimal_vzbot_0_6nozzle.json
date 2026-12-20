@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "vzbot.process.0_15mm_optimal_vzbot_0_6nozzle",
+  "type": "process",
+  "name": "0.15mm Optimal @Vzbot 0.6nozzle",
+  "inherits": "vzbot.process.fdm_process_vzbot_common_0_6_nozzle",
+  "origin": "system",
+  "compatible": "(has_tag('model:vzbot.235awd') || has_tag('model:vzbot.330awd')) && has_tag('nozzle:0.6')",
+  "settings": {
+    "bottom_shell_layers": 4,
+    "layer_height": 0.15,
+    "top_shell_layers": 5
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Vzbot 2.4.0.4: 0.15mm Optimal @Vzbot 0.6nozzle"
+}

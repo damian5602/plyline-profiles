@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "seemecnc.process.0_20mm_fine_seemecnc_artemis_0_5",
+  "type": "process",
+  "name": "0.20mm Fine",
+  "inherits": "seemecnc.process.seemecnc_process_base_0_5mm",
+  "origin": "system",
+  "compatible": "(has_tag('model:seemecnc.artemis300') || has_tag('model:seemecnc.bossdelta300') || has_tag('model:seemecnc.bossdelta500_0505') || has_tag('model:seemecnc.bossdelta500_0510') || has_tag('model:seemecnc.bossdelta500_0521') || has_tag('model:seemecnc.rostockmaxv3_2') || has_tag('model:seemecnc.rostockmaxv4')) && has_tag('nozzle:0.5')",
+  "settings": {
+    "alternate_extra_wall": false,
+    "counterbore_hole_bridging": "none",
+    "infill_combination_max_layer_height": 0.5,
+    "infill_line_width": 0.625,
+    "initial_layer_height": 0.25,
+    "initial_layer_line_width": 0.625,
+    "inner_wall_line_width": 0.5,
+    "internal_solid_infill_line_width": 0.525,
+    "layer_height": 0.2,
+    "line_width": 0.5,
+    "min_width_top_surface": 1.5,
+    "outer_wall_line_width": 0.5,
+    "skeleton_infill_line_width": 0.5,
+    "skin_infill_line_width": 0.5,
+    "skirt_distance": 2,
+    "skirt_loops": 0,
+    "spiral_mode": false,
+    "support_line_width": 0.625,
+    "top_surface_line_width": 0.525
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile SeeMeCNC 2.4.0.6: 0.20mm Fine @SeeMeCNC Artemis 0.5"
+}

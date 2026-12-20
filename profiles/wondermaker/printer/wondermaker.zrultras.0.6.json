@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "wondermaker.zrultras.0.6",
+  "type": "printer",
+  "name": "WonderMaker ZR Ultra S 0.6 nozzle",
+  "inherits": "wondermaker.printer.zrultras_common",
+  "origin": "system",
+  "tags": [
+    "vendor:wondermaker",
+    "model:wondermaker.zrultras",
+    "nozzle:0.6"
+  ],
+  "printer_model": "wondermaker.model.zrultras",
+  "settings": {
+    "max_layer_height": 0.42,
+    "min_layer_height": 0.12,
+    "nozzle_diameter": 0.6,
+    "retract_before_travel": 3,
+    "retraction_length": 1.4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile WonderMaker 2.4.0.5: WonderMaker ZR Ultra S 0.6 nozzle"
+}

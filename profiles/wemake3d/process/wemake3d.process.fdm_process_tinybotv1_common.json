@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "wemake3d.process.fdm_process_tinybotv1_common",
+  "type": "process",
+  "name": "fdm_process_tinyBotV1_common",
+  "inherits": "wemake3d.process.fdm_process_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "default_acceleration": 3000,
+    "filename_format": "{input_filename_base}_{filament_type[initial_tool]}_{print_time}.gcode",
+    "inner_wall_acceleration": 3500,
+    "outer_wall_acceleration": 3000,
+    "top_surface_acceleration": 3500,
+    "travel_acceleration": 5000
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile WEMAKE3D 2.4.0.3: fdm_process_tinyBotV1_common"
+}

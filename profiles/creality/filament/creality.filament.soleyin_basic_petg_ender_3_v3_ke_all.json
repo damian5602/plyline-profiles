@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "creality.filament.soleyin_basic_petg_ender_3_v3_ke_all",
+  "type": "filament",
+  "name": "Soleyin Basic PETG",
+  "inherits": "creality.filament.fdm_filament_petg",
+  "origin": "system",
+  "compatible": "has_tag('model:creality.ender_3v3ke') && has_tag('nozzle:0.4')",
+  "settings": {
+    "chamber_temperature": 35,
+    "complete_print_exhaust_fan_speed": 0,
+    "cool_plate_temp": 70,
+    "cool_plate_temp_initial_layer": 70,
+    "during_print_exhaust_fan_speed": 0,
+    "eng_plate_temp": 70,
+    "eng_plate_temp_initial_layer": 70,
+    "fan_max_speed": 80,
+    "filament_cost": 15.9,
+    "filament_density": 1.25,
+    "filament_max_volumetric_speed": 9,
+    "filament_vendor": "Creality",
+    "nozzle_temperature": 240,
+    "nozzle_temperature_initial_layer": 240,
+    "pressure_advance": 0,
+    "textured_plate_temp": 70,
+    "textured_plate_temp_initial_layer": 70
+  },
+  "overrides": {
+    "deretraction_speed": 40,
+    "retract_before_travel": 2,
+    "retract_before_wipe": 70,
+    "retraction_length": 0.8,
+    "retraction_speed": 40,
+    "wipe_distance": 1,
+    "z_hop": 0.4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: Soleyin Basic PETG @Ender-3 V3 KE-all"
+}

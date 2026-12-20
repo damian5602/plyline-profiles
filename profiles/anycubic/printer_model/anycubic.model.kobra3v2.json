@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "anycubic.model.kobra3v2",
+  "type": "printer_model",
+  "name": "Anycubic Kobra 3 V2",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Anycubic",
+    "model": "Anycubic Kobra 3 V2",
+    "nozzles": [
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/kobra3v2.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Anycubic 2.4.0.10: Anycubic Kobra 3 V2"
+}

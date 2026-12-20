@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "sovol.filament.generic_abs_sovol_sv08",
+  "type": "filament",
+  "name": "Generic ABS @Sovol SV08",
+  "inherits": "sovol.filament.fdm_filament_abs",
+  "origin": "system",
+  "compatible": "has_tag('model:sovol.sv08')",
+  "settings": {
+    "bed_temperature": 95,
+    "bed_temperature_initial_layer": 95,
+    "complete_print_exhaust_fan_speed": 60,
+    "disable_fan_first_layers": 3,
+    "during_print_exhaust_fan_speed": 100,
+    "fan_max_speed": 30,
+    "filament_flow_ratio": 0.98,
+    "filament_max_volumetric_speed": 21,
+    "full_fan_speed_layer": 0,
+    "nozzle_temperature_initial_layer": 280,
+    "nozzle_temperature_range_low": 230,
+    "overhang_fan_speed": 30,
+    "slow_down_layer_time": 4,
+    "slow_down_min_speed": 10,
+    "temperature_vitrification": 60
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Sovol 2.4.0.10: Generic ABS @Sovol SV08"
+}

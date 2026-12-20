@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "mellow.process.0_28mm_extra_draft_m1",
+  "type": "process",
+  "name": "0.28mm Extra Draft",
+  "inherits": "mellow.process.fdm_process_m1_common",
+  "origin": "system",
+  "compatible": "has_tag('model:mellow.m1') && (has_tag('nozzle:0.4') || has_tag('nozzle:0.6') || has_tag('nozzle:0.8'))",
+  "settings": {
+    "layer_height": 0.28
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Mellow 2.4.0.2: 0.28mm Extra Draft @M1"
+}

@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "geeetech.process.0_08mm_extra_fine_geeetech_common",
+  "type": "process",
+  "name": "0.08mm Extra Fine",
+  "inherits": "geeetech.process.fdm_process_geeetech_0_08",
+  "origin": "system",
+  "compatible": "has_tag('model:geeetech.a10m') || has_tag('model:geeetech.a10t') || has_tag('model:geeetech.a20m') || has_tag('model:geeetech.a20t') || has_tag('model:geeetech.a30m') || has_tag('model:geeetech.a30t') || has_tag('model:geeetech.mizarm') || (has_tag('model:geeetech.a10pro') || has_tag('model:geeetech.a20') || has_tag('model:geeetech.a30pro') || has_tag('model:geeetech.mizar') || has_tag('model:geeetech.mizarmax') || has_tag('model:geeetech.mizarpro') || has_tag('model:geeetech.mizars')) && has_tag('nozzle:0.4')",
+  "source": "OrcaSlicer 2.5.0 vendor profile Geeetech 2.4.0.2: 0.08mm Extra Fine @Geeetech common"
+}

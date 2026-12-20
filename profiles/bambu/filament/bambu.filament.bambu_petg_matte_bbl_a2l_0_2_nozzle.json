@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_petg_matte_bbl_a2l_0_2_nozzle",
+  "type": "filament",
+  "name": "Bambu PETG Matte @BBL A2L 0.2 nozzle",
+  "inherits": "bambu.filament.bambu_petg_matte_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.a2l') && has_tag('nozzle:0.2')",
+  "settings": {
+    "fan_cooling_layer_time": 80,
+    "fan_max_speed": 60,
+    "fan_min_speed": 40,
+    "filament_cooling_before_tower": 10,
+    "filament_density": 1.37,
+    "filament_flow_ratio": 0.94,
+    "filament_max_volumetric_speed": 1,
+    "filament_start_gcode": "",
+    "overhang_fan_threshold": "25%",
+    "slow_down_layer_time": 25,
+    "slow_down_min_speed": 40,
+    "supertack_plate_temp": 65,
+    "supertack_plate_temp_initial_layer": 65
+  },
+  "overrides": {
+    "long_retractions_when_cut": true,
+    "retraction_distances_when_cut": 18,
+    "wipe": true,
+    "wipe_distance": 1,
+    "z_hop_types": "spiral"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu PETG Matte @BBL A2L 0.2 nozzle"
+}

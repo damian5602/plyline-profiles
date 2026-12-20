@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "twotrees.sp_5klipper.0.4",
+  "type": "printer",
+  "name": "TwoTrees SP-5 Klipper 0.4 nozzle",
+  "inherits": "twotrees.printer.fdm_klipper_common",
+  "origin": "system",
+  "tags": [
+    "vendor:twotrees",
+    "model:twotrees.sp_5klipper",
+    "nozzle:0.4"
+  ],
+  "printer_model": "twotrees.model.sp_5klipper",
+  "settings": {
+    "bed_size_x": 310,
+    "bed_size_y": 310,
+    "max_print_height": 350,
+    "printer_model": "TwoTrees SP-5 Klipper"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile TwoTrees 2.4.0.5: TwoTrees SP-5 Klipper 0.4 nozzle"
+}

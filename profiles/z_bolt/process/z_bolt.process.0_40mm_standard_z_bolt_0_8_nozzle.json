@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "z_bolt.process.0_40mm_standard_z_bolt_0_8_nozzle",
+  "type": "process",
+  "name": "0.40mm Standard",
+  "inherits": "z_bolt.process.fdm_process_zbolt_0_40_nozzle_0_8",
+  "origin": "system",
+  "compatible": "(has_tag('model:z_bolt.s1000') || has_tag('model:z_bolt.s1000dual') || has_tag('model:z_bolt.s300') || has_tag('model:z_bolt.s300dual') || has_tag('model:z_bolt.s400') || has_tag('model:z_bolt.s400dual') || has_tag('model:z_bolt.s600') || has_tag('model:z_bolt.s600dual') || has_tag('model:z_bolt.s800dual')) && has_tag('nozzle:0.8')",
+  "settings": {
+    "elephant_foot_compensation": 0.15
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Z-Bolt 2.4.0.4: 0.40mm Standard @Z-Bolt 0.8 nozzle"
+}

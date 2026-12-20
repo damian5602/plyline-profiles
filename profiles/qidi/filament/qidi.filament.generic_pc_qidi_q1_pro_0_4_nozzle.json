@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.generic_pc_qidi_q1_pro_0_4_nozzle",
+  "type": "filament",
+  "name": "Generic PC @Qidi Q1 Pro 0.4 nozzle",
+  "inherits": "qidi.filament.fdm_filament_pc",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.q1pro')",
+  "settings": {
+    "activate_air_filtration": true,
+    "bed_temperature": 110,
+    "bed_temperature_initial_layer": 110,
+    "during_print_exhaust_fan_speed": 0,
+    "filament_flow_ratio": 0.95,
+    "filament_max_volumetric_speed": 10,
+    "filament_vendor": "Generic",
+    "nozzle_temperature": 280,
+    "nozzle_temperature_initial_layer": 270,
+    "overhang_fan_speed": 60,
+    "pressure_advance": 0.058,
+    "slow_down_min_speed": 20
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: Generic PC @Qidi Q1 Pro 0.4 nozzle"
+}

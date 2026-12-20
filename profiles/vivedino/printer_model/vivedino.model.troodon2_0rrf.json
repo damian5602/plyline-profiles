@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "vivedino.model.troodon2_0rrf",
+  "type": "printer_model",
+  "name": "Troodon 2.0 - RRF",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Vivedino",
+    "model": "Troodon 2.0 - RRF",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/troodon2_0rrf.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Vivedino 2.4.0.13: Troodon 2.0 - RRF"
+}

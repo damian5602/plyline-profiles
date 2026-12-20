@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "rh3d.e3ngv1_2s.0.3",
+  "type": "printer",
+  "name": "E3NG v1.2S - 0.3 nozzle",
+  "inherits": "rh3d.printer.e3ngv1_2s_common",
+  "origin": "system",
+  "tags": [
+    "vendor:rh3d",
+    "model:rh3d.e3ngv1_2s",
+    "nozzle:0.3"
+  ],
+  "printer_model": "rh3d.model.e3ngv1_2s",
+  "settings": {
+    "nozzle_diameter": 0.3
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile RH3D 2.4.0.6: E3NG v1.2S - 0.3 nozzle"
+}

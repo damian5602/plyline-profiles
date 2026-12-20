@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "positron3d.thepositron.0.4",
+  "type": "printer",
+  "name": "The Positron 0.4 nozzle",
+  "inherits": "positron3d.printer.thepositron_common",
+  "origin": "system",
+  "tags": [
+    "vendor:positron3d",
+    "model:positron3d.thepositron",
+    "nozzle:0.4"
+  ],
+  "printer_model": "positron3d.model.thepositron",
+  "settings": {
+    "nozzle_diameter": 0.4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Positron3D 2.4.0.2: The Positron 0.4 nozzle"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.bambu_petg_hf_bbl_a1",
+  "type": "filament",
+  "name": "Bambu PETG HF @BBL A1",
+  "inherits": "bambu.filament.bambu_petg_hf_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.a1') || has_tag('model:bambu.a1mini')",
+  "settings": {
+    "fan_cooling_layer_time": 15,
+    "fan_max_speed": 50,
+    "fan_min_speed": 30,
+    "filament_flow_ratio": 0.94,
+    "filament_max_volumetric_speed": 18,
+    "nozzle_temperature": 240,
+    "overhang_fan_speed": 100,
+    "slow_down_layer_time": 7
+  },
+  "overrides": {
+    "long_retractions_when_cut": true,
+    "retraction_distances_when_cut": 18
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Bambu PETG HF @BBL A1"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "flashforge.adventurera5.0.8",
+  "type": "printer",
+  "name": "Flashforge Adventurer A5 0.8 nozzle",
+  "inherits": "flashforge.printer.adventurera5_common",
+  "origin": "system",
+  "tags": [
+    "vendor:flashforge",
+    "model:flashforge.adventurera5",
+    "nozzle:0.8"
+  ],
+  "printer_model": "flashforge.model.adventurera5",
+  "settings": {
+    "max_layer_height": 0.56,
+    "min_layer_height": 0.24,
+    "nozzle_diameter": 0.8,
+    "nozzle_type": "hardened_steel",
+    "retraction_length": 1.5,
+    "start_gcode": "M190 S{bed_temperature_initial_layer_single}\nM104 S{nozzle_temperature_initial_layer}\nG1 Z5 F6000\nG1 E-1.5 F600\nG1 E12 F800\nG1 X85 Y110 Z0.3 F1200\nG1 X-110 E30 F2400\nG1 Y0 E8 F2400\nG1 X-109.6 F2400\nG1 Y110 E10 F2400\nG92 E0",
+    "z_hop": 0
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: Flashforge Adventurer A5 0.8 nozzle"
+}

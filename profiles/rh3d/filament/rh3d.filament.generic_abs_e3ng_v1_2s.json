@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "rh3d.filament.generic_abs_e3ng_v1_2s",
+  "type": "filament",
+  "name": "Generic ABS @E3NG v1.2S",
+  "inherits": "rh3d.filament.fdm_filament_abs",
+  "origin": "system",
+  "compatible": "has_tag('vendor:rh3d')",
+  "source": "OrcaSlicer 2.5.0 vendor profile RH3D 2.4.0.6: Generic ABS @E3NG v1.2S"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "tiertime.up310pro.0.4",
+  "type": "printer",
+  "name": "Tiertime UP310 Pro 0.4 nozzle",
+  "inherits": "tiertime.printer.fdm_tiertime_common",
+  "origin": "system",
+  "tags": [
+    "vendor:tiertime",
+    "model:tiertime.up310pro",
+    "nozzle:0.4"
+  ],
+  "printer_model": "tiertime.model.up310pro",
+  "settings": {
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 300,
+    "bed_size_y": 300,
+    "extruder_count": 1,
+    "max_print_height": 300,
+    "nozzle_diameter": 0.4,
+    "printer_model": "Tiertime UP310 Pro"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Tiertime 2.4.0.5: Tiertime UP310 Pro 0.4 nozzle"
+}

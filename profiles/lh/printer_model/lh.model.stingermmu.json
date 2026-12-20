@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "lh.model.stingermmu",
+  "type": "printer_model",
+  "name": "LH Stinger MMU",
+  "origin": "system",
+  "metadata": {
+    "vendor": "LH",
+    "model": "LH Stinger MMU",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/stingermmu.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile LH 2.4.0.7: LH Stinger MMU"
+}

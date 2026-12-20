@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "positron3d.printer.thepositron_common",
+  "type": "printer",
+  "name": "The Positron (common)",
+  "inherits": "positron3d.printer.fdm_common_the_positron",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 180,
+    "bed_size_y": 180,
+    "extruder_count": 1,
+    "printer_model": "The Positron"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Positron3D 2.4.0.2: The Positron (common)"
+}

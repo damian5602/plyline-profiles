@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "ratrig.printer.v_cast_common",
+  "type": "printer",
+  "name": "RatRig V-Cast (common)",
+  "inherits": "ratrig.printer.fdm_klipper_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "max_print_height": 250,
+    "printer_model": "RatRig V-Cast"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Ratrig 2.4.0.7: RatRig V-Cast (common)"
+}

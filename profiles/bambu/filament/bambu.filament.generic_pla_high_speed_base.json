@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.generic_pla_high_speed_base",
+  "type": "filament",
+  "name": "Generic PLA High Speed @base",
+  "inherits": "bambu.filament.fdm_filament_pla",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_flow_ratio": 0.98,
+    "filament_max_volumetric_speed": 18,
+    "slow_down_layer_time": 8
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Generic PLA High Speed @base"
+}

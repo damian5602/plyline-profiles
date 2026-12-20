@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "blocks.filament.fdm_filament_pc",
+  "type": "filament",
+  "name": "fdm_filament_pc",
+  "inherits": "blocks.filament.fdm_filament_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_type": "PC"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Blocks 2.4.0.15: fdm_filament_pc"
+}

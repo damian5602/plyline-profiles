@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "fdm.process.common",
+  "type": "process",
+  "name": "FDM process common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "wall_loops": 2,
+    "sparse_infill_density": 15,
+    "sparse_infill_pattern": "grid"
+  }
+}

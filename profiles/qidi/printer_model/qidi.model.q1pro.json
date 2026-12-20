@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "qidi.model.q1pro",
+  "type": "printer_model",
+  "name": "Qidi Q1 Pro",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Qidi",
+    "model": "Qidi Q1 Pro",
+    "nozzles": [
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/q1pro.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: Qidi Q1 Pro"
+}

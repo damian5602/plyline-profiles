@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.generic_petg_hf_bbl_a2l",
+  "type": "filament",
+  "name": "Generic PETG HF @BBL A2L",
+  "inherits": "bambu.filament.generic_petg_hf_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.a2l')",
+  "settings": {
+    "filament_start_gcode": ""
+  },
+  "overrides": {
+    "retraction_length": 0.4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Generic PETG HF @BBL A2L"
+}

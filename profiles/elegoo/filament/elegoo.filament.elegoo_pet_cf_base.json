@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "elegoo.filament.elegoo_pet_cf_base",
+  "type": "filament",
+  "name": "Elegoo PET-CF @base",
+  "inherits": "elegoo.filament.elegoo_petg_base",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_type": "OTHER"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo PET-CF @base"
+}

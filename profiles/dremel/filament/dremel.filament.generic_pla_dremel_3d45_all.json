@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "dremel.filament.generic_pla_dremel_3d45_all",
+  "type": "filament",
+  "name": "Generic PLA @Dremel 3D45 all",
+  "inherits": "dremel.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "has_tag('model:dremel.3d45')",
+  "settings": {
+    "disable_fan_first_layers": 3,
+    "filament_cooling_final_speed": 3.4,
+    "filament_cooling_initial_speed": 2.2,
+    "filament_cooling_moves": 4,
+    "filament_flow_ratio": 0.98,
+    "filament_loading_speed": 28,
+    "filament_loading_speed_start": 3,
+    "filament_max_volumetric_speed": 12,
+    "filament_unloading_speed": 90,
+    "filament_unloading_speed_start": 100,
+    "nozzle_temperature": 200,
+    "nozzle_temperature_initial_layer": 200,
+    "slow_down_layer_time": 8,
+    "slow_down_min_speed": 10
+  },
+  "overrides": {
+    "retraction_length": 3,
+    "retraction_speed": 60
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Dremel 2.4.0.4: Generic PLA @Dremel 3D45 all"
+}

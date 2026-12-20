@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "tiertime.process.0_42mm_extra_draft_tiertime_up400_pro_0_6_nozzle",
+  "type": "process",
+  "name": "0.42mm Extra Draft",
+  "inherits": "tiertime.process.fdm_process_tiertime_0_42_nozzle_0_6",
+  "origin": "system",
+  "compatible": "has_tag('model:tiertime.up400pro') && has_tag('nozzle:0.6')",
+  "settings": {
+    "elephant_foot_compensation": 0.15
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Tiertime 2.4.0.5: 0.42mm Extra Draft @Tiertime UP400 Pro 0.6 nozzle"
+}

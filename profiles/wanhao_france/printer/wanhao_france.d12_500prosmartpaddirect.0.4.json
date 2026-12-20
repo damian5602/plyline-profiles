@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "wanhao_france.d12_500prosmartpaddirect.0.4",
+  "type": "printer",
+  "name": "D12 500 PRO M2 DIRECT 0.4 nozzle",
+  "inherits": "wanhao_france.printer.d12_500prosmartpaddirect_common",
+  "origin": "system",
+  "tags": [
+    "vendor:wanhao_france",
+    "model:wanhao_france.d12_500prosmartpaddirect",
+    "nozzle:0.4",
+    "printer:wanhao_france.d12_500prosmartpaddirect.0.4"
+  ],
+  "printer_model": "wanhao_france.model.d12_500prosmartpaddirect",
+  "settings": {
+    "before_layer_change_gcode": ";BEFORE_LAYER_CHANGE\n;{layer_z}\nG92 E0",
+    "gcode_flavor": "marlin2",
+    "pause_gcode": "M600"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Wanhao France 2.4.0.7: D12 500 PRO M2 DIRECT 0.4 nozzle"
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "infimech.filament.infimech_petg_ex_plusaps",
+  "type": "filament",
+  "name": "InfiMech PETG",
+  "inherits": "infimech.filament.fdm_filament_pet_ex_plusaps",
+  "origin": "system",
+  "compatible": "has_tag('model:infimech.ex_aps')",
+  "settings": {
+    "filament_flow_ratio": 0.95,
+    "overhang_fan_speed": 100,
+    "overhang_fan_threshold": "10%",
+    "pressure_advance": 0.034,
+    "slow_down_layer_time": 12,
+    "slow_down_min_speed": 20
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile InfiMech 2.4.0.7: InfiMech PETG @EX+APS"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "sovol.printer.sv06_common",
+  "type": "printer",
+  "name": "Sovol SV06 (common)",
+  "inherits": "sovol.printer.fdm_machine_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_origin": "corner",
+    "bed_shape": "rectangle",
+    "bed_size_x": 220,
+    "bed_size_y": 220,
+    "extruder_count": 1,
+    "machine_max_acceleration_retracting": 1000,
+    "machine_max_acceleration_travel": 1500,
+    "machine_max_jerk_z": 0.4,
+    "machine_max_speed_e": 30,
+    "machine_max_speed_z": 10,
+    "max_print_height": 250,
+    "nozzle_diameter": 0.4,
+    "printer_model": "Sovol SV06",
+    "retraction_length": 0.5
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Sovol 2.4.0.10: Sovol SV06 (common)"
+}

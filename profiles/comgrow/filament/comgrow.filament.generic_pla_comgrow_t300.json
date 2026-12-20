@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "comgrow.filament.generic_pla_comgrow_t300",
+  "type": "filament",
+  "name": "Generic PLA @Comgrow T300",
+  "inherits": "comgrow.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "has_tag('model:comgrow.t300')",
+  "settings": {
+    "bed_temperature": 65,
+    "bed_temperature_initial_layer": 65,
+    "fan_cooling_layer_time": 50,
+    "fan_max_speed": 100,
+    "fan_min_speed": 60,
+    "filament_flow_ratio": 0.98,
+    "filament_max_volumetric_speed": 24,
+    "full_fan_speed_layer": 3,
+    "nozzle_temperature": 200,
+    "nozzle_temperature_initial_layer": 235,
+    "nozzle_temperature_range_high": 260,
+    "nozzle_temperature_range_low": 190,
+    "slow_down_layer_time": 6
+  },
+  "overrides": {
+    "retraction_length": 0.5
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Comgrow 2.4.0.6: Generic PLA @Comgrow T300"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.qidi_pla_cf_qidi_q1_pro_0_6_nozzle",
+  "type": "filament",
+  "name": "QIDI PLA-CF @Qidi Q1 Pro 0.6 nozzle",
+  "inherits": "qidi.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "(has_tag('model:qidi.q1pro') || has_tag('model:qidi.x_plus4')) && has_tag('nozzle:0.6')",
+  "settings": {
+    "enable_overhang_bridge_fan": true,
+    "filament_density": 1.25,
+    "filament_flow_ratio": 0.93,
+    "filament_max_volumetric_speed": 15,
+    "filament_type": "PLA-CF",
+    "nozzle_temperature": 220,
+    "nozzle_temperature_initial_layer": 220,
+    "overhang_fan_speed": 100,
+    "overhang_fan_threshold": "50%",
+    "pressure_advance": 0.012
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: QIDI PLA-CF @Qidi Q1 Pro 0.6 nozzle"
+}

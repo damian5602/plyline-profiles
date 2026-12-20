@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "snapmaker.filament.snapmaker_dual_pla_metal_base",
+  "type": "filament",
+  "name": "Snapmaker Dual PLA Metal @base",
+  "inherits": "snapmaker.filament.fdm_filament_pla",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_cooling_final_speed": 60,
+    "filament_cooling_initial_speed": 35,
+    "filament_cooling_moves": 2,
+    "filament_cost": 90,
+    "filament_density": 1.25,
+    "filament_loading_speed": 35,
+    "filament_loading_speed_start": 35,
+    "filament_max_volumetric_speed": 16,
+    "filament_unloading_speed": 35,
+    "filament_unloading_speed_start": 35,
+    "nozzle_temperature": 220
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Snapmaker 2.4.0.20: Snapmaker Dual PLA Metal @base"
+}

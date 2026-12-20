@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.tinmorry_petg_eco",
+  "type": "filament",
+  "name": "Tinmorry PETG-ECO",
+  "inherits": "qidi.filament.fdm_filament_pet",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.q1pro') || has_tag('model:qidi.q2') || has_tag('model:qidi.x_cfpro') || has_tag('model:qidi.x_max') || has_tag('model:qidi.x_max3') || has_tag('model:qidi.x_plus') || has_tag('model:qidi.x_plus3') || has_tag('model:qidi.x_plus4') || has_tag('model:qidi.x_smart3')",
+  "settings": {
+    "fan_cooling_layer_time": 30,
+    "fan_max_speed": 90,
+    "fan_min_speed": 40,
+    "filament_flow_ratio": 0.95,
+    "filament_max_volumetric_speed": 12,
+    "filament_vendor": "Tinmorry",
+    "nozzle_temperature": 235,
+    "nozzle_temperature_initial_layer": 235,
+    "overhang_fan_speed": 90,
+    "overhang_fan_threshold": "25%",
+    "pressure_advance": 0.042,
+    "reduce_fan_stop_start_freq": true,
+    "slow_down_layer_time": 8,
+    "slow_down_min_speed": 20
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: Tinmorry PETG-ECO"
+}

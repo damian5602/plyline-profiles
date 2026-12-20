@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "prusa.filament.generic_flex_prusa_xl",
+  "type": "filament",
+  "name": "Generic FLEX",
+  "inherits": "prusa.filament.fdm_filament_flex",
+  "origin": "system",
+  "compatible": "has_tag('model:prusa.xl') || has_tag('model:prusa.xl5t')",
+  "settings": {
+    "filament_cooling_final_speed": 3.4,
+    "filament_cooling_initial_speed": 2.2,
+    "filament_cooling_moves": 4,
+    "filament_loading_speed": 28,
+    "filament_loading_speed_start": 3,
+    "filament_multitool_ramming": false,
+    "filament_multitool_ramming_flow": 2.5,
+    "filament_multitool_ramming_volume": 40,
+    "filament_unloading_speed": 90,
+    "filament_unloading_speed_start": 100
+  },
+  "overrides": {
+    "retract_lift_below": 0.6
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Generic FLEX @Prusa XL"
+}

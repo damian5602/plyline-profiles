@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "qidi.filament.qidi_pla_rapido_matte_qidi_q1_pro_0_4_nozzle",
+  "type": "filament",
+  "name": "QIDI PLA Rapido Matte @Qidi Q1 Pro 0.4 nozzle",
+  "inherits": "qidi.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "has_tag('model:qidi.q1pro')",
+  "settings": {
+    "activate_air_filtration": true,
+    "additional_cooling_fan_speed": 0,
+    "disable_fan_first_layers": 1,
+    "during_print_exhaust_fan_speed": 100,
+    "filament_density": 1.42,
+    "filament_flow_ratio": 0.98,
+    "filament_max_volumetric_speed": 24.5,
+    "full_fan_speed_layer": 3,
+    "nozzle_temperature": 210,
+    "pressure_advance": 0.042,
+    "slow_down_layer_time": 8,
+    "slow_down_min_speed": 20
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: QIDI PLA Rapido Matte @Qidi Q1 Pro 0.4 nozzle"
+}

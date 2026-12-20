@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "elegoo.filament.generic_abs_elegoo",
+  "type": "filament",
+  "name": "Generic ABS @Elegoo",
+  "inherits": "elegoo.filament.generic_abs_base",
+  "origin": "system",
+  "compatible": "has_tag('model:elegoo.neptune') || has_tag('model:elegoo.neptune2') || has_tag('model:elegoo.neptune2d') || has_tag('model:elegoo.neptune2s') || has_tag('model:elegoo.neptune3') || has_tag('model:elegoo.neptune3max') || has_tag('model:elegoo.neptune3plus') || has_tag('model:elegoo.neptune3pro') || has_tag('model:elegoo.neptune4') || has_tag('model:elegoo.neptune4max') || has_tag('model:elegoo.neptune4plus') || has_tag('model:elegoo.neptune4pro') || has_tag('model:elegoo.neptunex')",
+  "settings": {
+    "bed_temperature": 100,
+    "bed_temperature_initial_layer": 100,
+    "cool_plate_temp": 100,
+    "cool_plate_temp_initial_layer": 100,
+    "disable_fan_first_layers": 3,
+    "eng_plate_temp": 100,
+    "eng_plate_temp_initial_layer": 100,
+    "fan_max_speed": 0,
+    "fan_min_speed": 0,
+    "filament_diameter": 1.75,
+    "filament_end_gcode": "; filament end gcode \n",
+    "filament_flow_ratio": 0.926,
+    "filament_minimal_purge_on_wipe_tower": 15,
+    "filament_soluble": false,
+    "filament_start_gcode": "; Filament gcode\n",
+    "full_fan_speed_layer": 0,
+    "nozzle_temperature": 245,
+    "nozzle_temperature_initial_layer": 245,
+    "nozzle_temperature_range_high": 245,
+    "overhang_fan_speed": 30,
+    "slow_down_min_speed": 10,
+    "temperature_vitrification": 110,
+    "textured_plate_temp": 100,
+    "textured_plate_temp_initial_layer": 100
+  },
+  "overrides": {
+    "retract_on_layer_change": true,
+    "wipe": true
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Generic ABS @Elegoo"
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "eryone.process.fdm_process_er20_0_28",
+  "type": "process",
+  "name": "fdm_process_ER20_0.28",
+  "inherits": "eryone.process.fdm_process_eryone_er20_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bridge_flow": 1,
+    "layer_height": 0.28,
+    "top_shell_layers": 4,
+    "top_surface_line_width": 0.45
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Eryone 2.4.0.7: fdm_process_ER20_0.28"
+}

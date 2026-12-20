@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "felix_printers.filament.formfutura_aquasolve_pva_brass_0_35mm",
+  "type": "filament",
+  "name": "FORMFUTURA Aquasolve PVA Brass",
+  "inherits": "felix_printers.filament.fdm_filament_pva",
+  "origin": "system",
+  "compatible": "(has_tag('model:felix_printers.pro3') || has_tag('model:felix_printers.prol3_0') || has_tag('model:felix_printers.proxl3_0') || has_tag('model:felix_printers.tec4')) && (has_tag('nozzle:0.35') || has_tag('nozzle:0.5'))",
+  "settings": {
+    "chamber_temperature": 28,
+    "cool_plate_temp": 55,
+    "cool_plate_temp_initial_layer": 55,
+    "eng_plate_temp": 55,
+    "eng_plate_temp_initial_layer": 55,
+    "fan_max_speed": 40,
+    "fan_min_speed": 40,
+    "filament_density": 1.23,
+    "filament_flow_ratio": 1,
+    "filament_max_volumetric_speed": 12,
+    "filament_vendor": "FORMFUTURA",
+    "idle_temperature": 120,
+    "nozzle_temperature": 195,
+    "nozzle_temperature_initial_layer": 195
+  },
+  "overrides": {
+    "retract_restart_extra": 0.2,
+    "retraction_speed": 55
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FELIX Printers 1.0.0.0: FORMFUTURA Aquasolve PVA Brass @ 0.35mm"
+}

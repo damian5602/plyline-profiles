@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.generic_pc_bbl_x2d_0_2_nozzle",
+  "type": "filament",
+  "name": "Generic PC @BBL X2D 0.2 nozzle",
+  "inherits": "bambu.filament.generic_pc_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.x2d') && has_tag('nozzle:0.2')",
+  "settings": {
+    "chamber_temperature": 60,
+    "filament_adaptive_volumetric_speed": false,
+    "filament_cooling_before_tower": 10,
+    "filament_flow_ratio": 0.94,
+    "filament_flush_temp": 0,
+    "filament_flush_volumetric_speed": 3,
+    "filament_max_volumetric_speed": 1,
+    "filament_pre_cooling_temperature": 0,
+    "filament_ramming_travel_time": 0,
+    "filament_ramming_volumetric_speed": -1,
+    "filament_start_gcode": "; filament start gcode\n",
+    "filament_tower_interface_print_temp": 280,
+    "long_retractions_when_ec": true,
+    "nozzle_temperature": 280,
+    "nozzle_temperature_initial_layer": 270,
+    "retraction_distances_when_ec": 3,
+    "slow_down_min_speed": 20,
+    "volumetric_speed_coefficients": "0 0 0 0 0 0"
+  },
+  "overrides": {
+    "long_retractions_when_cut": true,
+    "retract_on_layer_change": true,
+    "wipe": true
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: Generic PC @BBL X2D 0.2 nozzle"
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "ideaformer.model.ir3v2",
+  "type": "printer_model",
+  "name": "IdeaFormer IR3 V2",
+  "origin": "system",
+  "metadata": {
+    "vendor": "IdeaFormer",
+    "model": "IdeaFormer IR3 V2",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/ir3v2.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile IdeaFormer 2.0.0.6: IdeaFormer IR3 V2"
+}

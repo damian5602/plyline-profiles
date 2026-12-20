@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "bambu.filament.polylite_abs_bbl_a1_0_2_nozzle",
+  "type": "filament",
+  "name": "PolyLite ABS @BBL A1 0.2 nozzle",
+  "inherits": "bambu.filament.polylite_abs_base",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.a1') && has_tag('nozzle:0.2')",
+  "settings": {
+    "bed_temperature": 100,
+    "bed_temperature_initial_layer": 100,
+    "fan_max_speed": 20,
+    "filament_max_volumetric_speed": 2,
+    "reduce_fan_stop_start_freq": false,
+    "textured_plate_temp": 100,
+    "textured_plate_temp_initial_layer": 100
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: PolyLite ABS @BBL A1 0.2 nozzle"
+}

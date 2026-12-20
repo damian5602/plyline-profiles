@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "wondermaker.printer.fdm_ultra_common",
+  "type": "printer",
+  "name": "fdm_ultra_common",
+  "inherits": "wondermaker.printer.fdm_klipper_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_exclude_area": "",
+    "bed_mesh_max": "290x260",
+    "bed_mesh_min": "10x10",
+    "bed_mesh_probe_distance": "50x50",
+    "bed_size_y": 270,
+    "curr_bed_type": "textured_plate",
+    "extruder_clearance_radius": 134,
+    "extruder_count": 4,
+    "long_retractions_when_cut": false,
+    "machine_load_filament_time": 0,
+    "machine_tool_change_time": 10,
+    "machine_unload_filament_time": 0,
+    "max_print_height": 290,
+    "retract_lift_below": 279,
+    "single_extruder_multi_material": false,
+    "support_air_filtration": false,
+    "support_chamber_temp_control": false
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile WonderMaker 2.4.0.5: fdm_ultra_common"
+}

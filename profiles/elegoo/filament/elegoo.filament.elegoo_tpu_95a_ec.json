@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "elegoo.filament.elegoo_tpu_95a_ec",
+  "type": "filament",
+  "name": "Elegoo TPU 95A",
+  "inherits": "elegoo.filament.elegoo_tpu_95a_base",
+  "origin": "system",
+  "compatible": "has_tag('model:elegoo.centauri') || has_tag('model:elegoo.centauricarbon')",
+  "settings": {
+    "filament_max_volumetric_speed": 3.2,
+    "pressure_advance": 0.024
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: Elegoo TPU 95A @EC"
+}

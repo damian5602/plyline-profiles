@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "geeetech.thunder.0.2",
+  "type": "printer",
+  "name": "Geeetech Thunder 0.2 nozzle",
+  "inherits": "geeetech.printer.thunder_common",
+  "origin": "system",
+  "tags": [
+    "vendor:geeetech",
+    "model:geeetech.thunder",
+    "nozzle:0.2"
+  ],
+  "printer_model": "geeetech.model.thunder",
+  "settings": {
+    "max_layer_height": 0.14,
+    "min_layer_height": 0.04,
+    "nozzle_diameter": 0.2
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Geeetech 2.4.0.2: Geeetech Thunder 0.2 nozzle"
+}

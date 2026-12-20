@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "artillery.model.genius",
+  "type": "printer_model",
+  "name": "Artillery Genius",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Artillery",
+    "model": "Artillery Genius",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/genius.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Artillery 2.4.0.6: Artillery Genius"
+}

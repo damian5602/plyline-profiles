@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "infimech.filament.other_petg",
+  "type": "filament",
+  "name": "Other PETG",
+  "inherits": "infimech.filament.fdm_filament_pet_other",
+  "origin": "system",
+  "compatible": "has_tag('model:infimech.tx')",
+  "settings": {
+    "filament_flow_ratio": 0.94,
+    "overhang_fan_speed": 100,
+    "overhang_fan_threshold": "10%",
+    "pressure_advance": 0.084,
+    "slow_down_layer_time": 12,
+    "slow_down_min_speed": 20
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile InfiMech 2.4.0.7: Other PETG"
+}

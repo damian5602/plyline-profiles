@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "re3d.filament.re3d_rpp_1_75_nozzle",
+  "type": "filament",
+  "name": "re3D rPP",
+  "inherits": "re3d.filament.fdm_filament_pp",
+  "origin": "system",
+  "compatible": "(has_tag('model:re3d.gigabotx2') || has_tag('model:re3d.gigabotx2xlt') || has_tag('model:re3d.terabotx2')) && has_tag('nozzle:1.75')",
+  "settings": {
+    "bed_temperature": 110,
+    "bed_temperature_initial_layer": 110,
+    "disable_fan_first_layers": 2,
+    "filament_colour": "#FFFFFF",
+    "filament_density": 0.675,
+    "filament_flow_ratio": 1.15,
+    "filament_max_volumetric_speed": 50,
+    "filament_start_gcode": "; filament start gcode\nM190 S110\nM104 S185 T0\nM104 S185 T1\nM104 S185 T2\nM109 S185 T0\nM109 S185 T1\nM109 S185 T2\n",
+    "filament_vendor": "re3D",
+    "nozzle_temperature": 185,
+    "nozzle_temperature_initial_layer": 185,
+    "nozzle_temperature_range_high": 280,
+    "nozzle_temperature_range_low": 180,
+    "slow_down_layer_time": 50,
+    "slow_down_min_speed": 3
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile re3D 3.0.0.13: re3D rPP @1.75 nozzle"
+}

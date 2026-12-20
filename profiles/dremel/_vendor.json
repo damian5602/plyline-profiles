@@ -1,0 +1,6 @@
+{
+  "vendor": "dremel",
+  "version": "2.2.0",
+  "name": "Dremel",
+  "changelog": "Generated from OrcaSlicer 2.5.0 vendor profiles \"Dremel\" 2.4.0.4 with `plyline-cli presets build-library --orca \"<OrcaSlicer>/resources/profiles\" --package-version 2.2.0 --source-name \"OrcaSlicer 2.5.0\" -o profiles`: 3 printers (3 models), 3 filaments, 13 processes."
+}

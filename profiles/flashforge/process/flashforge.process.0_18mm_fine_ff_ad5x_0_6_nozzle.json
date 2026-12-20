@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "flashforge.process.0_18mm_fine_ff_ad5x_0_6_nozzle",
+  "type": "process",
+  "name": "0.18mm Fine @FF AD5X 0.6 nozzle",
+  "inherits": "flashforge.process.fdm_process_flashforge_0_30",
+  "origin": "system",
+  "compatible": "has_tag('model:flashforge.ad5x') && has_tag('nozzle:0.6')",
+  "settings": {
+    "brim_type": "outer",
+    "exclude_object_tolerance": 0.2,
+    "filter_out_gap_fill": 0.1,
+    "gap_fill": true,
+    "infill_wall_overlap": 20,
+    "initial_layer_line_width": 0.65,
+    "layer_height": 0.18,
+    "post_process": "",
+    "prime_tower_brim_width": 5,
+    "prime_tower_width": 45,
+    "seam_gap": "6%",
+    "skirt_loops": 0,
+    "support_bottom_interface_spacing": 0.35,
+    "support_bottom_z_distance": 0.22,
+    "support_interface_bottom_layers": 0,
+    "support_interface_spacing": 0.35,
+    "support_interface_speed": 40,
+    "support_object_xy_distance": 0.4,
+    "support_speed": 100,
+    "support_top_z_distance": 0.22
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: 0.18mm Fine @FF AD5X 0.6 nozzle"
+}

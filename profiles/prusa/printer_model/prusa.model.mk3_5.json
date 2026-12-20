@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "prusa.model.mk3_5",
+  "type": "printer_model",
+  "name": "Prusa MK3.5",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Prusa Research",
+    "model": "Prusa MK3.5",
+    "nozzles": [
+      0.25,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "cover": "cover/mk3_5.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: Prusa MK3.5"
+}

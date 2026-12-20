@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "felix_printers.model.foodswitch",
+  "type": "printer_model",
+  "name": "FELIX Food Switch",
+  "origin": "system",
+  "metadata": {
+    "vendor": "FELIX Printers",
+    "model": "FELIX Food Switch",
+    "nozzles": [
+      0.5,
+      1,
+      2,
+      3,
+      4
+    ],
+    "cover": "cover/foodswitch.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile FELIX Printers 1.0.0.0: FELIX Food Switch"
+}

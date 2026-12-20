@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "artillery.filament.artillery_pla_basic_plus_artillery_m1_pro_0_4_nozzle",
+  "type": "filament",
+  "name": "Artillery PLA Basic+",
+  "inherits": "artillery.filament.fdm_filament_pla",
+  "origin": "system",
+  "compatible": "has_tag('model:artillery.m1pro') && has_tag('nozzle:0.4')",
+  "settings": {
+    "additional_cooling_fan_speed": 50,
+    "bed_temperature": 60,
+    "bed_temperature_initial_layer": 60,
+    "complete_print_exhaust_fan_speed": 100,
+    "during_print_exhaust_fan_speed": 100,
+    "fan_cooling_layer_time": 100,
+    "fan_max_speed": 100,
+    "fan_min_speed": 100,
+    "filament_flow_ratio": 1.029,
+    "filament_max_volumetric_speed": 21,
+    "filament_start_gcode": "",
+    "filament_type": "OTHER",
+    "filament_vendor": "Artillery",
+    "nozzle_temperature": 210,
+    "nozzle_temperature_initial_layer": 210,
+    "pressure_advance": 0.032,
+    "slow_down_layer_time": 6,
+    "temperature_vitrification": 190
+  },
+  "overrides": {
+    "retraction_length": 1.3,
+    "retraction_speed": 40,
+    "z_hop": 0.4
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Artillery 2.4.0.6: Artillery PLA Basic+ @Artillery M1 Pro 0.4 nozzle"
+}

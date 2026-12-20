@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "tiertime.up600hs.0.8",
+  "type": "printer",
+  "name": "Tiertime UP600 HS 0.8 nozzle",
+  "inherits": "tiertime.printer.up600hs_common",
+  "origin": "system",
+  "tags": [
+    "vendor:tiertime",
+    "model:tiertime.up600hs",
+    "nozzle:0.8"
+  ],
+  "printer_model": "tiertime.model.up600hs",
+  "settings": {
+    "max_layer_height": 0.56,
+    "min_layer_height": 0.16,
+    "nozzle_diameter": 0.8,
+    "retract_length_toolchange": 3,
+    "retraction_length": 3
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Tiertime 2.4.0.5: Tiertime UP600 HS 0.8 nozzle"
+}

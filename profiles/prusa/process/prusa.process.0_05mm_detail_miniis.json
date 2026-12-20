@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "prusa.process.0_05mm_detail_miniis",
+  "type": "process",
+  "name": "0.05mm Detail",
+  "inherits": "prusa.process.process_detail_miniis",
+  "origin": "system",
+  "compatible": "has_tag('model:prusa.miniis') && has_tag('nozzle:0.25')",
+  "settings": {
+    "bottom_shell_layers": 10,
+    "infill_line_width": 0.25,
+    "initial_layer_height": 0.15,
+    "initial_layer_line_width": 0.32,
+    "inner_wall_line_width": 0.25,
+    "internal_solid_infill_line_width": 0.25,
+    "layer_height": 0.05,
+    "line_width": 0.27,
+    "outer_wall_line_width": 0.25,
+    "support_base_pattern_spacing": 1,
+    "support_bottom_z_distance": 0.09,
+    "support_line_width": 0.25,
+    "support_top_z_distance": 0.09,
+    "top_shell_layers": 13,
+    "top_surface_line_width": 0.27
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Prusa 2.4.0.18: 0.05mm Detail @MINIIS"
+}

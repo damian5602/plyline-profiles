@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "id": "fdm.printer.common",
+  "type": "printer",
+  "name": "FDM printer common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "use_relative_e": true,
+    "thumbnails": "48x48/PNG, 300x300/PNG"
+  }
+}

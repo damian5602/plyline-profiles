@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "tiertime.filament.generic_pps_cf_tiertime",
+  "type": "filament",
+  "name": "Generic PPS-CF",
+  "inherits": "tiertime.filament.fdm_filament_pps",
+  "origin": "system",
+  "compatible": "has_tag('vendor:tiertime')",
+  "settings": {
+    "fan_max_speed": 30,
+    "filament_abrasive": true,
+    "filament_density": 1.3,
+    "filament_max_volumetric_speed": 3,
+    "nozzle_temperature_range_high": 350,
+    "required_nozzle_HRC": 40,
+    "temperature_vitrification": 220
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Tiertime 2.4.0.5: Generic PPS-CF @Tiertime"
+}

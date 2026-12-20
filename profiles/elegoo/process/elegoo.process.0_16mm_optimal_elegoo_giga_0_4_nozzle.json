@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "elegoo.process.0_16mm_optimal_elegoo_giga_0_4_nozzle",
+  "type": "process",
+  "name": "0.16mm Optimal",
+  "inherits": "elegoo.process.fdm_process_elegoo_04020",
+  "origin": "system",
+  "compatible": "has_tag('model:elegoo.orangestormgiga')",
+  "settings": {
+    "default_acceleration": 3000,
+    "filename_format": "EOGiga1_{nozzle_diameter[0]}_{input_filename_base}_{filament_name}_{layer_height}_{print_time}.gcode",
+    "initial_layer_height": 0.25,
+    "layer_height": 0.16,
+    "print_flow_ratio": 1
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Elegoo 2.4.0.13: 0.16mm Optimal @Elegoo Giga 0.4 nozzle"
+}

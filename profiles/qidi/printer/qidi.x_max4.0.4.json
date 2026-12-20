@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "qidi.x_max4.0.4",
+  "type": "printer",
+  "name": "Qidi X-Max 4 0.4 nozzle",
+  "inherits": "qidi.printer.x_max4_common",
+  "origin": "system",
+  "tags": [
+    "vendor:qidi",
+    "model:qidi.x_max4",
+    "nozzle:0.4"
+  ],
+  "printer_model": "qidi.model.x_max4",
+  "source": "OrcaSlicer 2.5.0 vendor profile Qidi 2.4.0.20: Qidi X-Max 4 0.4 nozzle"
+}

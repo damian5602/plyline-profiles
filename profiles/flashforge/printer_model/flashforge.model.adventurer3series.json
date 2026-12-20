@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "flashforge.model.adventurer3series",
+  "type": "printer_model",
+  "name": "Flashforge Adventurer 3 Series",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Flashforge",
+    "model": "Flashforge Adventurer 3 Series",
+    "nozzles": [
+      0.4,
+      0.6
+    ],
+    "cover": "cover/adventurer3series.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: Flashforge Adventurer 3 Series"
+}

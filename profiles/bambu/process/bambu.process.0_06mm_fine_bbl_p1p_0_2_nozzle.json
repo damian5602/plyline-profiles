@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "bambu.process.0_06mm_fine_bbl_p1p_0_2_nozzle",
+  "type": "process",
+  "name": "0.06mm Fine",
+  "inherits": "bambu.process.fdm_process_single_0_06_nozzle_0_2",
+  "origin": "system",
+  "compatible": "has_tag('model:bambu.p1p') && has_tag('nozzle:0.2')",
+  "settings": {
+    "default_acceleration": 5000,
+    "elephant_foot_compensation": 0.15,
+    "initial_layer_travel_acceleration": 6000,
+    "outer_wall_acceleration": 2500,
+    "outer_wall_speed": 120,
+    "small_perimeter_speed": 60,
+    "sparse_infill_acceleration": 5000,
+    "support_interface_speed": 80,
+    "top_solid_infill_flow_ratio": 1,
+    "travel_acceleration": 10000
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile BBL 2.8.0.16: 0.06mm Fine @BBL P1P 0.2 nozzle"
+}

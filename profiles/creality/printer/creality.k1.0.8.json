@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "creality.k1.0.8",
+  "type": "printer",
+  "name": "Creality K1 (0.8 nozzle)",
+  "inherits": "creality.printer.k1_common",
+  "origin": "system",
+  "tags": [
+    "vendor:creality",
+    "model:creality.k1",
+    "nozzle:0.8"
+  ],
+  "printer_model": "creality.model.k1",
+  "settings": {
+    "adaptive_bed_mesh_margin": 0,
+    "deretraction_speed": 30,
+    "long_retractions_when_cut": false,
+    "machine_tool_change_time": 0,
+    "max_layer_height": 0.56,
+    "min_layer_height": 0.16,
+    "nozzle_diameter": 0.8,
+    "nozzle_height": 4,
+    "pellet_modded_printer": false,
+    "retract_before_wipe": 90,
+    "retract_length_toolchange": 1,
+    "retraction_distances_when_cut": 18,
+    "retraction_length": 2,
+    "retraction_speed": 30,
+    "travel_slope": 3,
+    "z_hop_types": "slope"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: Creality K1 (0.8 nozzle)"
+}

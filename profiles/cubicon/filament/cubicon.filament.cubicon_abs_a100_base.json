@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "cubicon.filament.cubicon_abs_a100_base",
+  "type": "filament",
+  "name": "Cubicon ABS-A100 @base",
+  "inherits": "cubicon.filament.cubicon_abs_base",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "bed_temperature": 105,
+    "bed_temperature_initial_layer": 115,
+    "filament_flow_ratio": 1.04,
+    "filament_max_volumetric_speed": 8,
+    "nozzle_temperature": 230,
+    "nozzle_temperature_initial_layer": 225,
+    "nozzle_temperature_range_high": 240,
+    "pressure_advance": 0.04
+  },
+  "overrides": {
+    "deretraction_speed": 25,
+    "retract_before_wipe": 70,
+    "retraction_length": 1.2,
+    "retraction_speed": 40,
+    "wipe": true,
+    "wipe_distance": 2,
+    "z_hop": 0
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Cubicon 2.4.0.8: Cubicon ABS-A100 @base"
+}

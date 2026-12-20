@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "construct3d.model.construct1xl",
+  "type": "printer_model",
+  "name": "Construct 1 XL",
+  "origin": "system",
+  "metadata": {
+    "vendor": "CONSTRUCT3D",
+    "model": "Construct 1 XL",
+    "nozzles": [
+      0.6
+    ],
+    "cover": "cover/construct1xl.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile CONSTRUCT3D 2.4.0.4: Construct 1 XL"
+}

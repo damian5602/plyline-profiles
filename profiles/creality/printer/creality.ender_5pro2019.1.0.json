@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "creality.ender_5pro2019.1.0",
+  "type": "printer",
+  "name": "Creality Ender-5 Pro (2019) 1.0 nozzle",
+  "inherits": "creality.printer.ender_5pro2019_common",
+  "origin": "system",
+  "tags": [
+    "vendor:creality",
+    "model:creality.ender_5pro2019",
+    "nozzle:1.0"
+  ],
+  "printer_model": "creality.model.ender_5pro2019",
+  "settings": {
+    "max_layer_height": 0.8,
+    "min_layer_height": 0.25,
+    "nozzle_diameter": 1
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Creality 2.3.2.88: Creality Ender-5 Pro (2019) 1.0 nozzle"
+}

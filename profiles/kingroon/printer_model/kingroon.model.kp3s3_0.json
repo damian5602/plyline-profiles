@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "kingroon.model.kp3s3_0",
+  "type": "printer_model",
+  "name": "Kingroon KP3S 3.0",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Kingroon",
+    "model": "Kingroon KP3S 3.0",
+    "nozzles": [
+      0.4
+    ],
+    "cover": "cover/kp3s3_0.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Kingroon 2.4.0.4: Kingroon KP3S 3.0"
+}

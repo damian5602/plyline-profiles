@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "flashforge.filament.fdm_filament_pet",
+  "type": "filament",
+  "name": "fdm_filament_pet",
+  "inherits": "flashforge.filament.fdm_filament_common",
+  "instantiable": false,
+  "origin": "system",
+  "settings": {
+    "filament_type": "PETG"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Flashforge 2.4.0.13: fdm_filament_pet"
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "lulzbot.model.taz6",
+  "type": "printer_model",
+  "name": "Lulzbot Taz 6",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Lulzbot",
+    "model": "Lulzbot Taz 6",
+    "nozzles": [
+      0.5
+    ],
+    "cover": "cover/taz6.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Lulzbot 2.4.0.6: Lulzbot Taz 6"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "rh3d.model.virtue3",
+  "type": "printer_model",
+  "name": "VIRTU E3",
+  "origin": "system",
+  "metadata": {
+    "vendor": "RH3D",
+    "model": "VIRTU E3",
+    "nozzles": [
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6
+    ],
+    "cover": "cover/virtue3.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile RH3D 2.4.0.6: VIRTU E3"
+}

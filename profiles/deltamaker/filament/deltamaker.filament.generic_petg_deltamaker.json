@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "deltamaker.filament.generic_petg_deltamaker",
+  "type": "filament",
+  "name": "Generic PETG @DeltaMaker",
+  "inherits": "deltamaker.filament.fdm_filament_pet",
+  "origin": "system",
+  "compatible": "has_tag('vendor:deltamaker')",
+  "settings": {
+    "fan_cooling_layer_time": 30,
+    "fan_max_speed": 40,
+    "fan_min_speed": 20,
+    "filament_flow_ratio": 0.95,
+    "filament_max_volumetric_speed": 2,
+    "filament_start_gcode": "; filament start gcode\n",
+    "overhang_fan_speed": 90,
+    "reduce_fan_stop_start_freq": true,
+    "slow_down_layer_time": 8,
+    "slow_down_min_speed": 10
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile DeltaMaker 2.4.0.4: Generic PETG @DeltaMaker"
+}

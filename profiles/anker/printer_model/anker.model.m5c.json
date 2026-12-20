@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "anker.model.m5c",
+  "type": "printer_model",
+  "name": "Anker M5C",
+  "origin": "system",
+  "metadata": {
+    "vendor": "Anker",
+    "model": "Anker M5C",
+    "nozzles": [
+      0.2,
+      0.25,
+      0.4,
+      0.6
+    ],
+    "cover": "cover/m5c.png"
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Anker 2.4.0.7: Anker M5C"
+}

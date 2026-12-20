@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "biqu.process.fdm_process_hurakan_common",
+  "type": "process",
+  "name": "fdm_process_hurakan_common",
+  "inherits": "biqu.process.fdm_process_biqu_common",
+  "instantiable": false,
+  "origin": "system",
+  "source": "OrcaSlicer 2.5.0 vendor profile BIQU 2.4.0.3: fdm_process_hurakan_common"
+}

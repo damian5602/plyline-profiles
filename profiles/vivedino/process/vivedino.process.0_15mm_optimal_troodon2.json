@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "vivedino.process.0_15mm_optimal_troodon2",
+  "type": "process",
+  "name": "0.15mm Optimal",
+  "inherits": "vivedino.process.fdm_process_klipper_common",
+  "origin": "system",
+  "compatible": "has_tag('model:vivedino.troodon2_0klipper') || has_tag('model:vivedino.troodon2_0rrf')",
+  "settings": {
+    "bottom_shell_layers": 4,
+    "layer_height": 0.15,
+    "top_shell_layers": 5
+  },
+  "source": "OrcaSlicer 2.5.0 vendor profile Vivedino 2.4.0.13: 0.15mm Optimal @Troodon2"
+}
